@@ -253,7 +253,7 @@
 </head>
 <body>
     <div id="site-nav"></div>
-    <script src="/assets/js/site-common.js?v=3"></script>
+    <script src="/assets/js/site-common.js?v=5"></script>
     <script src="/assets/js/nav.js?v=3"></script>
     <div class="container">
         <div class="header">
@@ -588,10 +588,10 @@
                 '書評 ' + totalReviews + ' 冊から、よく読んでいる著者の上位5位を表示しています。';
 
             var container = document.getElementById('authors-list');
-            container.innerHTML = '';
+            container.replaceChildren();
 
             if (top.length === 0) {
-                container.innerHTML = '<p>該当する著者がいません。</p>';
+                window.BooksCommon.setMessage(container, 'p', '', '該当する著者がいません。');
                 return;
             }
 
@@ -711,8 +711,8 @@
                 renderAuthors(entries, reviews.length);
             })
             .catch(function () {
-                document.getElementById('authors-list').innerHTML =
-                    '<p>データの読み込みに失敗しました。</p>';
+                window.BooksCommon.setMessage(
+                    document.getElementById('authors-list'), 'p', '', 'データの読み込みに失敗しました。');
             });
     })();
     </script>

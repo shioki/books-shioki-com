@@ -134,7 +134,7 @@
             });
 
             section.appendChild(ul);
-            root.innerHTML = '';
+            root.replaceChildren();
             root.removeAttribute('hidden');
             root.appendChild(section);
         })

@@ -82,7 +82,7 @@
 
     var mount = document.getElementById('site-nav');
     if (mount) {
-      mount.innerHTML = '';
+      mount.replaceChildren();
       mount.appendChild(nav);
     } else {
       document.body.insertBefore(nav, document.body.firstChild);

@@ -207,6 +207,13 @@
     return d.innerHTML;
   }
 
+  function setMessage(el, tagName, className, text) {
+    var msg = document.createElement(tagName);
+    if (className) msg.className = className;
+    msg.textContent = text;
+    el.replaceChildren(msg);
+  }
+
   function getCategories(review) {
     if (Array.isArray(review.categories) && review.categories.length) {
       return review.categories.filter(function (c) { return !!c && c !== 'Kindle本'; });
@@ -437,6 +444,7 @@
     langLabel: langLabel,
     catLabel: catLabel,
     escapeHtml: escapeHtml,
+    setMessage: setMessage,
     getCategories: getCategories,
     primaryCategory: primaryCategory,
     reviewHref: reviewHref,

@@ -120,7 +120,7 @@
 </head>
 <body>
     <div id="site-nav"></div>
-    <script src="/assets/js/site-common.js?v=3"></script>
+    <script src="/assets/js/site-common.js?v=5"></script>
     <script src="/assets/js/nav.js?v=3"></script>
     <div class="container">
         <div class="lang-toggle" id="lang-toggle"></div>
@@ -216,7 +216,7 @@
                 { num: Object.keys(catSet).length, lbl: t.cats }
             ];
             var band = document.getElementById('summary-band');
-            band.innerHTML = '';
+            band.replaceChildren();
             stats.forEach(function (s) {
                 var div = document.createElement('div');
                 div.className = 'stat';
@@ -231,7 +231,7 @@
                 return (b.date || '').localeCompare(a.date || '');
             });
             var wall = document.getElementById('wall');
-            wall.innerHTML = '';
+            wall.replaceChildren();
             var frag = document.createDocumentFragment();
             sorted.forEach(function (r) {
                 if (!r.image) return;
@@ -278,7 +278,7 @@
                 animateCount(reviews.length);
             }
         }).catch(function () {
-            document.getElementById('wall').innerHTML = '<p class="loading">データの読み込みに失敗しました。</p>';
+            C.setMessage(document.getElementById('wall'), 'p', 'loading', 'データの読み込みに失敗しました。');
         });
     })();
     </script>

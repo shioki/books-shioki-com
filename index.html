@@ -533,7 +533,7 @@
 </head>
 <body>
     <div id="site-nav"></div>
-    <script src="/assets/js/site-common.js?v=3"></script>
+    <script src="/assets/js/site-common.js?v=5"></script>
     <script src="/assets/js/nav.js?v=3"></script>
     <div class="container">
         <div class="header">
@@ -842,7 +842,7 @@
 
             if (!hasCategory) {
                 wrap.style.display = 'none';
-                selectEl.innerHTML = '';
+                selectEl.replaceChildren();
                 return;
             }
 
@@ -853,7 +853,7 @@
                 return (counts[b] - counts[a]);
             });
 
-            selectEl.innerHTML = '';
+            selectEl.replaceChildren();
 
             var optAll = document.createElement('option');
             optAll.value = '';
@@ -966,11 +966,11 @@
             var pageReviews = state.filteredReviews.slice(start, end);
 
             if (pageReviews.length === 0) {
-                list.innerHTML = '<div class="empty-state">該当する書評がありません</div>';
+                window.BooksCommon.setMessage(list, 'div', 'empty-state', '該当する書評がありません');
                 return;
             }
 
-            list.innerHTML = '';
+            list.replaceChildren();
             pageReviews.forEach(function (r) {
                 var card = document.createElement('a');
                 card.className = 'review-card';
@@ -1095,11 +1095,11 @@
             var totalPages = Math.ceil(total / PER_PAGE) || 1;
 
             if (totalPages <= 1) {
-                container.innerHTML = '';
+                container.replaceChildren();
                 return;
             }
 
-            container.innerHTML = '';
+            container.replaceChildren();
 
             var prevBtn = document.createElement('button');
             prevBtn.className = 'page-btn';
@@ -1193,7 +1193,7 @@
             .then(function (res) { return res.json(); })
             .then(function (reviews) {
                 if (!reviews || !reviews.length) {
-                    document.getElementById('reviews-list').innerHTML = '<div class="empty-state">まだ書評がありません</div>';
+                    window.BooksCommon.setMessage(document.getElementById('reviews-list'), 'div', 'empty-state', 'まだ書評がありません');
                     return;
                 }
 
@@ -1210,7 +1210,7 @@
                 applyFilters();
             })
             .catch(function () {
-                document.getElementById('reviews-list').innerHTML = '<div class="empty-state">まだ書評がありません</div>';
+                window.BooksCommon.setMessage(document.getElementById('reviews-list'), 'div', 'empty-state', 'まだ書評がありません');
             });
     })();
     </script>
@@ -1232,7 +1232,7 @@
             var box = document.getElementById('daily-pick');
             if (!box || !pick) return;
             box.style.display = '';
-            box.innerHTML = '';
+            box.replaceChildren();
 
             var href = C.reviewHref(pick, 'ja');
             var thumbLink = document.createElement('a');

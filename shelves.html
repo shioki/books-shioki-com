@@ -90,7 +90,7 @@
 </head>
 <body>
     <div id="site-nav"></div>
-    <script src="/assets/js/site-common.js?v=3"></script>
+    <script src="/assets/js/site-common.js?v=5"></script>
     <script src="/assets/js/nav.js?v=3"></script>
     <div class="container">
         <div class="lang-toggle" id="lang-toggle"></div>
@@ -200,7 +200,7 @@
         function render(reviews) {
             var result = buildShelves(reviews);
             var container = document.getElementById('shelves');
-            container.innerHTML = '';
+            container.replaceChildren();
             C.THEMES.forEach(function (th) {
                 var books = result.byTheme[th.id];
                 if (!books.length) return;
@@ -210,12 +210,12 @@
                 container.appendChild(shelfEl(t.other, result.others.length, result.others, null));
             }
             if (!container.children.length) {
-                container.innerHTML = '<p class="loading">該当する書評がありません。</p>';
+                C.setMessage(container, 'p', 'loading', '該当する書評がありません。');
             }
         }
 
         C.fetchReviews().then(render).catch(function () {
-            document.getElementById('shelves').innerHTML = '<p class="loading">データの読み込みに失敗しました。</p>';
+            C.setMessage(document.getElementById('shelves'), 'p', 'loading', 'データの読み込みに失敗しました。');
         });
     })();
     </script>
