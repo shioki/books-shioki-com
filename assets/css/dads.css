@@ -66,6 +66,8 @@ body.markdown-page {
   border: 1px solid var(--color-neutral-solid-gray-100);
   border-radius: var(--border-radius-12);
   padding: 1.25rem;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .content-card h1 {
@@ -90,6 +92,12 @@ body.markdown-page {
 
 .content-card a {
   color: var(--color-primitive-blue-800);
+  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.content-card li a[href^="http"] {
+  word-break: break-all;
 }
 
 .content-card a:hover {
@@ -143,4 +151,27 @@ body.markdown-page {
 
 .site-footer a:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .site-nav {
+    padding: 0.75rem 1rem 0;
+  }
+
+  .page-container {
+    padding: 0.75rem 1rem 1.5rem;
+  }
+
+  .content-card {
+    padding: 1rem;
+  }
+
+  .content-card ul,
+  .content-card ol {
+    padding-left: 1.25rem;
+  }
+
+  .site-footer {
+    padding: 0 1rem;
+  }
 }
