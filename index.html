@@ -529,16 +529,38 @@
             border-radius: var(--border-radius-8); padding: 0.2rem 0.6rem; cursor: pointer;
         }
         .daily-pick .daily-reroll:hover { background: #fff; }
+        .annual-best-banner {
+            display: flex; align-items: center; justify-content: space-between; gap: 0.75rem 1rem;
+            flex-wrap: wrap; margin: 0 0 1rem; padding: 0.75rem 1rem;
+            background: linear-gradient(90deg, var(--color-primitive-light-blue-50, #f0f9ff) 0%, #ffffff 100%);
+            border: 1px solid var(--color-primitive-light-blue-200, #c0e4ff);
+            border-radius: var(--border-radius-12, 0.75rem);
+        }
+        .annual-best-banner .ab-main { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+        .annual-best-banner .ab-eyebrow {
+            font-size: 0.72rem; font-weight: var(--font-weight-700);
+            color: var(--color-primitive-blue-800); letter-spacing: 0.05em; text-transform: uppercase;
+        }
+        .annual-best-banner .ab-title { font-size: 1.02rem; font-weight: var(--font-weight-700); }
+        .annual-best-banner .ab-sub { font-size: 0.8rem; color: var(--color-neutral-solid-gray-536); }
+        .annual-best-banner .ab-cta {
+            display: inline-block; padding: 0.35rem 0.85rem; border-radius: var(--border-radius-8);
+            background: var(--color-primitive-blue-800); color: #fff; text-decoration: none;
+            font-size: var(--font-size-14); font-weight: var(--font-weight-700); white-space: nowrap;
+        }
+        .annual-best-banner .ab-cta:hover { opacity: 0.92; }
     </style>
 </head>
 <body>
     <div id="site-nav"></div>
     <script src="/assets/js/site-common.js?v=5"></script>
-    <script src="/assets/js/nav.js?v=3"></script>
+    <script src="/assets/js/nav.js?v=4"></script>
     <div class="container">
         <div class="header">
             <h1>Books Portfolio</h1>
         </div>
+
+        <section id="annual-best-banner" class="annual-best-banner" style="display:none;" aria-label="年間ベスト特集"></section>
 
         <section id="daily-pick" class="daily-pick" style="display:none;" aria-label="今日の1冊"></section>
 
@@ -1286,6 +1308,70 @@
             var pick = pool[hashDate(today) % pool.length];
             render(pool, pick);
         }).catch(function () { /* ウィジェットは非表示のまま */ });
+
+        // 年間ベスト特集バナー（data/annual_best.json が存在する場合のみ表示）
+        fetch('data/annual_best.json', { cache: 'no-cache' })
+            .then(function (res) {
+                if (!res.ok) return null;
+                return res.json();
+            })
+            .then(function (payload) {
+                if (!payload || !Array.isArray(payload.years) || !payload.years.length) return;
+                var latestYear = payload.years[0];
+                var edition = payload.editions && payload.editions[String(latestYear)];
+                if (!edition) return;
+                var banner = document.getElementById('annual-best-banner');
+                if (!banner) return;
+
+                var lang = C.getLang();
+                var copy = {
+                    ja: {
+                        eyebrow: 'Annual New Kindle Releases ' + latestYear,
+                        title: '今年のお勧め Kindle ' + latestYear + ' 特設ページ',
+                        sub: latestYear + '年発売 × ' + latestYear + '年読了で書評化した純粋な新刊 全' + ((edition.stats && edition.stats.selected_count) || '') + '冊（文庫化・再版除外 / 部門別・順不同）',
+                        cta: '一覧を見る →'
+                    },
+                    en: {
+                        eyebrow: 'Annual New Kindle Releases ' + latestYear,
+                        title: 'Recommended Kindle Books of ' + latestYear,
+                        sub: 'All ' + ((edition.stats && edition.stats.selected_count) || '') + ' original new releases published, read & reviewed in ' + latestYear + ' (by category)',
+                        cta: 'Explore →'
+                    },
+                    'zh-tw': {
+                        eyebrow: 'Annual New Kindle Releases ' + latestYear,
+                        title: latestYear + ' 年度推薦 Kindle 好書特輯',
+                        sub: latestYear + ' 年出版並於同年讀完公開書評的所有純新書 共 ' + ((edition.stats && edition.stats.selected_count) || '') + ' 本（分類一覽・不分名次）',
+                        cta: '查看特輯 →'
+                    }
+                }[lang] || null;
+                if (!copy) return;
+
+                banner.replaceChildren();
+                var main = document.createElement('div');
+                main.className = 'ab-main';
+                var eb = document.createElement('div');
+                eb.className = 'ab-eyebrow';
+                eb.textContent = copy.eyebrow;
+                var ti = document.createElement('div');
+                ti.className = 'ab-title';
+                ti.textContent = copy.title;
+                var sb = document.createElement('div');
+                sb.className = 'ab-sub';
+                sb.textContent = copy.sub;
+                main.appendChild(eb);
+                main.appendChild(ti);
+                main.appendChild(sb);
+
+                var cta = document.createElement('a');
+                cta.className = 'ab-cta';
+                cta.href = lang === 'ja' ? '/best.html' : ('/best.html?lang=' + encodeURIComponent(lang));
+                cta.textContent = copy.cta;
+
+                banner.appendChild(main);
+                banner.appendChild(cta);
+                banner.style.display = '';
+            })
+            .catch(function () { /* 未生成時は非表示のまま */ });
     })();
     </script>
 <!-- Cloudflare Web Analytics -->

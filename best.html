@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今年のお勧め Kindle | Books Portfolio | shioki</title>
+    <link rel="canonical" href="https://books.shioki.com/best.html">
+    <link rel="alternate" type="application/rss+xml" title="Books Portfolio | shioki" href="https://books.shioki.com/rss.xml">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="description" content="その年に発売され、その年中に読んで書評を公開した純粋な新刊（文庫化・再版除外）すべてを部門別・順不同で4コマ漫画と紹介コメントとともにまとめたページです。">
+    <meta property="og:title" content="今年のお勧め Kindle | Books Portfolio | shioki">
+    <meta property="og:description" content="その年発売×その年読了で書評化した純粋な新刊すべて（文庫化・再版除外）を部門別・順不同で紹介。4コマ漫画とコメントで振り返ります。">
+    <meta property="og:image" content="https://books.shioki.com/images/og-default.png">
+    <meta property="og:url" content="https://books.shioki.com/best.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="books.shioki.com">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="今年のお勧め Kindle | Books Portfolio | shioki">
+    <meta name="twitter:image" content="https://books.shioki.com/images/og-default.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primitive-blue-800: #0031d8;
+            --color-primitive-blue-900: #0017c1;
+            --color-primitive-light-blue-50: #f0f9ff;
+            --color-primitive-light-blue-200: #c0e4ff;
+            --color-amber-50: #fffbeb;
+            --color-amber-300: #fcd34d;
+            --color-amber-900: #78350f;
+            --color-emerald-50: #ecfdf5;
+            --color-emerald-200: #a7f3d0;
+            --color-emerald-900: #065f46;
+            --color-neutral-white: #ffffff;
+            --color-neutral-solid-gray-50: #f6f6f6;
+            --color-neutral-solid-gray-100: #e6e6e6;
+            --color-neutral-solid-gray-536: #767676;
+            --color-neutral-solid-gray-600: #555555;
+            --color-neutral-solid-gray-900: #1a1a1a;
+            --font-family-sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-size-14: 0.875rem;
+            --font-size-16: 1rem;
+            --font-size-20: 1.25rem;
+            --font-size-24: 1.5rem;
+            --font-size-28: 1.75rem;
+            --font-weight-700: 700;
+            --line-height-170: 1.7;
+            --border-radius-8: 0.5rem;
+            --border-radius-12: 0.75rem;
+            --border-radius-full: 624.9375rem;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: var(--font-family-sans);
+            background: var(--color-neutral-white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--color-neutral-solid-gray-900);
+            line-height: var(--line-height-170);
+            font-size: var(--font-size-16);
+            overflow-x: hidden;
+        }
+        .container { padding: 1rem 1.5rem 2.5rem; max-width: 1000px; width: 100%; }
+        .top-bar {
+            display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+            gap: 0.5rem; margin: 0.5rem 0 0.75rem;
+        }
+        .year-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+        .year-tab {
+            display: inline-block; padding: 0.25rem 0.85rem; border-radius: var(--border-radius-full);
+            border: 1px solid var(--color-neutral-solid-gray-100); color: var(--color-primitive-blue-800);
+            text-decoration: none; font-size: var(--font-size-14); background: #fff;
+        }
+        .year-tab[aria-current="page"] {
+            background: var(--color-primitive-blue-800); color: #fff;
+            border-color: var(--color-primitive-blue-800); font-weight: var(--font-weight-700);
+        }
+        .lang-toggle { margin-left: auto; text-align: right; }
+        .lang-toggle a {
+            font-size: var(--font-size-14); color: var(--color-primitive-blue-800);
+            text-decoration: none; padding: 0.2rem 0.5rem;
+        }
+        .lang-toggle a[aria-current="true"] { font-weight: var(--font-weight-700); text-decoration: underline; }
+
+        .hero {
+            text-align: center; padding: 1.5rem 1rem 1.5rem;
+            background: linear-gradient(180deg, var(--color-primitive-light-blue-50) 0%, #ffffff 100%);
+            border: 1px solid var(--color-primitive-light-blue-200);
+            border-radius: var(--border-radius-12);
+            margin-bottom: 1.5rem;
+        }
+        .hero-eyebrow {
+            font-size: 0.78rem; font-weight: var(--font-weight-700);
+            color: var(--color-primitive-blue-800); letter-spacing: 0.08em; text-transform: uppercase;
+        }
+        .hero h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); font-weight: var(--font-weight-700); margin-top: 0.25rem; }
+        .hero-badges {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem;
+            margin-top: 0.75rem;
+        }
+        .pill {
+            display: inline-block; font-size: 0.78rem; padding: 0.2rem 0.75rem;
+            border-radius: var(--border-radius-full); font-weight: var(--font-weight-700);
+        }
+        .pill-rule {
+            background: #fff; border: 1px solid var(--color-primitive-light-blue-200);
+            color: var(--color-primitive-blue-800);
+        }
+        .pill-provisional {
+            background: var(--color-amber-50); border: 1px solid var(--color-amber-300);
+            color: var(--color-amber-900);
+        }
+        .pill-final {
+            background: var(--color-emerald-50); border: 1px solid var(--color-emerald-200);
+            color: var(--color-emerald-900);
+        }
+        .hero-summary {
+            max-width: 740px; margin: 1rem auto 0; font-size: 0.95rem;
+            color: var(--color-neutral-solid-gray-600); text-align: left;
+        }
+
+        .summary-band {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem 2.25rem;
+            margin: 0 0 2rem; padding: 0.9rem 1rem;
+            border-top: 1px solid var(--color-neutral-solid-gray-100);
+            border-bottom: 1px solid var(--color-neutral-solid-gray-100);
+        }
+        .stat { text-align: center; min-width: 110px; }
+        .stat .num { font-size: var(--font-size-28); font-weight: var(--font-weight-700); color: var(--color-primitive-blue-800); line-height: 1.15; }
+        .stat .lbl { font-size: 0.78rem; color: var(--color-neutral-solid-gray-536); margin-top: 0.15rem; }
+
+        .section-block { margin-bottom: 2.5rem; }
+        .section-title {
+            font-size: var(--font-size-24); font-weight: var(--font-weight-700);
+            margin-bottom: 1rem; padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--color-primitive-blue-800);
+        }
+
+        /* 部門ジャンプナビ */
+        .dept-jump {
+            display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;
+        }
+        .dept-jump a {
+            display: inline-block; font-size: 0.84rem; font-weight: var(--font-weight-700);
+            padding: 0.3rem 0.85rem; border-radius: var(--border-radius-full);
+            background: var(--color-primitive-light-blue-50);
+            border: 1px solid var(--color-primitive-light-blue-200);
+            color: var(--color-primitive-blue-800); text-decoration: none;
+        }
+        .dept-jump a:hover { background: var(--color-primitive-blue-800); color: #fff; }
+
+        /* 部門別お勧めカード（順不同・順位なし） */
+        .dept-group { margin-bottom: 2.25rem; scroll-margin-top: 1rem; }
+        .dept-heading {
+            font-size: var(--font-size-20); font-weight: var(--font-weight-700);
+            margin-bottom: 0.9rem; display: flex; align-items: baseline; gap: 0.5rem;
+            padding-left: 0.65rem; border-left: 4px solid var(--color-primitive-blue-800);
+        }
+        .dept-count {
+            font-size: 0.84rem; font-weight: 400; color: var(--color-neutral-solid-gray-536);
+        }
+        .pick-list { display: flex; flex-direction: column; gap: 1.1rem; }
+        .pick-card {
+            display: grid; grid-template-columns: 168px 1fr; gap: 1.15rem;
+            border: 1px solid var(--color-neutral-solid-gray-100);
+            border-radius: var(--border-radius-12); padding: 1.15rem;
+            background: #fff;
+        }
+        .manga-frame {
+            display: block; border-radius: var(--border-radius-8); overflow: hidden;
+            background: var(--color-neutral-solid-gray-50); border: 1px solid var(--color-neutral-solid-gray-100);
+            align-self: start;
+        }
+        .manga-frame img {
+            width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+            display: block; transition: transform 0.2s ease;
+        }
+        .manga-frame:hover img { transform: scale(1.03); }
+
+        .card-body { display: flex; flex-direction: column; min-width: 0; }
+        .badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-bottom: 0.4rem; }
+        .added-badge {
+            display: inline-block; font-size: 0.72rem; font-weight: var(--font-weight-700);
+            padding: 0.12rem 0.55rem; border-radius: var(--border-radius-full);
+            background: var(--color-amber-50); color: var(--color-amber-900);
+            border: 1px solid var(--color-amber-300);
+        }
+        .cat-chip {
+            font-size: 0.72rem; padding: 0.12rem 0.55rem; border-radius: var(--border-radius-full);
+            background: var(--color-neutral-solid-gray-50); color: var(--color-neutral-solid-gray-600);
+        }
+        .book-title { font-size: var(--font-size-20); font-weight: var(--font-weight-700); line-height: 1.4; }
+        .book-title a { color: inherit; text-decoration: none; }
+        .book-title a:hover { color: var(--color-primitive-blue-800); text-decoration: underline; }
+        .book-meta { font-size: 0.85rem; color: var(--color-neutral-solid-gray-536); margin-top: 0.2rem; }
+        .rec-box {
+            margin-top: 0.7rem; padding: 0.7rem 0.9rem;
+            background: var(--color-primitive-light-blue-50);
+            border-left: 3px solid var(--color-primitive-blue-800);
+            border-radius: 0 var(--border-radius-8) var(--border-radius-8) 0;
+            font-size: 0.93rem;
+        }
+        .core-box {
+            margin-top: 0.55rem; font-size: 0.85rem; color: var(--color-neutral-solid-gray-600);
+        }
+        .core-label { font-weight: var(--font-weight-700); margin-right: 0.35rem; color: var(--color-neutral-solid-gray-900); }
+        .action-row {
+            margin-top: auto; padding-top: 0.8rem; display: flex; flex-wrap: wrap; gap: 0.6rem;
+        }
+        .btn-primary, .btn-secondary {
+            display: inline-block; font-size: var(--font-size-14); font-weight: var(--font-weight-700);
+            padding: 0.4rem 0.9rem; border-radius: var(--border-radius-8); text-decoration: none;
+        }
+        .btn-primary { background: var(--color-primitive-blue-800); color: #fff; }
+        .btn-primary:hover { background: var(--color-primitive-blue-900); }
+        .btn-secondary {
+            background: #fff; color: var(--color-primitive-blue-800);
+            border: 1px solid var(--color-primitive-light-blue-200);
+        }
+        .btn-secondary:hover { background: var(--color-primitive-light-blue-50); }
+
+        /* 同年新刊アーカイブ（折りたたみ） */
+        .archive-details {
+            border: 1px solid var(--color-neutral-solid-gray-100);
+            border-radius: var(--border-radius-12); padding: 1rem 1.25rem;
+            background: var(--color-neutral-solid-gray-50);
+        }
+        .archive-details summary {
+            cursor: pointer; font-weight: var(--font-weight-700); font-size: 1rem;
+            color: var(--color-primitive-blue-800);
+        }
+        .archive-grid {
+            margin-top: 1rem;
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 0.85rem;
+        }
+        .archive-book { text-decoration: none; color: inherit; display: block; }
+        .archive-book img {
+            width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
+            border-radius: var(--border-radius-8); background: #fff;
+            border: 1px solid var(--color-neutral-solid-gray-100); display: block;
+        }
+        .archive-book .a-title {
+            font-size: 0.76rem; font-weight: var(--font-weight-700); margin-top: 0.3rem;
+            display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+        }
+        .archive-book .a-meta {
+            font-size: 0.7rem; color: var(--color-neutral-solid-gray-536);
+            display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+        }
+        .archive-book:hover .a-title { text-decoration: underline; color: var(--color-primitive-blue-800); }
+
+        .loading { text-align: center; padding: 2.5rem 1rem; color: var(--color-neutral-solid-gray-536); }
+        footer { margin-top: auto; padding: 2rem 1rem; color: var(--color-neutral-solid-gray-536); font-size: 0.8rem; text-align: center; }
+        footer a { color: var(--color-primitive-blue-800); text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 680px) {
+            .pick-card { grid-template-columns: 1fr; }
+            .pick-card .manga-frame { max-width: 220px; margin: 0 auto; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .manga-frame img, .manga-frame:hover img { transition: none; transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <div id="site-nav"></div>
+    <script src="/assets/js/site-common.js?v=5"></script>
+    <script src="/assets/js/nav.js?v=4"></script>
+    <div class="container">
+        <div class="top-bar">
+            <nav class="year-tabs" id="year-tabs" aria-label="年切り替え"></nav>
+            <div class="lang-toggle" id="lang-toggle"></div>
+        </div>
+        <div id="best-root">
+            <p class="loading" id="loading-msg">読み込み中…</p>
+        </div>
+    </div>
+    <footer>
+        &copy; <span id="current-year"></span>
+        <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a>
+        &middot;
+        <a href="/rss.xml">RSS</a>
+        &middot;
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+        var C = window.BooksCommon;
+        var lang = C.getLang();
+        document.documentElement.lang = lang === 'zh-tw' ? 'zh-Hant' : lang;
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        var T = {
+            ja: {
+                eyebrow: 'Annual New Kindle Releases',
+                titlePrefix: '今年のお勧め Kindle ',
+                ruleBadge: function (y) { return y + '年発売 × ' + y + '年読了の純粋な新刊すべて（文庫化・再版除外）'; },
+                provisionalBadge: function (d) { return '12月末まで随時更新（最終更新: ' + d + '）'; },
+                finalBadge: function (y, d) { return y + '年 確定版（最終更新: ' + d + '）'; },
+                statTotal: function (y) { return y + '年公開書評'; },
+                statNew: function (y) { return y + '年新刊収録'; },
+                statDepts: '収録ジャンル',
+                unitBooks: '冊',
+                unitDepts: '部門',
+                deptTitle: '部門別一覧（発売日順・順不同）',
+                deptCount: function (n) { return '（' + n + '冊）'; },
+                pubDateLabel: '発売日: ',
+                coreLabel: 'この本の核心:',
+                readReview: '書評と4コマを読む →',
+                viewAmazon: 'Amazonで見る ↗',
+                archiveSummary: function (y, n) { return y + '年に読んで書評を公開したその他の新刊（' + n + '冊）'; },
+                emptyMsg: '表示できるお勧めデータがまだありません。',
+                errMsg: 'データの読み込みに失敗しました。'
+            },
+            en: {
+                eyebrow: 'Annual New Kindle Releases',
+                titlePrefix: 'Recommended Kindle Books ',
+                ruleBadge: function (y) { return 'All ' + y + ' original new releases read & reviewed in ' + y + ' (reprints excluded)'; },
+                provisionalBadge: function (d) { return 'Living list updated through Dec (Updated: ' + d + ')'; },
+                finalBadge: function (y, d) { return y + ' Final Edition (Updated: ' + d + ')'; },
+                statTotal: function (y) { return 'Reviews in ' + y; },
+                statNew: function (y) { return y + ' New Releases'; },
+                statDepts: 'Categories',
+                unitBooks: '',
+                unitDepts: '',
+                deptTitle: 'By Category (Newest First · Unranked)',
+                deptCount: function (n) { return '(' + n + ')'; },
+                pubDateLabel: 'Published: ',
+                coreLabel: 'Core Takeaway:',
+                readReview: 'Read Review & Comic →',
+                viewAmazon: 'View on Amazon ↗',
+                archiveSummary: function (y, n) { return 'Other ' + y + ' New Releases (' + n + ')'; },
+                emptyMsg: 'No recommendation data is available yet.',
+                errMsg: 'Failed to load data.'
+            },
+            'zh-tw': {
+                eyebrow: 'Annual New Kindle Releases',
+                titlePrefix: '年度推薦 Kindle 好書 ',
+                ruleBadge: function (y) { return y + ' 年出版且於同年讀完並公開書評的所有純新書（不含文庫化與再版）'; },
+                provisionalBadge: function (d) { return '12月底前持續更新（最後更新：' + d + '）'; },
+                finalBadge: function (y, d) { return y + '年 最終確定版（更新：' + d + '）'; },
+                statTotal: function (y) { return y + '年公開書評'; },
+                statNew: function (y) { return y + '年新書收錄'; },
+                statDepts: '收錄分類',
+                unitBooks: '本',
+                unitDepts: '類',
+                deptTitle: '分類一覽（依發售日排序・不分名次）',
+                deptCount: function (n) { return '（' + n + '本）'; },
+                pubDateLabel: '發售日：',
+                coreLabel: '本書核心：',
+                readReview: '閱讀書評與四格漫畫 →',
+                viewAmazon: '前往 Amazon ↗',
+                archiveSummary: function (y, n) { return y + '年讀完的其他新書（' + n + '本）'; },
+                emptyMsg: '目前尚無可顯示的年度推薦資料。',
+                errMsg: '資料載入失敗。'
+            }
+        };
+        var t = T[lang] || T.ja;
+
+        (function buildLangToggle() {
+            var box = document.getElementById('lang-toggle');
+            C.LANGS.forEach(function (l, i) {
+                var a = document.createElement('a');
+                a.href = C.langSwitchHref(l);
+                a.textContent = C.langLabel(l);
+                if (l === lang) a.setAttribute('aria-current', 'true');
+                box.appendChild(a);
+                if (i < C.LANGS.length - 1) box.appendChild(document.createTextNode(' | '));
+            });
+        })();
+
+        function localizedText(dictOrStr) {
+            if (!dictOrStr) return '';
+            if (typeof dictOrStr === 'string') return dictOrStr;
+            return dictOrStr[lang] || dictOrStr.ja || '';
+        }
+
+        function yearSwitchHref(targetYear, latestYear) {
+            var params;
+            try {
+                params = new URLSearchParams(window.location.search);
+            } catch (e) {
+                params = new URLSearchParams();
+            }
+            if (String(targetYear) === String(latestYear)) {
+                params.delete('year');
+            } else {
+                params.set('year', String(targetYear));
+            }
+            var qs = params.toString();
+            return qs ? '?' + qs : window.location.pathname;
+        }
+
+        function getRequestedYear(years) {
+            try {
+                var raw = new URLSearchParams(window.location.search).get('year');
+                if (raw) {
+                    var parsed = parseInt(raw, 10);
+                    if (years.indexOf(parsed) !== -1) return parsed;
+                }
+            } catch (e) { /* noop */ }
+            return years[0];
+        }
+
+        function buildPictureLink(review, href, eager) {
+            var a = document.createElement('a');
+            a.className = 'manga-frame';
+            a.href = href;
+            if (review.image) {
+                var pic = document.createElement('picture');
+                var src = document.createElement('source');
+                src.type = 'image/webp';
+                src.srcset = C.webpSrc(review.image);
+                var img = document.createElement('img');
+                img.src = review.image;
+                img.alt = review.title || '';
+                img.decoding = 'async';
+                if (!eager) img.loading = 'lazy';
+                pic.appendChild(src);
+                pic.appendChild(img);
+                a.appendChild(pic);
+            }
+            return a;
+        }
+
+        function safeAmazonUrl(asin) {
+            var clean = String(asin || '').trim().toUpperCase();
+            if (/^[A-Z0-9]{10}$/.test(clean)) {
+                return 'https://www.amazon.co.jp/dp/' + encodeURIComponent(clean);
+            }
+            return '';
+        }
+
+        function buildPickCard(item, review, eager) {
+            var card = document.createElement('article');
+            card.className = 'pick-card';
+
+            var href = C.reviewHref(review, lang);
+            card.appendChild(buildPictureLink(review, href, eager));
+
+            var body = document.createElement('div');
+            body.className = 'card-body';
+
+            var badgeRow = document.createElement('div');
+            badgeRow.className = 'badge-row';
+            var addedText = localizedText(item.added_badge);
+            if (addedText) {
+                var addBadge = document.createElement('span');
+                addBadge.className = 'added-badge';
+                addBadge.textContent = addedText;
+                badgeRow.appendChild(addBadge);
+            }
+            var pCat = C.primaryCategory(review);
+            if (pCat && pCat !== '未分類') {
+                var cChip = document.createElement('span');
+                cChip.className = 'cat-chip';
+                cChip.textContent = C.catLabel(pCat, lang);
+                badgeRow.appendChild(cChip);
+            }
+            if (badgeRow.children.length) body.appendChild(badgeRow);
+
+            var h3 = document.createElement('h3');
+            h3.className = 'book-title';
+            var titleLink = document.createElement('a');
+            titleLink.href = href;
+            titleLink.textContent = review.title || '';
+            h3.appendChild(titleLink);
+            body.appendChild(h3);
+
+            var meta = document.createElement('div');
+            meta.className = 'book-meta';
+            var pubDate = item.published_date || review.published_date || '';
+            var metaParts = [];
+            if (review.author) metaParts.push(review.author);
+            if (pubDate) metaParts.push(t.pubDateLabel + pubDate);
+            meta.textContent = metaParts.join(' · ');
+            body.appendChild(meta);
+
+            var commentText = localizedText(item.comment);
+            if (commentText) {
+                var rec = document.createElement('p');
+                rec.className = 'rec-box';
+                rec.textContent = commentText;
+                body.appendChild(rec);
+            }
+
+            var coreText = localizedText(item.core_excerpt);
+            if (coreText) {
+                var coreP = document.createElement('p');
+                coreP.className = 'core-box';
+                var coreLbl = document.createElement('span');
+                coreLbl.className = 'core-label';
+                coreLbl.textContent = t.coreLabel;
+                coreP.appendChild(coreLbl);
+                coreP.appendChild(document.createTextNode(coreText));
+                body.appendChild(coreP);
+            }
+
+            var actions = document.createElement('div');
+            actions.className = 'action-row';
+            var revBtn = document.createElement('a');
+            revBtn.className = 'btn-primary';
+            revBtn.href = href;
+            revBtn.textContent = t.readReview;
+            actions.appendChild(revBtn);
+
+            var amzUrl = safeAmazonUrl(review.asin);
+            if (amzUrl) {
+                var amzBtn = document.createElement('a');
+                amzBtn.className = 'btn-secondary';
+                amzBtn.href = amzUrl;
+                amzBtn.target = '_blank';
+                amzBtn.rel = 'noopener noreferrer';
+                amzBtn.textContent = t.viewAmazon;
+                actions.appendChild(amzBtn);
+            }
+            body.appendChild(actions);
+
+            card.appendChild(body);
+            return card;
+        }
+
+        function renderPage(reviews, bestPayload) {
+            var root = document.getElementById('best-root');
+            var years = (bestPayload && Array.isArray(bestPayload.years)) ? bestPayload.years : [];
+            if (!years.length || !bestPayload.editions) {
+                C.setMessage(root, 'p', 'loading', t.emptyMsg);
+                return;
+            }
+
+            var activeYear = getRequestedYear(years);
+            var edition = bestPayload.editions[String(activeYear)];
+            if (!edition) {
+                C.setMessage(root, 'p', 'loading', t.emptyMsg);
+                return;
+            }
+
+            document.title = t.titlePrefix + activeYear + ' | Books Portfolio | shioki';
+
+            // 年切り替えタブ（複数年ある場合は強調、1年でも現在年ピルを表示）
+            var yearNav = document.getElementById('year-tabs');
+            yearNav.replaceChildren();
+            years.forEach(function (yr) {
+                var ya = document.createElement('a');
+                ya.className = 'year-tab';
+                ya.href = yearSwitchHref(yr, years[0]);
+                ya.textContent = String(yr);
+                if (yr === activeYear) ya.setAttribute('aria-current', 'page');
+                yearNav.appendChild(ya);
+            });
+
+            var reviewMap = {};
+            reviews.forEach(function (r) {
+                if (r && r.filename) reviewMap[r.filename] = r;
+            });
+
+            root.replaceChildren();
+
+            // ヒーローセクション
+            var hero = document.createElement('header');
+            hero.className = 'hero';
+            var eye = document.createElement('div');
+            eye.className = 'hero-eyebrow';
+            eye.textContent = t.eyebrow;
+            var h1 = document.createElement('h1');
+            h1.textContent = t.titlePrefix + activeYear;
+            hero.appendChild(eye);
+            hero.appendChild(h1);
+
+            var badges = document.createElement('div');
+            badges.className = 'hero-badges';
+            var rulePill = document.createElement('span');
+            rulePill.className = 'pill pill-rule';
+            rulePill.textContent = t.ruleBadge(activeYear);
+            badges.appendChild(rulePill);
+
+            var statusPill = document.createElement('span');
+            var updatedAt = edition.updated_at || '';
+            if (edition.status === 'final') {
+                statusPill.className = 'pill pill-final';
+                statusPill.textContent = t.finalBadge(activeYear, updatedAt);
+            } else {
+                statusPill.className = 'pill pill-provisional';
+                statusPill.textContent = t.provisionalBadge(updatedAt);
+            }
+            badges.appendChild(statusPill);
+            hero.appendChild(badges);
+
+            var summaryStr = localizedText(edition.summary);
+            if (summaryStr) {
+                var sumP = document.createElement('p');
+                sumP.className = 'hero-summary';
+                sumP.textContent = summaryStr;
+                hero.appendChild(sumP);
+            }
+            root.appendChild(hero);
+
+            // 統計サマリー帯
+            var stats = edition.stats || {};
+            var depts = Array.isArray(edition.departments) ? edition.departments : [];
+            var nonEmptyDepts = depts.filter(function (d) { return Array.isArray(d.items) && d.items.length > 0; });
+
+            var band = document.createElement('div');
+            band.className = 'summary-band';
+            [
+                { n: stats.total_reviews_in_year || 0, u: t.unitBooks, l: t.statTotal(activeYear) },
+                { n: stats.selected_count || stats.eligible_new_releases || 0, u: t.unitBooks, l: t.statNew(activeYear) },
+                { n: nonEmptyDepts.length, u: t.unitDepts, l: t.statDepts }
+            ].forEach(function (st) {
+                var cell = document.createElement('div');
+                cell.className = 'stat';
+                var num = document.createElement('div');
+                num.className = 'num';
+                num.textContent = String(st.n) + st.u;
+                var lbl = document.createElement('div');
+                lbl.className = 'lbl';
+                lbl.textContent = st.l;
+                cell.appendChild(num);
+                cell.appendChild(lbl);
+                band.appendChild(cell);
+            });
+            root.appendChild(band);
+
+            // 部門別一覧（発売日順・順不同）
+            var shownFilenames = {};
+            if (nonEmptyDepts.length) {
+                var dpSec = document.createElement('section');
+                dpSec.className = 'section-block';
+                var dpH2 = document.createElement('h2');
+                dpH2.className = 'section-title';
+                dpH2.textContent = t.deptTitle;
+                dpSec.appendChild(dpH2);
+
+                var jumpNav = document.createElement('nav');
+                jumpNav.className = 'dept-jump';
+                jumpNav.setAttribute('aria-label', t.deptTitle);
+                nonEmptyDepts.forEach(function (dept) {
+                    var ja = document.createElement('a');
+                    ja.href = '#dept-' + encodeURIComponent(dept.id);
+                    ja.textContent = localizedText(dept.title) + t.deptCount(dept.items.length);
+                    jumpNav.appendChild(ja);
+                });
+                dpSec.appendChild(jumpNav);
+
+                var isFirstCard = true;
+                nonEmptyDepts.forEach(function (dept) {
+                    var grp = document.createElement('div');
+                    grp.className = 'dept-group';
+                    grp.id = 'dept-' + dept.id;
+                    var dh3 = document.createElement('h3');
+                    dh3.className = 'dept-heading';
+                    dh3.appendChild(document.createTextNode(localizedText(dept.title)));
+                    var cntSpan = document.createElement('span');
+                    cntSpan.className = 'dept-count';
+                    cntSpan.textContent = t.deptCount(dept.items.length);
+                    dh3.appendChild(cntSpan);
+                    grp.appendChild(dh3);
+
+                    var list = document.createElement('div');
+                    list.className = 'pick-list';
+                    dept.items.forEach(function (it) {
+                        var rev = reviewMap[it.filename];
+                        if (!rev) return;
+                        shownFilenames[it.filename] = true;
+                        list.appendChild(buildPickCard(it, rev, isFirstCard));
+                        isFirstCard = false;
+                    });
+                    grp.appendChild(list);
+                    dpSec.appendChild(grp);
+                });
+                root.appendChild(dpSec);
+            }
+
+            // 手動非表示にした適格新刊がある場合のみ折りたたみアーカイブを表示（全件表示時は重複させない）
+            var archFns = Array.isArray(edition.eligible_archive_filenames) ? edition.eligible_archive_filenames : [];
+            var archRevs = archFns
+                .filter(function (fn) { return !shownFilenames[fn]; })
+                .map(function (fn) { return reviewMap[fn]; })
+                .filter(Boolean);
+            if (archRevs.length) {
+                var det = document.createElement('details');
+                det.className = 'archive-details';
+                var sum = document.createElement('summary');
+                sum.textContent = t.archiveSummary(activeYear, archRevs.length);
+                det.appendChild(sum);
+
+                var agrid = document.createElement('div');
+                agrid.className = 'archive-grid';
+                archRevs.forEach(function (r) {
+                    var ba = document.createElement('a');
+                    ba.className = 'archive-book';
+                    ba.href = C.reviewHref(r, lang);
+                    if (r.image) {
+                        var pic = document.createElement('picture');
+                        var src = document.createElement('source');
+                        src.type = 'image/webp';
+                        src.srcset = C.webpSrc(r.image);
+                        var img = document.createElement('img');
+                        img.src = r.image;
+                        img.alt = r.title || '';
+                        img.loading = 'lazy';
+                        img.decoding = 'async';
+                        pic.appendChild(src);
+                        pic.appendChild(img);
+                        ba.appendChild(pic);
+                    }
+                    var bt = document.createElement('div');
+                    bt.className = 'a-title';
+                    bt.textContent = r.title || '';
+                    var bm = document.createElement('div');
+                    bm.className = 'a-meta';
+                    bm.textContent = (r.published_date ? r.published_date + ' · ' : '') + (r.author || '');
+                    ba.appendChild(bt);
+                    ba.appendChild(bm);
+                    agrid.appendChild(ba);
+                });
+                det.appendChild(agrid);
+                root.appendChild(det);
+            }
+        }
+
+        Promise.all([
+            C.fetchReviews(),
+            fetch('data/annual_best.json', { cache: 'no-cache' }).then(function (res) {
+                if (!res.ok) throw new Error('annual_best.json fetch failed: ' + res.status);
+                return res.json();
+            })
+        ]).then(function (results) {
+            renderPage(results[0], results[1]);
+        }).catch(function () {
+            C.setMessage(document.getElementById('best-root'), 'p', 'loading', t.errMsg);
+        });
+    })();
+    </script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a68c44ce96364085982488d776f748a4"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,633 @@
+{
+  "years": [
+    2026
+  ],
+  "editions": {
+    "2026": {
+      "year": 2026,
+      "status": "provisional",
+      "updated_at": "2026-11-21",
+      "stats": {
+        "total_reviews_in_year": 319,
+        "eligible_new_releases": 27,
+        "selected_count": 27
+      },
+      "summary": {
+        "ja": "2026年に発売され、2026年中に読んで書評と4コマ漫画を公開した純粋な新刊（文庫化・再版を除く全27冊）のまとめです。恣意的な順位付けや間引きは行わず、4部門・発売日順（順不同）で今年の読書を振り返ります（12月末まで随時更新）。",
+        "en": "A complete roundup of all 27 original new Kindle books published, read, and reviewed with 4-panel comics in 2026 (excluding paperbacks and reprints), organized by category in release-date order with no arbitrary rankings. Living list updated through December.",
+        "zh-tw": "完整收錄 2026 年出版且於同年讀完並公開書評與四格漫畫的所有純新書（共 27 本，不含文庫化與再版）。不作人為篩選或排名，依四大分類與發售日順序回顧今年的閱讀收穫（12月底前持續更新）。"
+      },
+      "departments": [
+        {
+          "id": "nonfiction-society",
+          "title": {
+            "ja": "ノンフィクション・社会",
+            "en": "Nonfiction & Society",
+            "zh-tw": "非虛構與社會"
+          },
+          "items": [
+            {
+              "filename": "商人・預言者・指導者・王　リーダーは本当に歴史を動かすのか_review.md",
+              "published_date": "2026-10-23",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "「歴史を動かすのは偉人か、構造か」という古典的命題を、政治・企業・宗教・スポーツの比較分析で精密に解きほぐす大著。英雄神話を鵜呑みにも全否定もせず、個人の裁量が結果を変える条件を見極める視座は圧巻。",
+                "en": "A monumental comparative study unpacking the classic question of whether great individuals or structural forces drive history across politics, business, religion, and sports. Neither worshipping nor dismissing heroes, Diamond pinpoints the exact conditions under which individual agency alters outcomes.",
+                "zh-tw": "透過政治、企業、宗教與運動的跨領域比較，精密剖析「推動歷史的是偉人還是結構」這一經典命題。全書既不盲從也不全盤否定英雄神話，犀利指出個人裁量權得以改變結局的關鍵條件，視野宏大。"
+              },
+              "core_excerpt": {
+                "ja": "本書の問いは、リーダーが重要か否かではなく、どのような条件で結果に差を生むかである。政治、企業、宗教、スポーツを横断し、個人の能力を時代背景、タイミング、裁量との関係から捉え直す。その特徴は、伝記が描く人物の選択を、自然実験や統計分析による検証と組み合わせる点にある。",
+                "en": "The question this book asks is not whether leaders matter, but under what conditions they make a difference.",
+                "zh-tw": "本書探問的不是領導者重不重要，而是在什麼條件下，領導者會讓結果有所不同。書中橫跨政治、企業、宗教與體育領域，從時代背景、時機與自主決策空間的關係，重新理解個人的能力。本書的特色，在於將傳記所描繪的人物抉擇，結合自然實驗與統計分析加以驗證。"
+              }
+            },
+            {
+              "filename": "監督、神になる 池田高校　記憶の衝突_review.md",
+              "published_date": "2026-07-27",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "甲子園を席巻した池田高校・蔦文也監督を神壇から引きずり下ろすのでも神格化するのでもなく、関係者の食い違う証言から「神にされた人間」の複雑さを立体的に浮かび上がらせたスポーツ・ノンフィクション。",
+                "en": "Neither idolizing nor tearing down legendary Ikeda High baseball manager Fumiya Tsuta, this sports nonfiction reconstructs the human complexity of a man turned into a god through the colliding memories of those around him.",
+                "zh-tw": "既不神化也不刻意拉下神壇，而是透過相關人士彼此矛盾的記憶，立體還原甲子園名將池田高中蔦文也教練作為「被推上神壇之人」的複雜面貌，是一部深刻探討記憶與成功神話的非虛構作品。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、甲子園で三度の優勝を果たした池田高校の蔦文也監督を、単純な名将伝にも告発の対象にもせず、関係者の食い違う記憶から捉え直すノンフィクションである。献身的にボールを縫い、グラウンドを整備した姿と、黄金期以降に現場から遠ざかった姿が、同じ人物の履歴として提示される。",
+                "en": "This book is a nonfiction work that reexamines Tsuta Fumiya, the coach of Ikeda High School, which won the Koshien championship three times, not merely as a legendary figure or a target of accusations, but through the conflicting memories …",
+                "zh-tw": "本書是關於池田高校的蔦文也監督，他在甲子園獲得三次冠軍，並未將他簡單地描繪成名將或指責的對象，而是從相關者的不同記憶中重新詮釋這段歷史的非虛構作品。書中呈現了他無私地縫製球、整修場地的身影，以及在黃金時期後逐漸遠離現場的樣子，這些都是同一個人的歷程。"
+              }
+            },
+            {
+              "filename": "スキャンダル雑誌のつくりかた　『噂の眞相』人名録_review.md",
+              "published_date": "2026-07-24",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "『噂の眞相』を単純な反権力の英雄譚に美化せず、その胆力・自由な組織文化・猥雑さ・時代的な盲点まで一体として描いた人名録。媒体の思想が編集者や記者の性格・覚悟・人間関係からどう立ち上がるかを伝える。",
+                "en": "Rather than romanticizing ‘Uwasa no Shinso’ as a simple anti-establishment hero, this biographical directory captures its grit, unruly newsroom culture, vulgarity, and blind spots alike—showing how a magazine’s ethos emerges from human nerve and relationships.",
+                "zh-tw": "不將《噂の眞相》美化為單純的反權力英雄傳奇，而是透過人物誌形式，一併描繪其膽識、自由的組織文化、生猛混雜與時代盲點，呈現媒體思想如何從編輯與記者的覺悟與人際關係中成形。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、『噂の眞相』と編集者・岡留安則の軌跡を通じ、権力者に恐れられるジャーナリズムの条件を問う一冊である。政治、官僚、企業、検察、既存メディアのタブーへ踏み込む姿勢を、単なる覗き見ではなく権力監視の実践として捉えている。",
+                "en": "This book questions the conditions of journalism that instills fear in the powerful, through the trajectory of 『噂の眞相』 and its editor, 岡留安則.",
+                "zh-tw": "本書透過《噂の眞相》及編輯岡留安則的軌跡，探討了權力者所畏懼的新聞自由的條件。它不僅僅是對政治、官僚、企業、檢察及既有媒體禁忌的窺探，而是將其視為權力監視的實踐。同時，本書也不美化該雜誌的猥褻性、性表現及經營上的弱點。"
+              }
+            },
+            {
+              "filename": "「対話」がやってきた_review.md",
+              "published_date": "2026-07-24",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "「風通しよく率直に対話しよう」という耳ざわりの良い言葉が、評価制度や権限勾配を放置したまま使われるとき誰が傷つくのかを鋭く問う一冊。組織論を超えた倫理的な重みがある。",
+                "en": "A sharp inquiry into who gets hurt when feel-good calls for “open dialogue” ignore power asymmetries, evaluation systems, and retaliation risks inside organizations.",
+                "zh-tw": "犀利詰問當組織對考核制度與權力落差視而不見，卻高喊「坦率對話」的動聽口號時，究竟是誰會承受代價。兼具組織論視野與沉甸甸的倫理重量。"
+              },
+              "core_excerpt": {
+                "ja": "本書が問うのは、組織不祥事や沈黙を「風土」「意識」「コミュニケーション不足」といった抽象語で説明することの危うさである。そうした言葉は議論した感覚を生む一方、評価制度、権限、納期、配置、報復人事といった具体的な原因を見えなくする。",
+                "en": "This book questions the dangers of explaining organizational scandals and silence with abstract terms like \"culture,\" \"awareness,\" and \"lack of communication.",
+                "zh-tw": "本書所探討的是，將組織不當行為或沉默用「風土」「意識」「溝通不足」等抽象詞彙來解釋的危險性。這些詞彙雖然能引發討論的感覺，但卻使得評價制度、權限、期限、配置、報復人事等具體原因變得不明顯。作者不將不正當行為或沉默簡化為個人的弱點，而是將目光轉向使這些行為合理化的條件。"
+              }
+            },
+            {
+              "filename": "フットボール・マネー_review.md",
+              "published_date": "2026-04-20",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "現代サッカーがいかに国家資本・地政学・巨大マネーの交差点へ変貌したかを暴く決定版ノンフィクション。ピッチ上の熱狂を愛するからこそ目を背けられない構造的危機を、圧倒的な取材密度で描き切る。",
+                "en": "The definitive nonfiction account exposing how modern football has transformed into a crossroads of state capital, geopolitics, and mega-finance. With extraordinary reporting density, Delaney confronts the structural crisis that anyone who loves the game on the pitch can no longer ignore.",
+                "zh-tw": "揭露現代足球如何演變為國家資本、地緣政治與龐大金流交匯點的決定版非虛構作品。正因為熱愛球場上的狂熱，更無法迴避其背後的結構性危機，採訪密度與批判力道令人震撼。"
+              },
+              "core_excerpt": {
+                "ja": "『フットボール・マネー』は、サッカーというスポーツがいかにして国家戦略・資本・政治の交差点へと変貌したかを描く、現代サッカー批評の決定版である。著者ミゲル・デラニーは、欧州サッカーの内部構造を徹底的に分析し、クラブ経営の背後に潜む地政学的意図や資本の流れを暴き出す。",
+                "en": "『フットボール・マネー』 is a definitive critique of modern soccer, illustrating how the sport has transformed into a crossroads of national strategy, capital, and politics.",
+                "zh-tw": "《フットボール・マネー》描繪了足球這項運動如何變成國家戰略、資本與政治的交匯點，是現代足球批評的決定版。作者ミゲル・デラニー徹底分析了歐洲足球的內部結構，揭露了俱樂部經營背後潛藏的地緣政治意圖與資本流動。本書的焦點在於體育洗白、財富集中以及治理崩潰。"
+              }
+            },
+            {
+              "filename": "本を読めなくなった人たち　コスパとテキストメディアをめぐる現在形_review.md",
+              "published_date": "2026-02-10",
+              "department_id": "nonfiction-society",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "倍速視聴や要約消費が当たり前になった時代に、「長文を読むこと」がなぜ難しくなったのかを個人の怠慢ではなくメディア環境と社会構造から解き明かす、現代人の知的生存戦略の書。",
+                "en": "In an age of speed-watching and summary consumption, Inada diagnoses why reading long-form text has grown so difficult—not as personal laziness, but through media ecology and social structure.",
+                "zh-tw": "在倍速觀看與摘要消費成為日常的時代，從媒體環境與社會結構而非個人怠惰切入，剖析為何現代人越來越難閱讀長文，是一部關乎知性生存策略的社會批評。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、テキストメディアが「効率」と「共感」に支配される現代社会において、読書や文章の意味を根底から問い直す試みである。著者・稲田豊史は、スマホ文化とAIの普及がもたらした「読めない社会」の実態を、社会構造と心理の両面から描き出す。",
+                "en": "This book is an attempt to fundamentally question the meaning of reading and writing in a modern society dominated by \"efficiency\" and \"empathy\" in text media.",
+                "zh-tw": "本書是對於在「效率」與「共鳴」主導的現代社會中，重新審視閱讀與文字意義的嘗試。作者稲田豊史描繪了智慧型手機文化與AI普及所帶來的「無法閱讀社會」的實態，從社會結構與心理兩方面進行探討。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "business-tech",
+          "title": {
+            "ja": "ビジネス・AI・技術",
+            "en": "Business, AI & Tech",
+            "zh-tw": "商業・AI 與技術"
+          },
+          "items": [
+            {
+              "filename": "全部、AIに丸投げした。―気づいたら、24歳で海外ホテル暮らしの経営者になっていた―_review.md",
+              "published_date": "2026-10-21",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "生成AIの機能解説よりも、AIを「外部労働力」として前提に仕事・学習・意思決定をどう組み替えるかに焦点を当てた実践記。「まず学んでから動く」と停滞しがちな読者に、先に作って失敗から学ぶ推進力を与える。",
+                "en": "Focuses less on generative AI feature tutorials and more on restructuring work, learning, and decision-making around AI as an external workforce—giving readers stuck in “study first, act later” the momentum to build first and learn through iteration.",
+                "zh-tw": "不流於生成式 AI 的功能介紹，而是聚焦於如何將 AI 視為「外部勞動力」來重組工作、學習與決策流程。為習慣「先學好再動手」而停滯不前的讀者注入先動手實作、從失敗中修正的行動力。"
+              },
+              "core_excerpt": {
+                "ja": "本書の核心は、生成AIを便利な回答装置ではなく、面倒な実務を引き受ける「外部労働力」として捉え直す点にある。検索、整理、文章作成、コード生成などをAIへ渡し、人間は方向づけ、選択、最終責任に集中するという役割分担を提唱する。",
+                "en": "The core of this book is the rethinking of generative AI not as a convenient answering device, but as an \"external labor force\" that takes on tedious tasks.",
+                "zh-tw": "本書的核心在於重新定義生成AI的角色，不再僅僅視其為便利的回答工具，而是作為承擔繁瑣實務的「外部勞動力」。提倡將搜尋、整理、文章撰寫、程式碼生成等工作交給AI，人類則專注於方向設定、選擇及最終責任的分工。"
+              }
+            },
+            {
+              "filename": "世界史の名将たちの「戦略と戦術」　この社会で賢く生きる方法は歴史が教えてくれる_review.md",
+              "published_date": "2026-08-05",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "名将の逸話を並べるだけの軍事史ではなく、勝利の意味を最終目的・時間・資源・撤退条件から問い直す実践的な戦略論。目先の成果を追ううちに全体目的を見失いがちな場面で判断軸を与えてくれる。",
+                "en": "More than a parade of military anecdotes, this practical study of strategy redefines victory around end goals, timing, resource limits, and exit conditions—offering a clear decision framework when short-term wins threaten to obscure the bigger picture.",
+                "zh-tw": "並非單純羅列名將軼事的軍事史，而是從最終目的、時間、資源與撤退條件重新省思「何謂勝利」的實踐戰略論，為容易在追逐眼前成果時迷失全局目標的現代人提供判斷座標。"
+              },
+              "core_excerpt": {
+                "ja": "本書の核心は、世界史上の名将が残した戦略・戦術を、現代社会の困難や意思決定に役立つ原理として読み直す点にある。戦略を単なる勝利の技法とはせず、最終目的から逆算して資源、時間、対立、撤退を制御する思考法として提示している。",
+                "en": "The core of this book lies in reinterpreting the strategies and tactics left by great military leaders in world history as principles that can aid in navigating the challenges and decision-making of modern society.",
+                "zh-tw": "本書的核心在於重新詮釋世界歷史上名將所留下的戰略與戰術，作為現代社會面對困難與決策的有用原則。戰略不僅僅是勝利的技術，而是從最終目標逆推，控制資源、時間、對立與撤退的思考方式。特別重要的是，政略、戰略與戰術這三層的區分。"
+              }
+            },
+            {
+              "filename": "バイブコーディング　生成AI→チャット→エージェントによる「本番品質のソフトウェア」の未来_review.md",
+              "published_date": "2026-07-18",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "生成AIとエージェントによる開発の爆発的な加速と楽しさを肯定しつつ、同じ速度で増殖する技術的負債や説明責任にどう向き合うかを体系化した一冊。AI時代の本番品質エンジニアリングを考える最良の羅針盤。",
+                "en": "Embracing the thrilling speed of generative AI and coding agents while systematically addressing the technical debt and accountability risks that multiply just as fast—an indispensable compass for production-grade software engineering in the AI era.",
+                "zh-tw": "一方面肯定生成式 AI 與代理開發帶來的爆發性速度與樂趣，同時系統化探討如何面對以同等速度滋長的技術債與問責問題，堪稱 AI 時代追求正式環境軟體品質的最佳指南針。"
+              },
+              "core_excerpt": {
+                "ja": "本書が描くのは、開発者の仕事がコードの手入力から、AIへの指示、成果物の評価、品質への責任へ移る未来である。AIを使えば開発は速くなるが、誤生成や安易なハードコード、保守不能な実装も同じ速度で増幅される。",
+                "en": "This book envisions a future where the developer's role shifts from manual coding to instructing AI, evaluating outputs, and taking responsibility for quality.",
+                "zh-tw": "本書描繪了開發者的工作將從手動編寫代碼，轉向對AI的指示、成果物的評估以及對品質的責任的未來。使用AI可以加快開發速度，但誤生成、輕率的硬編碼和無法維護的實現也會以同樣的速度增加。"
+              }
+            },
+            {
+              "filename": "ブリリアント・ジャーク　静かにチームを壊す人たち_review.md",
+              "published_date": "2026-06-23",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "高い個人成績の陰で周囲を萎縮・疲弊させる人材の問題を、個人の性格論ではなく「何を優秀と定義し報いるか」という組織設計の課題として構造化した実践書。",
+                "en": "Reframes high-performing toxic talent (“brilliant jerks”) not as a personality problem, but as an organizational design question of how excellence is defined and rewarded.",
+                "zh-tw": "將個人業績亮眼卻在無形中令團隊萎縮耗損的「高績效毒瘤」問題，從個人性格提升至「組織如何定義並獎勵優秀」的制度設計層面加以剖析。"
+              },
+              "core_excerpt": {
+                "ja": "本書が問うのは、突出した成果を上げる人材が、本当に組織へ利益をもたらしているのかという問題である。売上や専門能力の陰で、周囲の萎縮、離職、情報共有の停滞を招く人物を「ブリリアント・ジャーク」と捉え、その有害性を動機ではなく結果から検証する。",
+                "en": "This book raises the question of whether individuals who achieve outstanding results truly benefit their organizations.",
+                "zh-tw": "本書所探討的問題是，表現卓越的人才是否真的為組織帶來利益。作者將那些在銷售或專業能力上表現突出，卻導致周圍人員萎縮、離職和信息共享停滯的人物稱為「ブリリアント・ジャーク」，並從結果而非動機來檢驗其有害性。"
+              }
+            },
+            {
+              "filename": "コンタクトセンターマネージメントの教科書――CXに革命を起こす、世界水準の成功方程式_review.md",
+              "published_date": "2026-04-27",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "従来コストセンターと見なされがちだったコンタクトセンターを、顧客体験（CX）と企業価値を生み出す戦略的ハブへ転換するための運営論と現場知見を体系化した実務書。",
+                "en": "A systematic management guide combining theory and field know-how to transform contact centers from traditional cost centers into strategic hubs that drive customer experience (CX) and enterprise value.",
+                "zh-tw": "結合管理理論與第一線實務知見，系統化闡述如何將過去被視為成本中心的客服中心，轉型為創造顧客體驗（CX）與企業價值的戰略核心。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、従来「コストセンター」として扱われてきたコンタクトセンターを、企業価値を創出する「価値のハブ」へと転換させるための体系的なマネジメント書である。著者は、CX（顧客体験）を中心に据えた経営手法を提示し、センター運営を戦略的資産として再定義する。",
+                "en": "This book serves as a systematic management guide aimed at transforming contact centers, traditionally viewed as \"cost centers,\" into \"value hubs\" that create corporate value.",
+                "zh-tw": "本書是一本系統性的管理書，旨在將傳統上被視為「成本中心」的聯絡中心轉變為創造企業價值的「價值樞紐」。作者提出了以CX（顧客體驗）為中心的經營方法，並重新定義中心運營為戰略資產。其核心觀點在於減少顧客的「麻煩」，並建立分析VOC（顧客之聲）以促進商品及服務改善的機制。"
+              }
+            },
+            {
+              "filename": "ストーリーで覚えるClaude Code開発ガイド_review.md",
+              "published_date": "2026-02-13",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "AIコーディングツールを単なる自動化装置ではなく「もう一人のエンジニア」として迎え入れるための開発フロー・チーム文化・設計姿勢を、物語形式でわかりやすく体系化した入門書。",
+                "en": "Uses an approachable story format to systematize workflows, design habits, and team culture for treating AI coding agents not as mere automation scripts, but as collaborative engineering partners.",
+                "zh-tw": "以易讀的故事形式，系統化整理將 AI 寫程式工具視為「另一位工程師」協作時的開發流程、設計思維與團隊文化，兼具實務性與可讀性的入門指南。"
+              },
+              "core_excerpt": {
+                "ja": "『ストーリーで覚えるClaude Code開発ガイド』は、AIを単なる自動化ツールではなく「もう一人のエンジニア」として扱うための実践的な開発哲学を描いた書である。著者は、AIとの「協働」を中心に据え、対話を通じて設計や判断を磨く新しい開発スタイルを提示している。",
+                "en": "『ストーリーで覚えるClaude Code開発ガイド』 is a practical guide that portrays a development philosophy for treating AI not just as an automation tool, but as \"another engineer.",
+                "zh-tw": "《ストーリーで覚えるClaude Code開発ガイド》是一本描繪將AI視為「另一位工程師」的實踐開發哲學的書籍。作者以AI的「協作」為中心，提出通過對話來磨練設計和判斷的新開發風格。"
+              }
+            },
+            {
+              "filename": "GitHub実践入門　チーム開発を成功に導くためのブランチ戦略とコードレビュー 技術の泉シリーズ_review.md",
+              "published_date": "2026-01-23",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "GitHubの操作手順にとどまらず、ブランチ戦略やコードレビューを通じてチーム内の心理的安全性と品質文化をどう育てるかをコンパクトにまとめた実践書。",
+                "en": "Goes beyond GitHub mechanics to offer a concise, practical guide on building team trust, review culture, and sustainable quality through branching strategies and constructive code reviews.",
+                "zh-tw": "不僅止於 GitHub 操作教學，更精煉整理如何透過分支策略與程式碼審查（Code Review）建立團隊信任與品質文化的實務指南。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、GitHubを単なるコード共有ツールとしてではなく、「チーム開発の文化を育てる場」として捉える実践的な入門書である。",
+                "en": "This book approaches GitHub not merely as a code-sharing tool, but as a *space for cultivating team development culture*.",
+                "zh-tw": "本書不僅將 GitHub 視為「程式碼共享工具」，更將其定位為「孕育團隊開發文化的場域」。它是一部實用導向的入門書，針對想從個人開發邁向團隊開發的讀者，系統性地解說了支撐協作的具體方法，如分支策略、程式碼審查、CI/CD 自動化等。"
+              }
+            },
+            {
+              "filename": "冨山和彦-松尾　豊-日本経済AI成長戦略_review.md",
+              "published_date": "2026-01-09",
+              "department_id": "business-tech",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "AIによる知的労働の変革（AX）を単なるデジタル化の延長ではなく、人手不足に直面する日本経済・地域産業・教育の再設計装置として位置づけた骨太な戦略論。",
+                "en": "Positions AI transformation (AX) not as a mere extension of digitization, but as a structural redesign engine for Japan’s labor-constrained economy, regional industries, and education.",
+                "zh-tw": "將 AI 帶來的知識勞動變革（AX）定位為重塑日本經濟、地方產業與教育的結構性引擎，而非單純數位化的延伸，戰略視野紮實宏觀。"
+              },
+              "core_excerpt": {
+                "ja": "『日本経済AI成長戦略』は、AIによる知的労働の代替と拡張を「AX（AIトランスフォーメーション）」と定義し、これを産業革命の最終段階と位置づける。著者の冨山和彦と松尾豊は、DXの延長線ではなく、社会構造そのものを再設計する必要性を訴える。",
+                "en": "*日本経済AI成長戦略* defines the replacement and augmentation of intellectual labor by AI as “AX (AI Transformation)” and positions it as the final stage of the Industrial Revolution.",
+                "zh-tw": "《日本経済AI成長戦略》將AI對知識勞動的替代與擴充定義為「AX（AI Transformation）」，並視之為產業革命的最終階段。作者冨山和彦與松尾豊主張，這不只是DX（數位轉型）的延伸，而是需要重新設計整個社會結構。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fiction-literature",
+          "title": {
+            "ja": "小説・文芸",
+            "en": "Fiction & Literature",
+            "zh-tw": "小說與文藝"
+          },
+          "items": [
+            {
+              "filename": "水の女王_review.md",
+              "published_date": "2026-10-21",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "PFASによる水質汚染と産業廃棄物処理の闇を起点に、自治体・巨大企業・日米関係・貧困ビジネスが絡み合う権力構造へ踏み込む迫真の社会派ミステリー。",
+                "en": "A gripping social mystery starting from PFAS water contamination and industrial waste disposal to expose an interlocking web of corporate ethics, municipal politics, and U.S.–Japan power dynamics.",
+                "zh-tw": "以 PFAS 水質汙染與事業廢棄物黑幕為起點，深入剖析地方政府、巨型企業、美日關係與貧困產業交織而成的權力結構，魄力十足的社會派推理。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、市役所職員の殺害事件を起点に、PFASによる水質汚染、産業廃棄物、巨大企業、米軍基地を結び付ける社会派ミステリーである。汚染物質を水から除去しても、使用済み活性炭の処分まで追わなければ問題は終わらないという視点が、事件の核心を形作る。",
+                "en": "This book is a socially conscious mystery that connects the murder of a city hall employee to water pollution caused by PFAS, industrial waste, large corporations, and U. S. military bases.",
+                "zh-tw": "本書以市政府職員的殺害事件為起點，將PFAS造成的水質污染、工業廢棄物、巨型企業及美軍基地聯結起來，構成一部社會派懸疑小說。即使將污染物從水中去除，若不追蹤使用過的活性碳的處理，問題也不會結束，這一觀點形成了事件的核心。"
+              }
+            },
+            {
+              "filename": "令和元年生まれ　ルリカ50歳_review.md",
+              "published_date": "2026-10-05",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "定年・派遣労働・出産規範・教育格差・身体改造といった論点を、異形化を伴う強烈な近未来物語へ束ねた社会批評小説。怪物的な身体を持つ主人公と人間を資源扱いする制度を対置し、「本当に怪物なのは何か」を突きつける。",
+                "en": "Binds retirement cutoffs, precarious labor, reproductive norms, educational inequality, and bodily modification into a fierce near-future social critique—juxtaposing a monstrously transformed protagonist against a system that treats humans as disposable resources.",
+                "zh-tw": "將退休制度、派遣勞動、生育規範、教育落差與身體改造等議題，凝聚成一部伴隨異形化的強烈近未來小說。透過擁有怪物般身軀的主角與把人當作資源管理的體制對照，詰問「真正的怪物究竟是什麼」。"
+              },
+              "core_excerpt": {
+                "ja": "本書が描くのは、労働能力によって命の価値が決まり、「定年」が事実上の人生の終点となった近未来社会である。自由や平等を掲げながら、人間を生産資源として管理する制度の暴力が、50歳のルリカの旅を通して暴かれていく。",
+                "en": "This book depicts a near-future society where the value of life is determined by labor capacity, and \"retirement age\" effectively becomes the endpoint of life.",
+                "zh-tw": "本書描繪了一個近未來社會，在這裡，生命的價值由勞動能力決定，「退休年齡」事實上成為人生的終點。儘管宣揚自由和平等，卻以制度的暴力將人類作為生產資源來管理，這一切透過50歲的ルリカ的旅程被揭露出來。"
+              }
+            },
+            {
+              "filename": "春までのセンセイ_review.md",
+              "published_date": "2026-09-16",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "闘病する国語教師と32人の中学生が過ごす最後の一年を描いた群像劇。教師が生徒を導くだけでなく、生徒たちの変化によって教師自身も限界と傲慢さに気づいていく双方向の成長が深い余韻を残す。",
+                "en": "An ensemble novel following an ailing literature teacher and thirty-two middle schoolers through their final year together. Rather than a one-way tale of an ideal mentor saving students, its mutual growth—exposing the teacher’s own blind spots—leaves a lasting resonance.",
+                "zh-tw": "描寫抱病國文教師與三十二名國中生共度最後一年的群像劇。不僅是老師引導學生，學生的蛻變也讓老師驚覺自身的傲慢與極限，雙向成長的筆觸留下深長餘韻。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、闘病する加賀美先生と三十二人の女子中学生が過ごす最後の一年を通じて、自分の人生を自分で選ぶことの重さを描く群像劇である。中心にある「我行我素」は、身勝手さではなく、自分の頭で考え、結果まで引き受ける覚悟を意味する。",
+                "en": "This book is a ensemble drama that portrays the weight of choosing one's own life through the last year spent by the ailing teacher, Kagawa-sensei, and thirty-two junior high school girls.",
+                "zh-tw": "本書透過與正在抗病的加賀美老師及三十二位女中學生共度的最後一年，描繪了選擇自己人生的重大意義。書中的「我行我素」並非自私，而是意味著要用自己的頭腦思考，並承擔結果的決心。學生們在「受歡迎者」、「配角」、「好孩子」等角色及教室的同調壓力下，逐漸獲得各自的聲音。"
+              }
+            },
+            {
+              "filename": "小説 ヒトラー　I　戦後篇_review.md",
+              "published_date": "2026-08-26",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "独裁者を理解不能な怪物として隔離するのではなく、敗戦後の混乱のなかで居場所と承認を渇望した一人の青年と、それを受け入れた社会の脆弱性を内側から描き出す重厚な歴史長編。",
+                "en": "Rather than quarantining the dictator as an incomprehensible monster, this gripping historical novel traces from within how a rootless young man craving recognition after defeat fused with the vulnerabilities of a fractured society.",
+                "zh-tw": "不將獨裁者隔離為無法理解的怪物，而是從內側深刻描繪一名在戰敗混亂中渴求歸屬與認同的青年，以及使其崛起的社會脆弱性，是一部厚重震撼的歷史長篇小說。"
+              },
+              "core_excerpt": {
+                "ja": "本書が描くのは、完成された独裁者ではなく、敗戦後の混乱のなかで居場所と自己価値を求める一人の男である。軍隊と政治集会で演説能力を認められたヒトラーは、大衆の怒りを代弁することに自らの才能を見いだしていく。",
+                "en": "What this book depicts is not a fully formed dictator, but a man seeking his place and self-worth amidst the chaos following defeat.",
+                "zh-tw": "本書描繪的不是一位已經完成的獨裁者，而是一位在戰後混亂中尋找自我價值與立足之地的男子。被軍隊和政治集會認可演講能力的希特勒，逐漸發現自己能夠代言大眾的憤怒。"
+              }
+            },
+            {
+              "filename": "はじまりのスープ、夏ゼリー_review.md",
+              "published_date": "2026-07-29",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "料理ですべての傷が癒えるという安易な物語に流されず、消えない寂しさや痛みを認めたうえで、誰かと食卓を囲みながら自分の役割と未来を選び直していく過程を温かく描いた再生の小説。",
+                "en": "Refusing the easy trope that cooking magically heals every wound, Seo acknowledges lingering hurt and loneliness while warmly tracing how sharing a table lets people choose their roles and futures anew.",
+                "zh-tw": "不落入「料理能治癒所有傷痛」的廉價套路，而是在承認無法抹滅的孤寂與傷痕之上，溫柔描繪人們如何透過同桌共食，重新選擇自己的位置與未來。"
+              },
+              "core_excerpt": {
+                "ja": "本書の核心にあるのは、親に選ばれなかった傷を抱え、人との関係から逃げてきた主人公が、料理を通して他者と結び直されていく過程である。スープやゼリーは単なる食べ物ではなく、言葉にならない記憶や気遣いを運ぶ媒体として機能する。",
+                "en": "At the heart of this book is the journey of a protagonist who carries the wounds of being unchosen by their parents and has been escaping from relationships. Through cooking, they reconnect with others.",
+                "zh-tw": "本書的核心在於，抱著未被父母選擇的傷痛、逃避人際關係的主角，透過料理重新與他人建立聯繫的過程。湯和果凍不僅僅是食物，而是承載著無法言喻的記憶和關懷的媒介。某人的「好吃」肯定了製作者的勞動和存在，而等待的人則成為持續工作的力量。"
+              }
+            },
+            {
+              "filename": "夏帆―The Tale of KAHO―_review.md",
+              "published_date": "2026-07-03",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "村上春樹が女性を主人公に据えた初の長編。他者からの残酷な規定や喪失の空白を抱えながら、現実と異界のあわいで自分自身の「顔」を引き受け直していく静かな強さが胸に残る。",
+                "en": "Haruki Murakami’s first full-length novel with a female protagonist, quietly tracing how Kaho reclaims her own “face” across the threshold between everyday reality and the uncanny.",
+                "zh-tw": "村上春樹首部以女性為主角的長篇小說。描寫背負他人殘酷評價與失落空白的夏帆，在現實與異界交界處重新奪回屬於自己「面孔」的靜謐力量。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、他者から「醜い」と規定された夏帆が、揺らいだ自己像を引き受け直し、自分自身の「顔」を獲得していく物語である。その顔とは生来の容貌ではなく、希望や悲しみ、選択や失敗を重ねることで形づくられる、生の履歴そのものを指す。",
+                "en": "This book tells the story of Kaho, who is labeled \"ugly\" by others, as she redefines her wavering self-image and acquires her own \"face.",
+                "zh-tw": "本書講述了被他人定義為「醜陋」的夏帆，如何重新接受搖擺不定的自我形象，並獲得自己的「面孔」。這個面孔並非天生的容貌，而是透過希望、悲傷、選擇和失敗的累積所形成的生命歷程。異界的展開中出現了名為蟻、捷豹、白蟻女王和自稱守護天使的男子，故意模糊善惡和真偽的界限。"
+              }
+            },
+            {
+              "filename": "一滴の沈黙_review.md",
+              "published_date": "2026-06-05",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "多文化が交錯する高田馬場の殺人事件を起点に、格差・就活戦線・都市と地方の断絶のなかで沈黙を強いられる若者たちの痛みと尊厳を見つめた社会派ミステリー。",
+                "en": "Starting from murders in multicultural Takadanobaba, Aiba examines economic inequality, job-hunting pressures, and the quiet erosion of dignity among young people caught between urban and regional divides.",
+                "zh-tw": "以多元文化交錯的高田馬場命案為起點，凝視在經濟落差、求職競爭與城鄉斷裂中被迫沉默的年輕世代之痛與尊嚴，筆觸沉靜而銳利的社會派推理。"
+              },
+              "core_excerpt": {
+                "ja": "『一滴の沈黙』は、格差と閉塞感に覆われた現代日本を背景に、若者たちの「報われない努力」と「失われた尊厳」を描く社会派ミステリである。舞台は多文化が交錯する高田馬場。そこでは中国人留学生と日本人学生が同じ空間で生きながら、異なる現実に直面している。",
+                "en": "『一滴の沈黙』 is a socially conscious mystery set against the backdrop of modern Japan, which is shrouded in disparity and a sense of stagnation, depicting the \"unrewarded efforts\" and \"lost dignity\" of young people.",
+                "zh-tw": "《一滴の沈黙》是一部以現代日本的貧富差距和閉塞感為背景，描繪年輕人「無法得到回報的努力」和「失去的尊嚴」的社會派懸疑小說。故事舞台設在多元文化交織的高田馬場，在這裡，中國留學生和日本學生在同一空間中生活，卻面對著不同的現實。"
+              }
+            },
+            {
+              "filename": "陽の光が消えた町で_review.md",
+              "published_date": "2026-05-21",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "文明崩壊や停電といったディストピア的状況を舞台にしながら、暴力ではなく人間の優しさ・創意工夫・相互扶助の可能性を静かな筆致で掘り下げた、ヒューゴー賞・ネビュラ賞作家による珠玉のSF短編集。",
+                "en": "Set amid blackouts and societal collapse, this SF collection by Hugo- and Nebula-winner Naomi Kritzer quietly explores not brutality, but human kindness, ingenuity, and mutual aid in rebuilding community.",
+                "zh-tw": "雖以停電與社會崩解等反烏托邦情境為舞台，雨果獎與星雲獎作家克リッツァー卻以靜謐筆觸挖掘人類的善意、巧思與互助精神，餘韻悠長的科幻短篇集。"
+              },
+              "core_excerpt": {
+                "ja": "『陽の光が消えた町で』は、文明の崩壊後の世界を舞台に、人間がいかにして「共同体」「倫理」「希望」を再構築していくかを描く物語集である。停電と物資不足に覆われたセントポールの町で、住民たちは助け合いながら新しい生活の形を模索する。",
+                "en": "『陽の光が消えた町で』 is a collection of stories set in a post-apocalyptic world, depicting how humanity reconstructs \"community,\" \"ethics,\" and \"hope. \" In the town of St.",
+                "zh-tw": "《陽の光が消えた町で》是一部以文明崩壞後的世界為背景，描繪人類如何重建「共同體」、「倫理」和「希望」的故事集。在停電和物資短缺的聖保羅鎮，居民們互相幫助，探索新的生活方式。整部作品貫穿著一個倫理性問題：AI和科學技術如何理解人類的幸福，應該介入到什麼程度。"
+              }
+            },
+            {
+              "filename": "練馬純情伝_review.md",
+              "published_date": "2026-04-22",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "昭和40年代の練馬を舞台に、漫画という表現にすべてを賭けた若き創作者たちの貧困・矜持・葛藤を実話ベースで熱く描き出した青春群像小説。",
+                "en": "Set in late-1960s Nerima and inspired by true events, this vibrant youth ensemble novel portrays aspiring manga artists betting everything on their craft amid poverty, rivalry, and creative pride.",
+                "zh-tw": "以昭和四十年代的練馬為舞台，改編自真實故事，熱血描繪將一切賭在漫畫創作上的年輕創作者們在貧困、自尊與理想間掙扎的青春群像小說。"
+              },
+              "core_excerpt": {
+                "ja": "『練馬純情伝』は、昭和40年代の練馬を舞台に、漫画という新しい芸術にすべてを賭けた若者たちの青春群像を描く物語である。貧困と夢、理想と現実の狭間で葛藤する彼らの姿を通して、「創作とは何か」「生きるとは何か」という根源的な問いが浮かび上がる。",
+                "en": "\"練馬純情伝\" is a story set in the 1960s in Nerima, depicting the青春群像 of young people who bet everything on the new art of manga.",
+                "zh-tw": "《練馬純情傳》以昭和40年代的練馬為背景，描繪了一群將漫畫這一新藝術視為一切的年輕人的青春故事。透過他們在貧困與夢想、理想與現實之間的掙扎，浮現出「創作是什麼」「生活是什麼」這些根本性的問題。本作的核心在於將創作視為一種崇高的行為，而非單純的勞動或職業。"
+              }
+            },
+            {
+              "filename": "釣り侍_review.md",
+              "published_date": "2026-02-18",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "戦のない泰平の世に生きる武士たちが、一見穏やかな「釣り」という真剣勝負を通じて己の矜持と生きる意味を見つめ直す、静謐で味わい深い時代小説。",
+                "en": "In an era of prolonged peace without battlefields, samurai rediscover pride and purpose through the quiet yet life-or-death intensity of angling—a serene, mature historical novel by Kenichi Sato.",
+                "zh-tw": "描寫身處無戰事太平盛世的武士們，如何透過看似平靜卻暗藏勝負張力的「釣魚」找回自身矜持與生存意義，筆致靜謐而韻味深厚的時代小說。"
+              },
+              "core_excerpt": {
+                "ja": "『釣り侍』は、泰平の世に生きる武士たちが、「釣り」という一見穏やかな行為を通じて己の矜持を取り戻そうとする物語である。戦のない時代において、武士がいかに自らの存在意義を見出すかという問いが、全編を貫いている。",
+                "en": "*釣り侍* portrays samurai living in an era of peace who seek to reclaim their pride through the seemingly tranquil act of fishing. The story revolves around the question of how a warrior can find meaning in a world without war.",
+                "zh-tw": "《釣り侍》描寫的是生活在太平盛世中的武士們，如何透過「釣魚」這看似平和的行為，重新找回自身的尊嚴。全書貫穿著一個問題：在沒有戰爭的時代，武士要如何尋找存在的意義？主角前原又左衛門將釣魚視為與「戰鬥」同義的修行，在與自然對峙的過程中鍛鍊自我。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "essay-life",
+          "title": {
+            "ja": "エッセイ・暮らし",
+            "en": "Essays & Lifestyle",
+            "zh-tw": "散文與生活"
+          },
+          "items": [
+            {
+              "filename": "明るいトーニョー生活_review.md",
+              "published_date": "2026-09-07",
+              "department_id": "essay-life",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "糖尿病との向き合いを単なる数値管理や節制談に終わらせず、「自分の身体と人生の主導権をどう取り戻すか」という等身大の問いへ深めた軽やかで誠実な闘病・生活エッセイ。",
+                "en": "Turns living with diabetes from a tale of numbers and restriction into a candid, wryly upbeat inquiry into reclaiming agency over one’s own body and everyday life.",
+                "zh-tw": "不將面對糖尿病的過程侷限於數值管理與節制飲食，而是深化為「如何奪回身體與人生主導權」的誠實提問，筆調輕快而真摯的生活散文。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、糖尿病への取り組みを通じて、自分の命に自分で関与する実感を取り戻そうとする記録である。父の療養への違和感を背景に、著者は治療を受けるだけの立場にとどまらず、食生活を変え、医療者に問いを投げかける。",
+                "en": "This book chronicles the author’s efforts to regain a sense of agency over his own life through managing diabetes.",
+                "zh-tw": "本書記錄了作者如何透過面對糖尿病，試著重新找回親自參與、掌握自身生命的實感。由於對父親療養過程中的某些安排感到不解，作者不再甘於只是接受治療，而是改變飲食習慣，並主動向醫療人員提問。這個過程浮現出一個問題：檢驗數值改善，並不等於能夠認同自己的生活、安心過日子。"
+              }
+            },
+            {
+              "filename": "このロボで、行けるところまで行くしかないのだ。_review.md",
+              "published_date": "2026-08-19",
+              "department_id": "essay-life",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "思いどおりにならない中年の身体を「故障を抱えた巨大ロボット」に見立て、衰えや孤独を無理に美化せず、湯豆腐や散歩や酒場の記憶とともに生き延びる手触りを綴った滋味深いエッセイ。",
+                "en": "Likening an unruly middle-aged body to a glitchy giant robot, Suzuki writes without false cheer about aging, solitude, boiled tofu, walks, and neighborhood bars—an essay collection full of quiet warmth.",
+                "zh-tw": "將步入中年、不再聽使喚的身體比作「帶著故障的巨大機器人」，不強行美化衰老與孤獨，從湯豆腐、散步與酒館記憶中拾起生活實感，滋味深長。"
+              },
+              "core_excerpt": {
+                "ja": "本書が描くのは、身体の衰え、家族との距離、仕事の失敗、身近な人や場所の喪失に直面する中年期の実感である。著者は身体を思いどおりにならない巨大ロボットに見立て、故障を抱えながらも、この機体と協働して先へ進むほかないと考える。そこに単純な克服や前向きさはない。",
+                "en": "This book portrays the feelings of middle age as one faces physical decline, distance from family, work failures, and the loss of familiar people and places.",
+                "zh-tw": "本書描繪的是中年期面對身體衰退、家庭距離、工作失敗以及身邊人事物的喪失所帶來的真實感受。作者將身體比作一個無法隨心所欲的巨大機器人，認為在面對故障時，唯有與這個機體協作，才能繼續向前。這裡並沒有簡單的克服或積極向上的態度。"
+              }
+            },
+            {
+              "filename": "巨人をクビになりハローワークに通った男が、工場勤務で見つけた“本当の幸せ”_review.md",
+              "published_date": "2026-02-16",
+              "department_id": "essay-life",
+              "added_badge": {
+                "ja": "",
+                "en": "",
+                "zh-tw": ""
+              },
+              "comment": {
+                "ja": "戦力外通告からハローワークを経て工場勤務へ転身した元プロ野球投手が、華やかな舞台を降りた後の現場で「誠実に働くこと」と等身大の幸福を見出していく率直な再生の記録。",
+                "en": "After being cut from pro baseball and visiting the public employment office, former Giants pitcher Seiji Tahara finds grounded meaning and quiet happiness on the factory floor—a candid memoir of second chapters.",
+                "zh-tw": "從職棒戰力外通告、走進就業服務站到轉往工廠任職，前讀賣巨人隊投手坦率記錄走下華麗舞台後，在日常勞動現場重新發現「踏實工作」與真實幸福的再生歷程。"
+              },
+              "core_excerpt": {
+                "ja": "本書は、元巨人軍投手・田原誠次がプロ野球選手としてのキャリアを終え、ハローワークを経て工場勤務へと転身する実話をもとに、「働くこと」と「幸せ」の再定義を描いた一冊である。華やかな舞台を去った後にこそ見えてくる人生の本質を、率直で温かい語り口で綴っている。",
+                "en": "This book is based on the true story of former Yomiuri Giants pitcher Seiji Tahara, who, after ending his professional baseball career, went through Hello Work (Japan’s employment office) and transitioned to a job at a factory.",
+                "zh-tw": "本書以前巨人隊投手田原誠次的真實經歷為基礎，描寫他結束職業棒球生涯、經歷職業介紹所後轉職至工廠工作的故事，重新定義了「工作」與「幸福」的意義。離開華麗舞台之後所看見的人生本質，透過坦率而溫暖的筆觸娓娓道來。"
+              }
+            }
+          ]
+        }
+      ],
+      "eligible_archive_filenames": [
+        "商人・預言者・指導者・王　リーダーは本当に歴史を動かすのか_review.md",
+        "全部、AIに丸投げした。―気づいたら、24歳で海外ホテル暮らしの経営者になっていた―_review.md",
+        "水の女王_review.md",
+        "令和元年生まれ　ルリカ50歳_review.md",
+        "春までのセンセイ_review.md",
+        "明るいトーニョー生活_review.md",
+        "小説 ヒトラー　I　戦後篇_review.md",
+        "このロボで、行けるところまで行くしかないのだ。_review.md",
+        "世界史の名将たちの「戦略と戦術」　この社会で賢く生きる方法は歴史が教えてくれる_review.md",
+        "はじまりのスープ、夏ゼリー_review.md",
+        "監督、神になる 池田高校　記憶の衝突_review.md",
+        "スキャンダル雑誌のつくりかた　『噂の眞相』人名録_review.md",
+        "「対話」がやってきた_review.md",
+        "バイブコーディング　生成AI→チャット→エージェントによる「本番品質のソフトウェア」の未来_review.md",
+        "夏帆―The Tale of KAHO―_review.md",
+        "ブリリアント・ジャーク　静かにチームを壊す人たち_review.md",
+        "一滴の沈黙_review.md",
+        "陽の光が消えた町で_review.md",
+        "コンタクトセンターマネージメントの教科書――CXに革命を起こす、世界水準の成功方程式_review.md",
+        "練馬純情伝_review.md",
+        "フットボール・マネー_review.md",
+        "釣り侍_review.md",
+        "巨人をクビになりハローワークに通った男が、工場勤務で見つけた“本当の幸せ”_review.md",
+        "ストーリーで覚えるClaude Code開発ガイド_review.md",
+        "本を読めなくなった人たち　コスパとテキストメディアをめぐる現在形_review.md",
+        "GitHub実践入門　チーム開発を成功に導くためのブランチ戦略とコードレビュー 技術の泉シリーズ_review.md",
+        "冨山和彦-松尾　豊-日本経済AI成長戦略_review.md"
+      ]
+    }
+  }
+}

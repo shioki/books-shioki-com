@@ -9,6 +9,7 @@
 
   var NAV_ITEMS = [
     { href: '/',                  ja: 'トップ',           en: 'Home',       'zh-tw': '首頁' },
+    { href: '/best.html',         ja: '年間お勧め',       en: 'Recommended', 'zh-tw': '年度推薦' },
     { href: '/milestone.html',    ja: '300記念',          en: '300 Books',  'zh-tw': '300 紀念' },
     { href: '/authors.html',      ja: 'よく読む著者',     en: 'Authors',    'zh-tw': '常讀作者' },
     { href: '/shelves.html',      ja: 'テーマ棚',         en: 'Shelves',    'zh-tw': '主題書架' },
