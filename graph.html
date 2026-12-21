@@ -230,18 +230,24 @@
             });
 
             // 凡例
-            var legend = document.getElementById('legend');
-            Object.keys(colorMap).forEach(function (cat) {
+            function legendItem(color, label) {
                 var item = document.createElement('span');
                 item.className = 'legend-item';
-                item.innerHTML = '<span class="legend-dot" style="background:' + colorMap[cat] + '"></span>' +
-                    C.escapeHtml(C.catLabel(cat, lang));
-                legend.appendChild(item);
+                var dot = document.createElement('span');
+                dot.className = 'legend-dot';
+                if (PALETTE.indexOf(color) !== -1 || color === OTHER_COLOR) {
+                    dot.style.backgroundColor = color;
+                }
+                item.appendChild(dot);
+                item.appendChild(document.createTextNode(label));
+                return item;
+            }
+
+            var legend = document.getElementById('legend');
+            Object.keys(colorMap).forEach(function (cat) {
+                legend.appendChild(legendItem(colorMap[cat], C.catLabel(cat, lang)));
             });
-            var other = document.createElement('span');
-            other.className = 'legend-item';
-            other.innerHTML = '<span class="legend-dot" style="background:' + OTHER_COLOR + '"></span>' + C.escapeHtml(t.other);
-            legend.appendChild(other);
+            legend.appendChild(legendItem(OTHER_COLOR, t.other));
         }
 
         C.fetchReviews().then(build).catch(function () {
