@@ -1,5 +1,58 @@
 [
   {
+    "title": "落語家が教える「うまく話す」より大切なこと",
+    "author": "立川 談慶",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T14:15:15.093109",
+    "filename": "落語家が教える「うまく話す」より大切なこと_review.md",
+    "image": "images/reviews/落語家が教える「うまく話す」より大切なこと_4panel.png",
+    "languages": [
+      "ja",
+      "en",
+      "zh-tw"
+    ],
+    "categories": [
+      "文学・評論",
+      "小説・文芸",
+      "日本の小説・文芸"
+    ],
+    "category": "小説",
+    "author_roles": {
+      "立川 談慶": "著"
+    },
+    "asin": "B0HWCSQS4Q",
+    "published_date": "2026-12-01",
+    "reprint_suspect": false,
+    "reprint_reason": "",
+    "related": [
+      {
+        "filename": "小説 ヒトラー　I　戦後篇_review.md",
+        "score": 1.0,
+        "method": "meta"
+      },
+      {
+        "filename": "はじまりのスープ、夏ゼリー_review.md",
+        "score": 1.0,
+        "method": "meta"
+      },
+      {
+        "filename": "夏帆―The Tale of KAHO―_review.md",
+        "score": 1.0,
+        "method": "meta"
+      },
+      {
+        "filename": "サーラレーオ_review.md",
+        "score": 1.0,
+        "method": "meta"
+      },
+      {
+        "filename": "ガラパゴス 上_review.md",
+        "score": 1.0,
+        "method": "meta"
+      }
+    ]
+  },
+  {
     "title": "この家に生まれたことが失敗だった？",
     "author": "群 ようこ",
     "date": "2026-12-31",
