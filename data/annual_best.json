@@ -6,16 +6,16 @@
     "2026": {
       "year": 2026,
       "status": "provisional",
-      "updated_at": "2026-11-21",
+      "updated_at": "2026-12-31",
       "stats": {
-        "total_reviews_in_year": 319,
-        "eligible_new_releases": 27,
-        "selected_count": 27
+        "total_reviews_in_year": 321,
+        "eligible_new_releases": 29,
+        "selected_count": 29
       },
       "summary": {
-        "ja": "2026年に発売され、2026年中に読んで書評と4コマ漫画を公開した純粋な新刊（文庫化・再版を除く全27冊）のまとめです。恣意的な順位付けや間引きは行わず、4部門・発売日順（順不同）で今年の読書を振り返ります（12月末まで随時更新）。",
-        "en": "A complete roundup of all 27 original new Kindle books published, read, and reviewed with 4-panel comics in 2026 (excluding paperbacks and reprints), organized by category in release-date order with no arbitrary rankings. Living list updated through December.",
-        "zh-tw": "完整收錄 2026 年出版且於同年讀完並公開書評與四格漫畫的所有純新書（共 27 本，不含文庫化與再版）。不作人為篩選或排名，依四大分類與發售日順序回顧今年的閱讀收穫（12月底前持續更新）。"
+        "ja": "2026年に発売され、2026年中に読んで書評と4コマ漫画を公開した純粋な新刊（文庫化・再版を除く全29冊）のまとめです。恣意的な順位付けや間引きは行わず、4部門・発売日順（順不同）で今年の読書を振り返ります（12月末まで随時更新）。",
+        "en": "A complete roundup of all 29 original new Kindle books published, read, and reviewed with 4-panel comics in 2026 (excluding paperbacks and reprints), organized by category in release-date order with no arbitrary rankings. Living list updated through December.",
+        "zh-tw": "完整收錄 2026 年出版且於同年讀完並公開書評與四格漫畫的所有純新書（共 29 本，不含文庫化與再版）。不作人為篩選或排名，依四大分類與發售日順序回顧今年的閱讀收穫（12月底前持續更新）。"
       },
       "departments": [
         {
@@ -102,7 +102,7 @@
               },
               "core_excerpt": {
                 "ja": "本書が問うのは、組織不祥事や沈黙を「風土」「意識」「コミュニケーション不足」といった抽象語で説明することの危うさである。そうした言葉は議論した感覚を生む一方、評価制度、権限、納期、配置、報復人事といった具体的な原因を見えなくする。",
-                "en": "This book questions the dangers of explaining organizational scandals and silence with abstract terms like \"culture,\" \"awareness,\" and \"lack of communication.",
+                "en": "This book questions the dangers of explaining organizational scandals and silence with abstract terms like \"culture,\" \"awareness,\" and \"lack of communication.\"",
                 "zh-tw": "本書所探討的是，將組織不當行為或沉默用「風土」「意識」「溝通不足」等抽象詞彙來解釋的危險性。這些詞彙雖然能引發討論的感覺，但卻使得評價制度、權限、期限、配置、報復人事等具體原因變得不明顯。作者不將不正當行為或沉默簡化為個人的弱點，而是將目光轉向使這些行為合理化的條件。"
               }
             },
@@ -272,7 +272,7 @@
               },
               "core_excerpt": {
                 "ja": "『ストーリーで覚えるClaude Code開発ガイド』は、AIを単なる自動化ツールではなく「もう一人のエンジニア」として扱うための実践的な開発哲学を描いた書である。著者は、AIとの「協働」を中心に据え、対話を通じて設計や判断を磨く新しい開発スタイルを提示している。",
-                "en": "『ストーリーで覚えるClaude Code開発ガイド』 is a practical guide that portrays a development philosophy for treating AI not just as an automation tool, but as \"another engineer.",
+                "en": "『ストーリーで覚えるClaude Code開発ガイド』 is a practical guide that portrays a development philosophy for treating AI not just as an automation tool, but as \"another engineer.\"",
                 "zh-tw": "《ストーリーで覚えるClaude Code開発ガイド》是一本描繪將AI視為「另一位工程師」的實踐開發哲學的書籍。作者以AI的「協作」為中心，提出通過對話來磨練設計和判斷的新開發風格。"
               }
             },
@@ -326,6 +326,26 @@
             "zh-tw": "小說與文藝"
           },
           "items": [
+            {
+              "filename": "落語家が教える「うまく話す」より大切なこと_review.md",
+              "published_date": "2026-12-01",
+              "department_id": "fiction-literature",
+              "added_badge": {
+                "ja": "12月追加",
+                "en": "Added in Dec",
+                "zh-tw": "12月新增"
+              },
+              "comment": {
+                "ja": "受講生3人の小さな話し方講座を舞台に、古典落語五席から「間」や聞くことの意味をほどいていく物語。流暢さを競うのではなく、相手の言葉を待つ優しさへ目を向けさせ、不器用なままでも人とつながれると思わせてくれる。",
+                "en": "Set in a small speaking class with just three students, this novel draws on five classic rakugo tales to explore pauses and the meaning of listening. It turns our attention from fluency to the kindness of waiting for another person’s words, suggesting that even the awkward can connect just as they are.",
+                "zh-tw": "故事以僅有三名學員的小型說話課為舞台，從五段古典落語中細細解開「停頓」與傾聽的意義。不比誰說得流利，而是讓人看見等待對方開口的溫柔，相信即使笨拙，也能與人建立連結。"
+              },
+              "core_excerpt": {
+                "ja": "会話が途切れると、つい自分の話し下手を責めてしまう。本書はそこで、うまく話せたかではなく、相手が話に加われる余地があったかと問い直す。落語家の蘭介が五席の古典落語を題材に開く講座と、受講生の日常を行き来しながら、その違いを描く一冊だ。",
+                "en": "When a conversation stalls, it’s easy to blame ourselves for not being better at talking. This book asks a different question: not “Did I speak well?” but “Did I leave room for the other person to join in?”",
+                "zh-tw": "聊天一冷場，我們往往忍不住怪自己不會說話。這本書卻換了個問法：重點不是自己說得好不好，而是有沒有留給對方加入對話的空間。書中在落語表演者蘭介以五段經典落語開設的課程與學員的日常生活之間穿梭，描繪這兩種想法帶來的不同。"
+              }
+            },
             {
               "filename": "水の女王_review.md",
               "published_date": "2026-10-21",
@@ -442,7 +462,7 @@
               },
               "core_excerpt": {
                 "ja": "本書は、他者から「醜い」と規定された夏帆が、揺らいだ自己像を引き受け直し、自分自身の「顔」を獲得していく物語である。その顔とは生来の容貌ではなく、希望や悲しみ、選択や失敗を重ねることで形づくられる、生の履歴そのものを指す。",
-                "en": "This book tells the story of Kaho, who is labeled \"ugly\" by others, as she redefines her wavering self-image and acquires her own \"face.",
+                "en": "This book tells the story of Kaho, who is labeled \"ugly\" by others, as she redefines her wavering self-image and acquires her own \"face.\"",
                 "zh-tw": "本書講述了被他人定義為「醜陋」的夏帆，如何重新接受搖擺不定的自我形象，並獲得自己的「面孔」。這個面孔並非天生的容貌，而是透過希望、悲傷、選擇和失敗的累積所形成的生命歷程。異界的展開中出現了名為蟻、捷豹、白蟻女王和自稱守護天使的男子，故意模糊善惡和真偽的界限。"
               }
             },
@@ -482,7 +502,7 @@
               },
               "core_excerpt": {
                 "ja": "『陽の光が消えた町で』は、文明の崩壊後の世界を舞台に、人間がいかにして「共同体」「倫理」「希望」を再構築していくかを描く物語集である。停電と物資不足に覆われたセントポールの町で、住民たちは助け合いながら新しい生活の形を模索する。",
-                "en": "『陽の光が消えた町で』 is a collection of stories set in a post-apocalyptic world, depicting how humanity reconstructs \"community,\" \"ethics,\" and \"hope. \" In the town of St.",
+                "en": "『陽の光が消えた町で』 is a collection of stories set in a post-apocalyptic world, depicting how humanity reconstructs \"community,\" \"ethics,\" and \"hope.\" In the town of St.",
                 "zh-tw": "《陽の光が消えた町で》是一部以文明崩壞後的世界為背景，描繪人類如何重建「共同體」、「倫理」和「希望」的故事集。在停電和物資短缺的聖保羅鎮，居民們互相幫助，探索新的生活方式。整部作品貫穿著一個倫理性問題：AI和科學技術如何理解人類的幸福，應該介入到什麼程度。"
               }
             },
@@ -557,6 +577,26 @@
               }
             },
             {
+              "filename": "この家に生まれたことが失敗だった？_review.md",
+              "published_date": "2026-08-19",
+              "department_id": "essay-life",
+              "added_badge": {
+                "ja": "12月追加",
+                "en": "Added in Dec",
+                "zh-tw": "12月新增"
+              },
+              "comment": {
+                "ja": "家族への感謝と怒りのどちらも手放さず、70年あまりの「失敗」を軽やかに振り返るエッセイ。転職もローンもネコとの暮らしも笑いを交えて語りながら、引き受けるものと距離を置くものを自分で選ぶ大切さを伝える。",
+                "en": "An essay that looks back lightly on more than seventy years of “failures,” letting go of neither gratitude nor anger toward family. With humor, Mure recounts job changes, a mortgage, and life with her cat, showing why it matters to choose for yourself what to take on and what to keep at a distance.",
+                "zh-tw": "對家人的感謝與憤怒都不輕易放下，以輕快筆調回顧七十多年來種種「失敗」的散文。換工作、背房貸、與貓同住的日子，都在笑談中娓娓道來，也道出自己選擇承擔什麼、與什麼保持距離的重要。"
+              },
+              "core_excerpt": {
+                "ja": "生まれた家を肯定できないことと、自分の人生を失敗とみなすことは別である。群ようこは、親が本を買い続けてくれたことに感謝しながら、実家のローンを完済しても消えなかった怒りを隠さない。一方、失敗だと思っていた転職で覚えたことは、後に本の雑誌社で役に立った。",
+                "en": "Not being able to make peace with the family you were born into is not the same as seeing your life as a failure.",
+                "zh-tw": "無法認同自己出生的家庭，並不等於認定自己的人生是場失敗。群ようこ感謝父母一直願意買書給她，卻也不掩飾那份即使繳清了老家房貸，依然沒有消散的憤怒。另一方面，那次曾被她視為失敗的轉職，讓她學到了一些東西，後來在一本談書的雜誌社派上了用場。"
+              }
+            },
+            {
               "filename": "このロボで、行けるところまで行くしかないのだ。_review.md",
               "published_date": "2026-08-19",
               "department_id": "essay-life",
@@ -600,6 +640,7 @@
         }
       ],
       "eligible_archive_filenames": [
+        "落語家が教える「うまく話す」より大切なこと_review.md",
         "商人・預言者・指導者・王　リーダーは本当に歴史を動かすのか_review.md",
         "全部、AIに丸投げした。―気づいたら、24歳で海外ホテル暮らしの経営者になっていた―_review.md",
         "水の女王_review.md",
@@ -608,6 +649,7 @@
         "明るいトーニョー生活_review.md",
         "小説 ヒトラー　I　戦後篇_review.md",
         "このロボで、行けるところまで行くしかないのだ。_review.md",
+        "この家に生まれたことが失敗だった？_review.md",
         "世界史の名将たちの「戦略と戦術」　この社会で賢く生きる方法は歴史が教えてくれる_review.md",
         "はじまりのスープ、夏ゼリー_review.md",
         "監督、神になる 池田高校　記憶の衝突_review.md",
