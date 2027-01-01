@@ -260,6 +260,7 @@
         footer { margin-top: auto; padding: 2rem 1rem; color: var(--color-neutral-solid-gray-536); font-size: 0.8rem; text-align: center; }
         footer a { color: var(--color-primitive-blue-800); text-decoration: none; }
         footer a:hover { text-decoration: underline; }
+        .associate-disclosure { margin: 0.75rem 1rem; font-size: 0.875rem; line-height: 1.6; color: var(--color-neutral-solid-gray-600); text-align: center; }
 
         @media (max-width: 680px) {
             .pick-card { grid-template-columns: 1fr; }
@@ -274,6 +275,7 @@
     <div id="site-nav"></div>
     <script src="/assets/js/site-common.js?v=5"></script>
     <script src="/assets/js/nav.js?v=4"></script>
+    <p class="associate-disclosure" data-associate-disclosure hidden>Amazon のアソシエイトとして、shiokiは適格販売により収入を得ています。</p>
     <div class="container">
         <div class="top-bar">
             <nav class="year-tabs" id="year-tabs" aria-label="年切り替え"></nav>
@@ -294,6 +296,7 @@
         <a href="https://shioki.com/">shioki.com</a>
         &middot;
         <a href="https://shioki.com/#privacy">プライバシー</a>
+        <p class="associate-disclosure" data-associate-disclosure hidden>Amazon のアソシエイトとして、shiokiは適格販売により収入を得ています。</p>
     </footer>
 
     <script>
@@ -746,6 +749,8 @@
         });
     })();
     </script>
+    <script src="/assets/js/associate-config.js" defer></script>
+    <script src="/assets/js/amazon-associate.js" defer></script>
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a68c44ce96364085982488d776f748a4"}'></script>
 <!-- End Cloudflare Web Analytics -->

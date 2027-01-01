@@ -44,6 +44,20 @@ body.markdown-page {
   color: var(--color-neutral-solid-gray-600);
 }
 
+.associate-link {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.35rem;
+}
+
+.associate-disclosure {
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-neutral-solid-gray-600);
+}
+
 .site-nav {
   max-width: 800px;
   width: 100%;

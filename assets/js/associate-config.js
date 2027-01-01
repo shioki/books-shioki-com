@@ -1,5 +1,5 @@
 window.SHIOKI_ASSOCIATE = {
-  tag: '',
-  enabled: false,
+  tag: 'shioki2027-22',
+  enabled: true,
   siteHost: 'books.shioki.com'
 };
