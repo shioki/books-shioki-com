@@ -50,7 +50,12 @@
         "score": 1.0,
         "method": "meta"
       }
-    ]
+    ],
+    "practice": {
+      "ja": "今日中に、相手も話せる話題を一つ用意する。初対面なら、参加した催しや共通の仕事など、双方が自分の経験を語れる題材を選ぶ。",
+      "en": "Today, have one topic the other person can contribute to. If you’re meeting someone for the first time, choose something you both have experience with, such as an event you attended or work you have in common.",
+      "zh_tw": "今天就準備一個對方也有話可說的話題。初次見面時，可以聊聊彼此都參加過的活動，或工作上的共同經驗，讓雙方都有機會說說自己的經歷。"
+    }
   },
   {
     "title": "この家に生まれたことが失敗だった？",
@@ -104,7 +109,12 @@
         "score": 1.0,
         "method": "meta"
       }
-    ]
+    ],
+    "practice": {
+      "ja": "今日中に、生活費を二通りで見積もる。今の暮らしにかかる月額と、支出を抑えた場合の月額を書き出す。",
+      "en": "Today, work out two versions of your monthly budget. Write down what you spend now and what you’d spend if you cut back.",
+      "zh_tw": "今天就試算兩種生活費。分別列出維持目前生活方式和縮減開支時，每個月各需要多少錢。"
+    }
   },
   {
     "title": "明るいトーニョー生活",
@@ -156,7 +166,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-09-07"
+    "published_date": "2026-09-07",
+    "practice": {
+      "ja": "今日中に、診察前に疑問と希望を書き出す。身体の状態について知りたいことと、続けたい生活を整理する。",
+      "en": "Write down your questions and priorities before appointments. Clarify what you want to know about your health and which aspects of your life you want to maintain.",
+      "zh_tw": "今天就看診前，先寫下疑問與期望。整理自己想了解的身體狀況，以及希望維持的生活方式。"
+    }
   },
   {
     "title": "商人・預言者・指導者・王　リーダーは本当に歴史を動かすのか",
@@ -211,7 +226,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-10-23"
+    "published_date": "2026-10-23",
+    "practice": {
+      "ja": "今日中に、評価する成果と裁量を書き出す。売上、品質、離職率などを分け、本人が変更できる範囲を確認する。",
+      "en": "Today, list the outcomes being evaluated and the scope of discretion. Consider sales, quality, employee turnover, and other measures separately, and establish what the person can actually change.",
+      "zh_tw": "今天就列出要評估的成果與自主決策範圍。將營收、品質、離職率等指標分開，確認當事人能夠改變的範圍。"
+    }
   },
   {
     "title": "全部、AIに丸投げした。―気づいたら、24歳で海外ホテル暮らしの経営者になっていた―",
@@ -263,7 +283,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-10-21"
+    "published_date": "2026-10-21",
+    "practice": {
+      "ja": "今日中に、日常業務を三つの層に分類する。",
+      "en": "Today, classify daily tasks into three layers. Divide tasks into \"work to delegate to AI,\" \"light decisions from AI's options,\" and \"important decisions held by humans.\" By delegating tasks like email formatting and information organization, one can grasp the effects and limitations of AI utilization with low risk.",
+      "zh_tw": "今天就將日常業務分為三個層次。將任務分為「交給AI的工作」「從AI候選中輕鬆選擇的判斷」「人類掌握的重要判斷」。"
+    }
   },
   {
     "title": "水の女王",
@@ -317,7 +342,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-10-21"
+    "published_date": "2026-10-21",
+    "practice": {
+      "ja": "今日中に、問題の全工程を図式化する。原因、検査、除去、運搬、委託先、最終処分までを一枚に整理する。",
+      "en": "Today, visualize the entire process of the problem. Organize everything from causes, testing, removal, transportation, outsourcing, to final disposal in one diagram.",
+      "zh_tw": "今天就將問題的全過程圖示化。將原因、檢測、去除、運輸、委託方及最終處理整理成一張圖。"
+    }
   },
   {
     "title": "令和元年生まれ　ルリカ50歳",
@@ -371,7 +401,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-10-05"
+    "published_date": "2026-10-05",
+    "practice": {
+      "ja": "今日中に、人生の「当然」を書き出す。",
+      "en": "Today, list the \"norms\" of life. Enumerate paths you consider normal, such as marriage, childbirth, employment, and retirement, and distinguish between what you \"desire\" and what you \"think you should do.\" This helps distance oneself from social norms and reassess unnecessary feelings of inadequacy.",
+      "zh_tw": "今天就列出人生中的「理所當然」。將結婚、生育、就業、退休等認為理所當然的進路列舉出來，分清「想要的」與「認為應該的」。"
+    }
   },
   {
     "title": "小説 ヒトラー　I　戦後篇",
@@ -425,7 +460,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-08-26"
+    "published_date": "2026-08-26",
+    "practice": {
+      "ja": "今日中に、政治的主張を事実・感情・責任帰属に分解する。",
+      "en": "Today, deconstruct Political Claims into Facts, Emotions, and Attribution of Responsibility. When encountering words that provoke strong anger, one should separate verifiable facts, stimulated emotions, and the targets of responsibility.",
+      "zh_tw": "今天就將政治主張分解為事實、情感和責任歸屬。當接觸到強烈的憤怒詞語時，應將可驗證的事實、激發的情感和被歸責的對象分開。"
+    }
   },
   {
     "title": "春までのセンセイ",
@@ -479,7 +519,12 @@
     "publisher": "双葉社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-09-16"
+    "published_date": "2026-09-16",
+    "practice": {
+      "ja": "今日中に、選択に混ざる他人の期待を書き分ける。",
+      "en": "Today, differentiate others' expectations in your choices. When unsure about career paths or jobs, it’s helpful to write down \"my hopes,\" \"family and friends' expectations,\" and \"roles assigned by others.\" This makes it clearer to see the difference between being influenced and relinquishing decision-making power.",
+      "zh_tw": "今天就將他人的期待與選擇區分開來。在進路或工作上迷惘時，可以將「自己的希望」、「家人或朋友的期待」、「周圍賦予的角色」分開寫下。"
+    }
   },
   {
     "title": "このロボで、行けるところまで行くしかないのだ。",
@@ -534,7 +579,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-08-19"
+    "published_date": "2026-08-19",
+    "practice": {
+      "ja": "今日中に、身体の違和感を「メンテナンス案件」として扱う。",
+      "en": "Today, treat bodily discomfort as a \"maintenance issue\". Instead of trying to endure pain or discomfort with perseverance, connect it to medical visits, rest, and reassessing exercise habits.",
+      "zh_tw": "今天就將身體的不適視為「維護項目」。不要試圖用忍耐來克服疼痛或不適，而是應該尋求就診、休息和運動習慣的調整。"
+    }
   },
   {
     "title": "マンガでやさしくわかるレジリエンス",
@@ -590,7 +640,12 @@
     "publisher": "日本能率協会マネジメントセンター",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2015-10-30"
+    "published_date": "2015-10-30",
+    "practice": {
+      "ja": "今日中に、感情が揺れた直後に三分間呼吸する。問題解決を急ぐ前に、姿勢を整えて呼吸へ注意を向ける。",
+      "en": "Today, take three minutes to breathe right after an emotional upheaval. Before rushing to solve problems, take a moment to adjust your posture and focus on your breathing.",
+      "zh_tw": "今天就情緒波動後立即進行三分鐘的深呼吸。在急於解決問題之前，調整姿勢並將注意力集中在呼吸上。"
+    }
   },
   {
     "title": "マンガでやさしくわかるアンガーマネジメント",
@@ -646,7 +701,12 @@
     "publisher": "日本能率協会マネジメントセンター",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-06-05"
+    "published_date": "2016-06-05",
+    "practice": {
+      "ja": "今日中に、怒りを0～10点で採点する。怒りが生じた直後に強度を数値化する。",
+      "en": "Today, rate Your Anger from 0 to 10. Immediately after feeling anger, quantify its intensity.",
+      "zh_tw": "今天就將怒氣評分0至10分。在怒氣產生後立即將強度數值化。"
+    }
   },
   {
     "title": "スキャンダル雑誌のつくりかた　『噂の眞相』人名録",
@@ -698,7 +758,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-24"
+    "published_date": "2026-07-24",
+    "practice": {
+      "ja": "今日中に、複数の媒体を照合する。政府や大企業の問題では、全国紙やテレビだけでなく、地方紙、雑誌、独立系媒体も確認する。",
+      "en": "Today, cross-check multiple media. For issues involving the government or large corporations, check not only national newspapers and television but also local papers, magazines, and independent media.",
+      "zh_tw": "今天就交叉比對多個媒體。在政府或大型企業的問題上，不僅要查看全國報紙和電視，還要確認地方報紙、雜誌和獨立媒體。"
+    }
   },
   {
     "title": "「対話」がやってきた",
@@ -752,7 +817,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-24"
+    "published_date": "2026-07-24",
+    "practice": {
+      "ja": "今日中に、抽象語を具体的な条件へ分解する。",
+      "en": "Today, break down abstract terms into concrete conditions. When terms like \"culture\" or \"psychological safety\" arise in meetings, re-examine who, in which process, and what disadvantages they may face. Translating abstract terms into evaluation, placement, deadlines, and authority reveals actionable issues.",
+      "zh_tw": "今天就將抽象詞彙具體化。在會議中提到「風土」「心理安全性」等詞彙時，應重新詢問誰在何種過程中會受到何種不利影響。"
+    }
   },
   {
     "title": "マンガでやさしくわかるアドラー心理学",
@@ -807,7 +877,12 @@
     "publisher": "日本能率協会マネジメントセンター",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2014-07-03"
+    "published_date": "2014-07-03",
+    "practice": {
+      "ja": "今日中に、原因の後に目的を問う。",
+      "en": "Today, ask about purpose after identifying causes. When a problem arises, don’t just stop at \"Why did I fail?\" but also ask, \"What state do I want to achieve next?\" By concretizing future goals, you can shift your focus from regret and blame to actionable challenges.",
+      "zh_tw": "今天就在原因之後詢問目的。當問題發生時，不要僅停留在「為什麼失敗了」的思考上，而是重新詢問「接下來想實現什麼狀態」。"
+    }
   },
   {
     "title": "世界史の名将たちの「戦略と戦術」　この社会で賢く生きる方法は歴史が教えてくれる",
@@ -859,7 +934,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-08-05"
+    "published_date": "2026-08-05",
+    "practice": {
+      "ja": "今日中に、目標の完成図を一文で書く。重要な仕事や人生上の課題について、最終的にどの状態を実現したいのかを明文化する。",
+      "en": "Write a One-Sentence Vision of Your Goals. For important tasks or life challenges, articulate the ultimate state you wish to achieve.",
+      "zh_tw": "今天就用一句話寫下目標的完成圖。對於重要的工作或人生課題，明確表達最終希望實現的狀態。"
+    }
   },
   {
     "title": "監督、神になる 池田高校　記憶の衝突",
@@ -912,7 +992,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-27"
+    "published_date": "2026-07-27",
+    "practice": {
+      "ja": "今日中に、成功要因を複数に分解する。",
+      "en": "Today, break down success factors into multiple components. Avoid attributing achievements solely to the leader's talent; instead, list out factors such as personnel, collaborators, funding, tools, systems, timing, and chance.",
+      "zh_tw": "今天就將成功因素細分。不將成果歸因於領導者的才能，而是列出人力、合作夥伴、資金、工具、制度、時機和偶然性。"
+    }
   },
   {
     "title": "はじまりのスープ、夏ゼリー",
@@ -966,7 +1051,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-29"
+    "published_date": "2026-07-29",
+    "practice": {
+      "ja": "今日中に、作ってくれた人へ具体的な感想を返す。「おいしい」だけでなく、好きな味や香り、また食べたい点を言葉にする。",
+      "en": "Today, provide specific feedback to the person who cooked for you. Instead of just saying \"delicious,\" express your favorite flavors, aromas, or what you'd like to eat again. Even brief feedback serves as a testament to the effort and care put into the cooking.",
+      "zh_tw": "今天就向製作人回饋具體的感想。不僅僅是「好吃」，還要表達喜歡的味道、香氣以及想再吃的地方。"
+    }
   },
   {
     "title": "ブリリアント・ジャーク　静かにチームを壊す人たち",
@@ -1019,7 +1109,12 @@
     "publisher": "三笠書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-06-23"
+    "published_date": "2026-06-23",
+    "practice": {
+      "ja": "今日中に、成果をチーム単位で再計算する。個人売上だけでなく、離職、欠勤、手戻り、育成停滞、情報共有への影響も確認する。",
+      "en": "Today, recalculate results at the team level. Check not only individual sales but also the impacts on turnover, absenteeism, rework, stagnation in training, and information sharing.",
+      "zh_tw": "今天就以團隊為單位重新計算成果。不僅要考慮個人銷售，還要確認離職、缺勤、返工、培訓停滯和信息共享的影響。"
+    }
   },
   {
     "title": "バイブコーディング　生成AI→チャット→エージェントによる「本番品質のソフトウェア」の未来",
@@ -1074,7 +1169,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-18"
+    "published_date": "2026-07-18",
+    "practice": {
+      "ja": "今日中に、小さく実用的な題材から始める。",
+      "en": "Start with Small, Practical Topics. Focus on tools you need or small improvements you've long neglected, completing them with AI.",
+      "zh_tw": "今天就從小而實用的題材開始。應該與AI一起完成自己所需的工具或長期被忽視的小規模改進。"
+    }
   },
   {
     "title": "夏帆―The Tale of KAHO―",
@@ -1128,7 +1228,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-07-03"
+    "published_date": "2026-07-03",
+    "practice": {
+      "ja": "今日中に、他者の評価を、事実と解釈に分ける。",
+      "en": "Today, separate others' evaluations into facts and interpretations. When receiving hurtful words, it helps to write down verifiable facts, the other person's interpretations, presumed intentions, and your own emotions separately.",
+      "zh_tw": "今天就將他人的評價分為事實和解釋。當受到傷害的話語時，應將可確認的事實、對方的解釋、推測的意圖和自己的情感分開寫出。"
+    }
   },
   {
     "title": "カラ売り屋シリーズ　マネーモンスター",
@@ -1182,7 +1287,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-04-17"
+    "published_date": "2024-04-17",
+    "practice": {
+      "ja": "今日中に、リレーションシップ・バンキングを実践する。",
+      "en": "Today, practice relationship banking. Management should be based on trust with customers, emphasizing long-term social credibility over short-term profits.",
+      "zh_tw": "今天就實踐關係銀行。以顧客信任為基礎進行經營，重視長期的社會信用而非短期利益。"
+    }
   },
   {
     "title": "ＮＨＫ １００分 ｄｅ 名著 ブルデュー『ディスタンクシオン』 2020年 12月 ［雑誌］",
@@ -1237,7 +1347,12 @@
     "publisher": "NHK出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-25"
+    "published_date": "2020-11-25",
+    "practice": {
+      "ja": "今日中に、自分の嗜好の社会的背景を省察する。",
+      "en": "Today, reflect on the social background of your preferences. By questioning what you feel \"likes\" and recognizing the social conditions and cultural capital behind them, you can lead a more conscious life.",
+      "zh_tw": "今天就反思自己的嗜好的社會背景。重新思考自己所「喜歡」的事物，意識到其背後的社會條件和文化資本，能夠使生活更加自覺。"
+    }
   },
   {
     "title": "ＡＩ監獄ウイグル",
@@ -1293,7 +1408,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-28"
+    "published_date": "2024-03-28",
+    "practice": {
+      "ja": "今日中に、データ利用の透明性を求める。",
+      "en": "Today, demanding Transparency in Data Use. Given the reality that metadata can become a weapon of surveillance, it is crucial to hold corporations and governments accountable for explaining their data collection and usage.",
+      "zh_tw": "今天就要求數據使用的透明性。鑑於元數據成為監視武器的現實，要求企業和政府對數據收集和使用負責至關重要。"
+    }
   },
   {
     "title": "私と街たち（ほぼ自伝）",
@@ -1349,7 +1469,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-07-08"
+    "published_date": "2025-07-08",
+    "practice": {
+      "ja": "今日中に、小さな節度を守る。友人の紹介で訪れる店に一言添えるなど、日常の中の礼節を大切にすること。",
+      "en": "Today, maintain Small Courtesies. Value everyday politeness, such as adding a kind word when visiting a shop introduced by a friend.",
+      "zh_tw": "今天就守住小小的節度。在朋友介紹的店裡加上一句話，重視日常中的禮節。"
+    }
   },
   {
     "title": "心眼",
@@ -1404,7 +1529,12 @@
     "publisher": "実業之日本社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2026-06-05"
+    "published_date": "2026-06-05",
+    "practice": {
+      "ja": "今日中に、日常の中で「心眼」を意識する。",
+      "en": "Today, be aware of the \"heart eye\" in daily life. Cultivating a habit of imagining the background and motives behind people and events, rather than making superficial judgments, can strengthen your insight.",
+      "zh_tw": "今天就在日常生活中意識到「心眼」。不僅僅表面判斷人或事件，而是培養想像背景與動機的習慣，從而鍛鍊洞察力。"
+    }
   },
   {
     "title": "少弐　民に捧げた三百六十年",
@@ -1457,7 +1587,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-10-29"
+    "published_date": "2025-10-29",
+    "practice": {
+      "ja": "今日中に、長期的視点での責任を意識する。",
+      "en": "Today, be Aware of Long-Term Responsibilities. Like the Shōni clan's responsibilities across generations, one should prioritize ongoing trust and foundations over short-term achievements.",
+      "zh_tw": "今天就意識到長期責任。如同少弐氏世代相承的責任，應重視持續的信任與基礎，而非短期成果。"
+    }
   },
   {
     "title": "破夏",
@@ -1512,7 +1647,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-02-06"
+    "published_date": "2025-02-06",
+    "practice": {
+      "ja": "今日中に、暴力の記憶を語る場を持つ。沈黙は暴力の温床となる。",
+      "en": "Today, create Spaces to Speak About Memories of Violence. Silence becomes a breeding ground for violence.",
+      "zh_tw": "今天就建立講述暴力記憶的空間。沉默是暴力的溫床。"
+    }
   },
   {
     "title": "マイ・ストーリー",
@@ -1570,7 +1710,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-08-23"
+    "published_date": "2019-08-23",
+    "practice": {
+      "ja": "今日中に、自分の物語を語る勇気を持つ。経験を言葉にすることで、他者との共感が生まれる。",
+      "en": "Today, have the Courage to Tell Your Story. By putting experiences into words, empathy with others can arise.",
+      "zh_tw": "今天就勇於講述自己的故事。將經驗用語言表達出來，能夠產生與他人的共鳴。"
+    }
   },
   {
     "title": "ナポレオン　１　台頭篇",
@@ -1625,7 +1770,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-06-17"
+    "published_date": "2022-06-17",
+    "practice": {
+      "ja": "今日中に、学びを日常の中心に置く。ナポレオンのように、環境を超えるための武器として知識を活用する。",
+      "en": "Today, make Learning the Center of Daily Life. Like Napoleon, utilize knowledge as a weapon to transcend your environment.",
+      "zh_tw": "今天就將學習置於日常生活的中心。像拿破崙一樣，利用知識作為超越環境的武器。"
+    }
   },
   {
     "title": "チャンバラ",
@@ -1680,7 +1830,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2026-04-25"
+    "published_date": "2026-04-25",
+    "practice": {
+      "ja": "今日中に、恐怖を受け入れ、行動する。不安や恐れを否定せず、それを行動のエネルギーに変える。",
+      "en": "Today, accept fear and take action. Do not deny anxiety or fear; instead, transform it into energy for action.",
+      "zh_tw": "今天就接受恐懼並付諸行動。不否定不安和恐懼，而是將其轉化為行動的能量。"
+    }
   },
   {
     "title": "スマホになじんでおりません",
@@ -1736,7 +1891,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": true,
     "reprint_reason": "desc:単行本 2022年",
-    "published_date": "2025-09-03"
+    "published_date": "2025-09-03",
+    "practice": {
+      "ja": "今日中に、使用時間を意識的に制限する。",
+      "en": "Today, consciously Limit Usage Time. Like the author, setting personal rhythms for smartphone usage, such as \"turning it off after five minutes,\" can help avoid being overwhelmed by information. Digital fasting is an effective means to regain time and focus.",
+      "zh_tw": "今天就有意識地限制使用時間。像作者一樣「五分鐘後關閉電源」，自己決定智能手機使用的節奏，這樣可以避免被信息洪流淹沒。"
+    }
   },
   {
     "title": "ショローの女",
@@ -1791,7 +1951,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-06-25"
+    "published_date": "2024-06-25",
+    "practice": {
+      "ja": "今日中に、自分の言葉で語る。他人の価値観や流行語に頼らず、自分の感情や経験を自分の言葉で表現する。",
+      "en": "Today, speak in your own words. Instead of relying on others' values or trendy phrases, express your feelings and experiences in your own words.",
+      "zh_tw": "今天就用自己的語言表達。不依賴他人的價值觀或流行語，將自己的情感與經驗用自己的語言表達。"
+    }
   },
   {
     "title": "サラリーマン球団社長",
@@ -1845,7 +2010,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": true,
     "reprint_reason": "desc:単行本 2020年",
-    "published_date": "2025-02-05"
+    "published_date": "2025-02-05",
+    "practice": {
+      "ja": "今日中に、異分野の視点を積極的に取り入れる。組織の硬直を打破するには、あえて「門外漢」を登用する勇気が必要である。",
+      "en": "Today, actively Incorporate Perspectives from Different Fields. To break organizational rigidity, it takes courage to appoint \"outsiders.\" Insights from different industries can bring in fresh ideas.",
+      "zh_tw": "今天就積極引入異領域的視角。打破組織的僵化需要勇氣去任用「門外漢」。"
+    }
   },
   {
     "title": "もう別れてもいいですか",
@@ -1900,7 +2070,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-10-25"
+    "published_date": "2024-10-25",
+    "practice": {
+      "ja": "今日中に、世間体より自分の幸福を優先する。他人の目を気にして生きることは、自己犠牲の連鎖を生む。",
+      "en": "Today, prioritize your happiness over social appearances. Living with concern for others' opinions creates a cycle of self-sacrifice.",
+      "zh_tw": "今天就優先考慮自己的幸福而非世俗觀念。在意他人目光的生活會產生自我犧牲的連鎖反應。"
+    }
   },
   {
     "title": "にぎやかな落日",
@@ -1955,7 +2130,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-11-14"
+    "published_date": "2023-11-14",
+    "practice": {
+      "ja": "今日中に、日常の小さな努力を認める。",
+      "en": "Today, acknowledge Small Daily Efforts. By being aware of the \"slight effort,\" one can affirm daily life without self-blame. Continuing without forcing oneself is the first step toward gently accepting aging.",
+      "zh_tw": "今天就認可日常的小努力。意識到「稍微努力一下的感覺」，可以不責備自己地肯定每天的生活。"
+    }
   },
   {
     "title": "とにもかくにもごはん",
@@ -2063,7 +2243,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": true,
     "reprint_reason": "desc:を改題",
-    "published_date": "2023-01-25"
+    "published_date": "2023-01-25",
+    "practice": {
+      "ja": "今日中に、自分の「拳」が吼える場所を見つける。",
+      "en": "Today, find a Place Where Your \"Fists\" Can Roar. Having a space to constructively express emotions and energy is the first step toward self-growth.",
+      "zh_tw": "今天就找到自己「拳頭」吼叫的地方。擁有一個能夠建設性地發揮情感與能量的場所，是自我成長的第一步。"
+    }
   },
   {
     "title": "超人間コク宝",
@@ -2118,7 +2303,12 @@
     "publisher": "コアマガジン",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-06"
+    "published_date": "2020-11-06",
+    "practice": {
+      "ja": "今日中に、自分の「当たり前」を疑う。幼少期の経験や家庭環境が価値観を形成する。",
+      "en": "Today, question Your \"Norms\". Childhood experiences and family environments shape values.",
+      "zh_tw": "今天就懷疑自己的「理所當然」。幼年經歷與家庭環境塑造了價值觀。"
+    }
   },
   {
     "title": "半導体戦争――世界最重要テクノロジーをめぐる国家間の攻防",
@@ -2172,7 +2362,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-02-14"
+    "published_date": "2023-02-14",
+    "practice": {
+      "ja": "今日中に、製造能力を重視した技術評価を行う。",
+      "en": "Today, conduct technology assessments that emphasize manufacturing capability. Evaluating not just design capabilities but also manufacturing equipment, materials, and process management is key to accurately assessing the competitiveness of companies and nations.",
+      "zh_tw": "今天就重視製造能力的技術評估。不僅要考量設計能力，還要全面評估製造設備、材料和流程管理的綜合技術力，這是正確評估企業和國家競爭力的關鍵。"
+    }
   },
   {
     "title": "大惨事（カタストロフィ）の人類史",
@@ -2228,7 +2423,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-05-20"
+    "published_date": "2022-05-20",
+    "practice": {
+      "ja": "今日中に、最悪ケースを前提に思考する。災害や危機は平均的な確率ではなく、極端な事象として起こる。",
+      "en": "Today, think with Worst-Case Scenarios in Mind. Disasters and crises occur as extreme events rather than average probabilities.",
+      "zh_tw": "今天就以最壞情況為前提進行思考。災害或危機不是以平均概率發生，而是以極端事件的形式出現。"
+    }
   },
   {
     "title": "プロット・アゲンスト・アメリカ",
@@ -2285,7 +2485,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-04-19"
+    "published_date": "2024-04-19",
+    "practice": {
+      "ja": "今日中に、単純なスローガンを疑う。",
+      "en": "Today, question simple slogans. When political and social messages are presented in binary structures, it is crucial to avoid falling into thoughtlessness.",
+      "zh_tw": "今天就懷疑簡單的口號。當政治或社會信息以二選一的方式呈現時，應特別注意不要陷入思考停滯。"
+    }
   },
   {
     "title": "【ビジネス書大賞特別賞受賞作】哲学と宗教全史",
@@ -2340,7 +2545,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-08-07"
+    "published_date": "2019-08-07",
+    "practice": {
+      "ja": "今日中に、根源的な問いを自分の言葉で考える。",
+      "en": "Today, reflect on Fundamental Questions in Your Own Words. Considering questions like \"What is the world?\" and \"Why do I live?\" in your own words, rather than relying on others' answers, is the first step in strengthening your thinking muscles.",
+      "zh_tw": "今天就用自己的話思考根本問題。思考「世界是什麼」和「我為何活著」等問題，並非依賴他人的答案，而是用自己的話語來思考，這是鍛鍊思考能力的第一步。"
+    }
   },
   {
     "title": "WORLD WITHOUT WORK――AI時代の新「大きな政府」論",
@@ -2394,7 +2604,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-03-10"
+    "published_date": "2022-03-10",
+    "practice": {
+      "ja": "今日中に、仕事を「タスク単位」で再定義する。自身の職務を細分化し、どの部分が自動化されやすいかを見極める。",
+      "en": "Today, redefine Work in \"Task Units\". Break down your job into smaller tasks and identify which parts are more susceptible to automation.",
+      "zh_tw": "今天就將工作重新定義為「任務單位」。將自己的職務細分，辨識哪些部分容易自動化。"
+    }
   },
   {
     "title": "エネルギー400年史：薪から石炭、石油、原子力、再生可能エネルギーまで",
@@ -2449,7 +2664,12 @@
     "publisher": "草思社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-07-25"
+    "published_date": "2019-07-25",
+    "practice": {
+      "ja": "今日中に、エネルギー問題を歴史の文脈で捉える。",
+      "en": "Today, frame Energy Issues in Historical Context. Avoid judging current discussions solely based on short-term costs or efficiencies; referencing the impacts of past transitions can provide a more sustainable perspective.",
+      "zh_tw": "今天就在歷史背景中理解能源問題。不要僅僅根據短期成本或效率來評估當前的討論，而是參考過去轉型所帶來的影響，以獲得更可持續的視角。"
+    }
   },
   {
     "title": "コード・ガールズ――日独の暗号を解き明かした女性たち",
@@ -2504,7 +2724,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-07-16"
+    "published_date": "2021-07-16",
+    "practice": {
+      "ja": "今日中に、スキルの転用可能性を見直す。自分の専門外の領域でスキルがどう活かせるかを考える。",
+      "en": "Today, reassess the Transferability of Skills. Consider how your skills can be applied in areas outside your expertise.",
+      "zh_tw": "今天就重新評估技能的轉用可能性。思考自己的專業技能如何在非專業領域中發揮作用。"
+    }
   },
   {
     "title": "テクノロジーの世界経済史　ビル・ゲイツのパラドックス",
@@ -2559,7 +2784,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-09-18"
+    "published_date": "2020-09-18",
+    "practice": {
+      "ja": "今日中に、補完型スキルを磨く。AIや自動化を「使う側」に立つために、創造性・対人能力・分析力を重点的に鍛える。",
+      "en": "Today, hone complementary skills. To position oneself as a user of AI and automation, focus on developing creativity, interpersonal skills, and analytical abilities—traits that are less likely to be replaced by machines.",
+      "zh_tw": "今天就磨練補充型技能。為了成為AI與自動化的「使用者」，重點鍛煉創造力、人際能力與分析能力。"
+    }
   },
   {
     "title": "フランス王朝史　全３冊合本版",
@@ -2613,7 +2843,12 @@
     "publisher": "講談社",
     "reprint_suspect": true,
     "reprint_reason": "title:合本版",
-    "published_date": "2019-07-26"
+    "published_date": "2019-07-26",
+    "practice": {
+      "ja": "今日中に、リーダーは感情と私生活を統治せよ。",
+      "en": "Today, leaders should govern their emotions and personal lives. Just as a king's failures led to national chaos, a leader's self-management affects the trust within an organization.",
+      "zh_tw": "今天就領導者需管理情感與私生活。國王的失敗導致國家的混亂，領導者的自我管理影響組織的信任。"
+    }
   },
   {
     "title": "フットボール・マネー",
@@ -2668,7 +2903,12 @@
     "publisher": "平凡社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-04-20"
+    "published_date": "2026-04-20",
+    "practice": {
+      "ja": "今日中に、試合の背後にある構造を読む。",
+      "en": "Today, read the structures behind the matches. By consciously tracking not just the outcomes and tactics but also the capital structures of clubs and their national backgrounds, one can gain a deeper understanding of soccer.",
+      "zh_tw": "今天就解讀比賽背後的結構。不僅關注勝敗與戰術，還要有意識地追蹤俱樂部的資本結構與國家背景，這樣能更深入理解足球。"
+    }
   },
   {
     "title": "絶望を希望に変える経済学 社会の重大問題をどう解決するか",
@@ -2723,7 +2963,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-05-22"
+    "published_date": "2020-05-22",
+    "practice": {
+      "ja": "今日中に、対話の目的を「説得」から「理解」へ転換する。",
+      "en": "Today, shift the Purpose of Dialogue from \"Persuasion\" to \"Understanding\". By adopting an attitude of understanding others' values and backgrounds, constructive discussions that transcend division become possible.",
+      "zh_tw": "今天就將對話的目的從「說服」轉變為「理解」。透過理解對方的價值觀與背景，能夠進行超越分裂的建設性討論。"
+    }
   },
   {
     "title": "【合本版】小説フランス革命（全18巻）",
@@ -2778,7 +3023,12 @@
     "publisher": "集英社",
     "reprint_suspect": true,
     "reprint_reason": "title:合本版",
-    "published_date": "2018-09-05"
+    "published_date": "2018-09-05",
+    "practice": {
+      "ja": "今日中に、理想を掲げる前に現実を検証する。理想と現実の乖離が悲劇を生む。",
+      "en": "Today, examine reality before raising ideals. The gap between ideals and reality can lead to tragedy.",
+      "zh_tw": "今天就在提出理想之前檢驗現實。理想與現實的脫節會導致悲劇。"
+    }
   },
   {
     "title": "【電子合本版】約束の地　大統領回顧録１ 上下",
@@ -2829,7 +3079,12 @@
       }
     ],
     "updated_at": "2026-06-30T08:29:04.980314",
-    "asin": "B08TWPSYTK"
+    "asin": "B08TWPSYTK",
+    "practice": {
+      "ja": "今日中に、完璧を求めず、より良い選択を積み重ねる。不確実な状況では「最善の判断」を選び続けることが重要である。",
+      "en": "Today, focus on making better choices rather than seeking perfection. In uncertain situations, it is crucial to continue choosing the \"best judgment.\" This mindset can be applied not only in politics but also in everyday decision-making.",
+      "zh_tw": "今天就不求完美，積累更好的選擇。在不確定的情況下，持續選擇「最好的判斷」是重要的。"
+    }
   },
   {
     "title": "消費者金融ずるずる日記",
@@ -2884,7 +3139,12 @@
     "publisher": "三五館シンシャ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-06-10"
+    "published_date": "2024-06-10",
+    "practice": {
+      "ja": "今日中に、自分の欲望を定期的に点検する。",
+      "en": "Today, regularly Inspect Your Desires. By becoming aware of \"what you seek when spending money,\" you can prevent wasteful spending driven by the need for approval or anxiety. Visualizing the structure of your desires is the first step to breaking the chain of dependency.",
+      "zh_tw": "今天就定期檢視自己的欲望。意識到「自己為何花錢」可以防止基於認可需求和不安的浪費。"
+    }
   },
   {
     "title": "サーラレーオ",
@@ -2938,7 +3198,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-08-23"
+    "published_date": "2018-08-23",
+    "practice": {
+      "ja": "今日中に、逃避ではなく直視を選ぶ。問題から逃げることは一時的な安息を与えるが、根本的な解決にはならない。",
+      "en": "Choose to Face Reality Instead of Escape. Running away from problems may provide temporary relief, but it does not lead to fundamental solutions.",
+      "zh_tw": "今天就選擇直視而非逃避。逃避問題雖然能帶來短暫的安息，但無法根本解決。"
+    }
   },
   {
     "title": "ダルタニャン物語９　三つの恋の物語",
@@ -2994,7 +3259,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-11-16"
+    "published_date": "2024-11-16",
+    "practice": {
+      "ja": "今日中に、感情に流されず理性を保つ訓練をする。",
+      "en": "Today, train to Maintain Reason Without Being Led by Emotions. The characters, dominated by love and anger, teach us that emotional outbursts can lead to tragedy.",
+      "zh_tw": "今天就訓練保持理性，不被情感左右。角色們在愛與憤怒中被支配的情景，教會我們情感的失控會帶來悲劇。"
+    }
   },
   {
     "title": "東京四次元紀行",
@@ -3048,7 +3318,12 @@
     "publisher": "イースト・プレス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-06-03"
+    "published_date": "2022-06-03",
+    "practice": {
+      "ja": "今日中に、孤独を否定せず、肯定的に受け止める。孤独は欠陥ではなく、自己を見つめ直す契機である。",
+      "en": "Today, do not deny loneliness; embrace it positively. Loneliness is not a defect but an opportunity for self-reflection.",
+      "zh_tw": "今天就不否定孤獨，積極接受。孤獨不是缺陷，而是重新審視自我的契機。"
+    }
   },
   {
     "title": "超・反知性主義入門",
@@ -3102,7 +3377,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2015-09-15"
+    "published_date": "2015-09-15",
+    "practice": {
+      "ja": "今日中に、「空気」に流されないために立ち止まる。",
+      "en": "Today, pause to Resist the Flow of \"Atmosphere\". Before forming opinions, take a moment to ask yourself, \"Why do I think this?\" This habit can help distance you from peer pressure.",
+      "zh_tw": "今天就停下來以避免被「空氣」影響。在形成意見之前，先深呼吸，養成自問「為什麼這樣想」的習慣，從而與同調壓力保持距離。"
+    }
   },
   {
     "title": "陽の光が消えた町で",
@@ -3158,7 +3438,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-05-21"
+    "published_date": "2026-05-21",
+    "practice": {
+      "ja": "今日中に、地域に「小さな共有空間」を設ける。",
+      "en": "Today, establish a \"Little Shared Space\" in the Community. By creating a shared space that everyone can participate in, like the \"little library\" in this book, we can alleviate isolation and foster community solidarity.",
+      "zh_tw": "今天就在社區設立「小型共享空間」。像本作中的「小型圖書館」一樣，創造一個人人可參與的共享空間，以減輕孤立感，培養社區的連帶感。"
+    }
   },
   {
     "title": "資本とイデオロギー",
@@ -3212,7 +3497,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-08-24"
+    "published_date": "2023-08-24",
+    "practice": {
+      "ja": "今日中に、この本の主張を一つ選び、自分の行動に置き換えて一文で書く。",
+      "en": "Today, pick one claim from this book and rewrite it as one action you can take.",
+      "zh_tw": "今天就從這本書選出一個主張，改寫成自己做得到的一件行動。"
+    }
   },
   {
     "title": "衰退の法則―日本企業を蝕むサイレントキラーの正体",
@@ -3265,7 +3555,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-05-26"
+    "published_date": "2017-05-26",
+    "practice": {
+      "ja": "今日中に、ミドル層に「調整」ではなく「実行」の権限を与える。",
+      "en": "Today, empower the middle management with \"execution\" rather than just \"coordination\". Allowing middle managers to drive strategies based on on-the-ground judgments, rather than merely catering to upper management's intentions, enhances organizational agility.",
+      "zh_tw": "今天就賦予中層「執行」而非「調整」的權限。讓中層不僅僅是迎合上層意向，而是能夠根據現場判斷推進策略，從而提高組織的靈活性。"
+    }
   },
   {
     "title": "英仏百年戦争",
@@ -3318,7 +3613,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2003-11-19"
+    "published_date": "2003-11-19",
+    "practice": {
+      "ja": "今日中に、歴史を「構造変化」として読む。",
+      "en": "Today, read history as \"structural change\". By focusing on how social institutions and consciousness have changed, rather than being caught up in victories or heroic tales, one can better understand the roots of contemporary politics and society.",
+      "zh_tw": "今天就將歷史視為「結構變化」來閱讀。不要被勝負或英雄故事所困擾，關注社會制度和意識的變化，從而理解現代政治和社會的根源。"
+    }
   },
   {
     "title": "新しい時代のお金の教科書",
@@ -3370,7 +3670,12 @@
     "publisher": "筑摩書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-12-10"
+    "published_date": "2017-12-10",
+    "practice": {
+      "ja": "今日中に、「一・二・三ルール」で消費を見直す。",
+      "en": "Today, reassess consumption with the \"One-Two-Three Rule\". By practicing the rule of buying one item at a time, making judgments from the second purchase onward, and comparing three or more options, one can curb impulsive spending and cultivate conscious purchasing behavior.",
+      "zh_tw": "今天就用「一・二・三規則」重新思考消費。實踐一次只買一樣，第二次以後再做判斷，三樣以上進行比較的規則，能夠抑制衝動消費，培養意識性的購買行為。"
+    }
   },
   {
     "title": "医者が教えるダイエット 最強の教科書――２０万人を診てわかった医学的に正しいやせ方",
@@ -3425,7 +3730,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-06-15"
+    "published_date": "2021-06-15",
+    "practice": {
+      "ja": "今日中に、糖質摂取量を1日120g以下に抑える。この明確な基準により、過度な制限を避けつつ安定した体重維持が可能になる。",
+      "en": "Today, limit carbohydrate intake to below 120g per day. This clear guideline allows for stable weight maintenance while avoiding excessive restrictions.",
+      "zh_tw": "今天就將糖質攝取量控制在每天120克以下。這一明確標準能夠在避免過度限制的同時，實現穩定的體重維持。"
+    }
   },
   {
     "title": "大盛り！　さだおの丸かじり　とりあえず麵で よりぬき丸かじり",
@@ -3480,7 +3790,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-02-06"
+    "published_date": "2024-02-06",
+    "practice": {
+      "ja": "今日中に、「作る時間」を味わう。スープを見つめるように、料理の過程そのものを楽しむ。",
+      "en": "Today, savor the \"Time to Cook\". Enjoy the process of cooking itself, just as you would gaze at soup.",
+      "zh_tw": "今天就品味「製作的時間」。像凝視湯品一樣，享受烹飪過程本身。"
+    }
   },
   {
     "title": "ガラパゴス 上",
@@ -3534,7 +3849,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-07-11"
+    "published_date": "2018-07-11",
+    "practice": {
+      "ja": "今日中に、労働の裏側に目を向ける。",
+      "en": "Today, look Behind Labor. Being aware of the labor conditions behind products and services and making ethical choices as consumers is the first step towards changing exploitative structures.",
+      "zh_tw": "今天就關注勞動的背後。意識到產品或服務背後的勞動環境，作為消費者做出倫理選擇，將是改變剝削結構的第一步。"
+    }
   },
   {
     "title": "むしろ、考える家事【電子特典付き】",
@@ -3589,7 +3909,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-03-18"
+    "published_date": "2021-03-18",
+    "practice": {
+      "ja": "今日中に、家事を「思索の時間」に変える。掃除や皿洗いの時間を、思考や創造のための静かな時間として意識的に使う。",
+      "en": "Today, transform housework into \"time for contemplation\". Consciously use the time spent on cleaning or washing dishes as quiet time for thought and creativity, focusing on deepening contemplation rather than efficiency.",
+      "zh_tw": "今天就將家事轉變為「思考的時間」。有意識地將清掃或洗碗的時間用作思考和創造的靜謐時光。"
+    }
   },
   {
     "title": "「そろそろ、お酒やめようかな」と思ったときに読む本",
@@ -3643,7 +3968,12 @@
     "publisher": "青春出版社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-08"
+    "published_date": "2020-12-08",
+    "practice": {
+      "ja": "今日中に、飲酒欲求のピークを「先送り」でやりすごす。欲求の波は30分〜1時間で収まるため、その間を別の活動で埋める。",
+      "en": "Today, postpone the Peak of Cravings. Cravings typically subside within 30 minutes to an hour, so fill that time with other activities.",
+      "zh_tw": "今天就將飲酒欲望的高峰「延後」。欲望的波動在30分鐘到1小時內會平息，因此可以用其他活動來填補這段時間。"
+    }
   },
   {
     "title": "“よむ”お酒",
@@ -3699,7 +4029,12 @@
     "publisher": "イースト・プレス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-11-19"
+    "published_date": "2019-11-19",
+    "practice": {
+      "ja": "今日中に、自分だけの「小さな酒場時間」を持つ。人混みを避けた静かな場所で一杯飲む時間をつくることで、心をリセットできる。",
+      "en": "Today, create Your Own \"Small Bar Time\". Set aside time to enjoy a drink in a quiet place away from crowds, allowing for a mental reset.",
+      "zh_tw": "今天就擁有屬於自己的「小酒場時間」。在避開人潮的安靜場所享用一杯，能讓心靈重置。"
+    }
   },
   {
     "title": "Exit　イグジット",
@@ -3751,7 +4086,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-01-21"
+    "published_date": "2021-01-21",
+    "practice": {
+      "ja": "今日中に、信認を守る行動を取る。信頼は一度失えば取り戻せない。",
+      "en": "Today, take actions to protect credibility. Trust, once lost, is hard to regain.",
+      "zh_tw": "今天就採取保護信任的行動。信任一旦失去便難以恢復。"
+    }
   },
   {
     "title": "経営戦略としての異文化適応力",
@@ -3804,7 +4144,12 @@
     "publisher": "日本能率協会マネジメントセンター",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-03-20"
+    "published_date": "2019-03-20",
+    "practice": {
+      "ja": "今日中に、文化理解のツールを活用する。",
+      "en": "Today, utilize tools for cultural understanding. Use frameworks like Hofstede's six-dimensional model to systematically understand the background of others' behaviors and decision-making.",
+      "zh_tw": "今天就利用文化理解工具。使用霍夫斯泰德的六維模型等工具，系統性理解對方行為和決策的背景，從而預防誤解和衝突。"
+    }
   },
   {
     "title": "歴史を活かす力　人生に役立つ80のQ＆A",
@@ -3857,7 +4202,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-17"
+    "published_date": "2020-12-17",
+    "practice": {
+      "ja": "今日中に、歴史を「問題解決の素材」として読む。",
+      "en": "Today, read history as \"material for problem-solving\". Instead of memorizing past events, analyze them as case studies applicable to modern challenges.",
+      "zh_tw": "今天就將歷史視為「問題解決的素材」來閱讀。不僅僅是記憶過去事件，而是將其分析為可應用於現代課題的案例研究。"
+    }
   },
   {
     "title": "一人になりたい男、話を聞いてほしい女",
@@ -3912,7 +4262,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-08-30"
+    "published_date": "2018-08-30",
+    "practice": {
+      "ja": "今日中に、自分を変えることから始める。相手の態度を責める前に、自分の言動を見直す。",
+      "en": "Start by Changing Yourself. Before blaming your partner's attitude, reflect on your own words and actions.",
+      "zh_tw": "今天就從改變自己開始。在責備對方的態度之前，先反思自己的言行。"
+    }
   },
   {
     "title": "ダルタニャン物語２ 妖婦ミレディーの秘密",
@@ -3968,7 +4323,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-05-17"
+    "published_date": "2024-05-17",
+    "practice": {
+      "ja": "今日中に、感情に支配されず、理性を保つ訓練をする。愛や憎しみに翻弄されると判断を誤る。",
+      "en": "Today, train to maintain reason and not be governed by emotions. Being swayed by love or hatred can lead to poor judgments.",
+      "zh_tw": "今天就訓練保持理性，不被情感支配。在愛與恨的漩渦中容易做出錯誤的判斷。"
+    }
   },
   {
     "title": "ぜにざむらい",
@@ -4022,7 +4382,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-02-05"
+    "published_date": "2021-02-05",
+    "practice": {
+      "ja": "今日中に、金の使い方を見直す。貯めることではなく、誰かを支えるために使う視点を持つ。",
+      "en": "Today, reevaluate how you use money. Shift your perspective from saving to using money to support others.",
+      "zh_tw": "今天就重新思考金錢的使用。不僅僅是積累，而是應該以支持他人為視角來使用金錢。"
+    }
   },
   {
     "title": "これからの「正義」の話をしよう ──いまを生き延びるための哲学",
@@ -4076,7 +4441,12 @@
     "publisher": "早川書房",
     "reprint_suspect": true,
     "reprint_reason": "desc:文庫化",
-    "published_date": "2011-11-25"
+    "published_date": "2011-11-25",
+    "practice": {
+      "ja": "今日中に、社会問題を「幸福・自由・美徳」の三軸で分析する。",
+      "en": "Today, analyze social issues through the three axes of \"happiness, freedom, and virtue.\". By consciously organizing which ideals are prioritized, deeper understanding and dialogue can be achieved without being swayed by emotional opinions.",
+      "zh_tw": "今天就從「幸福、自由、美德」三個軸心分析社會問題。不被情感的贊成或反對所左右，有意識地整理出優先考量的理念，能夠促進更深刻的理解與對話。"
+    }
   },
   {
     "title": "数学思考のエッセンス――実装するための12講",
@@ -4130,7 +4500,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-06-19"
+    "published_date": "2024-06-19",
+    "practice": {
+      "ja": "今日中に、日常のニュースに「においテスト」を適用する。",
+      "en": "Today, apply \"Smell Tests\" to Daily News. Develop the habit of instinctively questioning, \"Is it really that big?\" when looking at numbers and graphs. This will enhance your ability to spot misinformation and misuse of statistics.",
+      "zh_tw": "今天就將「嗅覺測試」應用於日常新聞。當看到數字或圖表時，養成直觀地懷疑「真的那麼大嗎？」的習慣。"
+    }
   },
   {
     "title": "一滴の沈黙",
@@ -4184,7 +4559,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-06-05"
+    "published_date": "2026-06-05",
+    "practice": {
+      "ja": "今日中に、他者を「道具」として扱わない。麻奈の言葉が示すように、社会の冷淡さは日常の無関心から生まれる。",
+      "en": "Today, do Not Treat Others as \"Tools\". As Mana's words indicate, the coldness of society arises from everyday indifference.",
+      "zh_tw": "今天就不將他人視為「工具」。麻奈的話語表明，社會的冷漠源於日常的漠不關心。"
+    }
   },
   {
     "title": "信長の遺書　～マキアヴェリ　チェーザレ・ボルジア御留書～",
@@ -4238,7 +4618,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-08-04"
+    "published_date": "2023-08-04",
+    "practice": {
+      "ja": "今日中に、異文化の思想を積極的に取り入れる。",
+      "en": "Today, actively Incorporate Ideas from Different Cultures. Like Nobunaga and Varignano, the attitude of learning from and merging knowledge of different civilizations can be a source of creative inspiration.",
+      "zh_tw": "今天就積極吸收異文化思想。像信長和瓦里尼亞諾一樣，學習並融合不同文明的智慧，將成為創造性發想的源泉。"
+    }
   },
   {
     "title": "ダルタニャン物語８ 華麗なる饗宴",
@@ -4294,7 +4679,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-06"
+    "published_date": "2024-09-06",
+    "practice": {
+      "ja": "今日中に、人間関係の中の「権力の非対称性」を意識する。恋愛や職場でも、支配と依存の構造が生まれやすい。",
+      "en": "Today, be aware of the \"asymmetry of power\" in relationships. In love and the workplace, structures of domination and dependence can easily arise.",
+      "zh_tw": "今天就意識到人際關係中的「權力不對稱性」。在戀愛或職場中，支配與依賴的結構容易產生。"
+    }
   },
   {
     "title": "隠居生活10年目 不安は９割捨てました",
@@ -4346,7 +4736,12 @@
     "publisher": "大和書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-02-10"
+    "published_date": "2021-02-10",
+    "practice": {
+      "ja": "今日中に、「思っていないこと」を言わない。日常の小さな場面で、自分の感情と発言を一致させる練習をする。",
+      "en": "Today, don't say \"what you don't mean\". Practice aligning your emotions with your words in small daily situations.",
+      "zh_tw": "今天就不說「不想說的話」。在日常小場景中，練習讓自己的情感與言語一致。"
+    }
   },
   {
     "title": "再雇用警察官",
@@ -4400,7 +4795,12 @@
     "publisher": "徳間書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-09-06"
+    "published_date": "2019-09-06",
+    "practice": {
+      "ja": "今日中に、老いを「第二の現役」として捉える。",
+      "en": "Today, view Aging as \"Second Active Duty\". By considering retirement not as a final destination but as the beginning of new social participation, the richness of life can change significantly.",
+      "zh_tw": "今天就將老化視為「第二次現役」。將退休視為新社會參與的開始，而非終點，能大幅改變人生的充實度。"
+    }
   },
   {
     "title": "しょぼ婚のすすめ 恋人と結婚してはいけません！",
@@ -4455,7 +4855,12 @@
     "publisher": "ベストセラーズ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-07-01"
+    "published_date": "2019-07-01",
+    "practice": {
+      "ja": "今日中に、恋愛よりも「生活の相性」で結婚を考える。感情は変化するが、生活習慣や価値観の一致は長く続く。",
+      "en": "Today, consider marriage based on \"lifestyle compatibility\" rather than romance. While emotions may change, the alignment of habits and values tends to last longer.",
+      "zh_tw": "今天就考慮「生活的相性」而非戀愛來決定婚姻。情感會變化，但生活習慣和價值觀的一致性會持久。"
+    }
   },
   {
     "title": "東京貧困女子。―彼女たちはなぜ躓いたのか",
@@ -4509,7 +4914,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-04-05"
+    "published_date": "2019-04-05",
+    "practice": {
+      "ja": "今日中に、地域での共助ネットワークを再構築する。",
+      "en": "Today, reconstruct community support networks. Engaging with local support organizations and volunteer activities can help mitigate social isolation.",
+      "zh_tw": "今天就重建社區的互助網絡。為了防止孤立，參與社區支援團體或志願者活動，有助於緩解社會孤立。"
+    }
   },
   {
     "title": "大江健三郎全小説　第３巻",
@@ -4563,7 +4973,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-07-10"
+    "published_date": "2018-07-10",
+    "practice": {
+      "ja": "今日中に、他者の視線から自由になる訓練を行う。",
+      "en": "Today, practice freeing oneself from the gaze of others. Measuring oneself by internal standards rather than relying on the gaze of others is the first step towards mental freedom.",
+      "zh_tw": "今天就進行從他者視線中解放的訓練。不將自我評價寄託於他人的目光上，而是以內在標準來衡量自我，這是精神自由的第一步。"
+    }
   },
   {
     "title": "デモクラシーの現在地――アメリカの断層から",
@@ -4615,7 +5030,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-10-17"
+    "published_date": "2022-10-17",
+    "practice": {
+      "ja": "今日中に、地域社会とのつながりを再構築する。",
+      "en": "Today, rebuild Connections with Local Communities. Engaging in dialogue and collaboration within neighborhoods and regions can cultivate publicness and mutual understanding, serving as the first step to healing divisions.",
+      "zh_tw": "今天就重建與地方社會的連結。通過鄰里和社區的對話與合作，培養公共性和相互理解，這是治癒分裂的第一步。"
+    }
   },
   {
     "title": "ゼロ打ち",
@@ -4669,7 +5089,12 @@
     "publisher": "角川春樹事務所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-03-08"
+    "published_date": "2023-03-08",
+    "practice": {
+      "ja": "今日中に、情報の背後にある利害を意識する。",
+      "en": "Today, be Aware of the Interests Behind Information. When reading reports or social media posts, considering \"who benefits from this\" can help develop the ability to discern the reliability of information.",
+      "zh_tw": "今天就意識到信息背後的利害。在閱讀報導或社交媒體帖子時，思考「誰會受益」，能夠培養辨別信息可靠性的能力。"
+    }
   },
   {
     "title": "未来の地図帳　人口減少日本で各地に起きること 未来の年表",
@@ -4723,7 +5148,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-06-19"
+    "published_date": "2019-06-19",
+    "practice": {
+      "ja": "今日中に、高齢者が暮らしやすい都市構造を支援する。",
+      "en": "Today, support urban structures that are friendly to the elderly. Promote residential guidance to city centers and develop living spaces that can be completed within walking distance, fostering interest in rebuilding community ties.",
+      "zh_tw": "今天就支持高齡者友好的城市結構。引導居住於中心市區，整備步行範圍內的生活圈，關注地方社區的重建。"
+    }
   },
   {
     "title": "ヤマトタケルの日本史　女になった英雄たち",
@@ -4778,7 +5208,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-02-25"
+    "published_date": "2024-02-25",
+    "practice": {
+      "ja": "今日中に、英雄譚をジェンダーの視点で読み直す。",
+      "en": "Today, re-read heroic tales from a gender perspective. By reinterpreting Yamato Takeru and Yoshitsune as \"transcending gender beings,\" one can explore the roots of the Japanese gender perspective that has persisted since ancient times.",
+      "zh_tw": "今天就從性別視角重新解讀英雄傳說。將ヤマトタケル和義經視為「跨越性別的存在」重新閱讀，能夠探尋自古以來日本性別觀的根源。"
+    }
   },
   {
     "title": "資本主義と闘った男　宇沢弘文と経済学の世界",
@@ -4830,7 +5265,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-03-29"
+    "published_date": "2019-03-29",
+    "practice": {
+      "ja": "今日中に、経済的合理性と倫理の両立を意識する。",
+      "en": "Today, be Aware of Balancing Economic Rationality and Ethics. It is important to consider not only efficiency but also human and social impacts in daily decision-making and work judgments.",
+      "zh_tw": "今天就意識到經濟合理性與倫理的並存。在日常的決策和工作判斷中，除了效率外，還需考慮人性和社會的影響。"
+    }
   },
   {
     "title": "若草物語　１＆２",
@@ -4886,7 +5326,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-12-12"
+    "published_date": "2019-12-12",
+    "practice": {
+      "ja": "今日中に、小さな努力を積み重ねる。日々の小さな挑戦や忍耐を大切にしよう。",
+      "en": "Today, accumulate Small Efforts. Value daily small challenges and patience.",
+      "zh_tw": "今天就積累小小的努力。重視日常的小挑戰與耐心。"
+    }
   },
   {
     "title": "ダルタニャン物語７ ノートル・ダムの居酒屋",
@@ -4942,7 +5387,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-06"
+    "published_date": "2024-09-06",
+    "practice": {
+      "ja": "今日中に、成功したときこそ自己を省みる。",
+      "en": "Today, reflect on Yourself When You Succeed. Like D'Artagnan, continually questioning \"Have I changed?\" after gaining wealth or status helps maintain integrity.",
+      "zh_tw": "今天就成功時要反思自我。如同達爾塔尼昂，獲得財富或地位後，持續問自己「我有沒有改變？」以保持誠實。"
+    }
   },
   {
     "title": "ザイム真理教",
@@ -4996,7 +5446,12 @@
     "publisher": "三五館シンシャ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-19"
+    "published_date": "2023-05-19",
+    "practice": {
+      "ja": "今日中に、財務省発の「借金大国」論を検証する。",
+      "en": "Today, examine the \"Debt-ridden Nation\" Narrative from the Ministry of Finance. It is crucial to verify both the assets and liabilities of the government and not be swayed by manipulated numerical impressions.",
+      "zh_tw": "今天就檢驗財務省的「借錢大國」論。確認政府的資產與負債兩方面，避免被數字的印象操作所迷惑。"
+    }
   },
   {
     "title": "サボる哲学　労働の未来から逃散せよ",
@@ -5050,7 +5505,12 @@
     "publisher": "NHK出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-07-12"
+    "published_date": "2021-07-12",
+    "practice": {
+      "ja": "今日中に、意識的な努力をやめ、身体の衝動に従う。目的や効率を優先せず、身体が自然に動き出す瞬間を信頼する。",
+      "en": "Today, stop conscious effort and follow bodily impulses. Trust the moments when your body moves naturally, without prioritizing purpose or efficiency.",
+      "zh_tw": "今天就停止有意識的努力，遵循身體的衝動。不優先考慮目的或效率，相信身體自然動作的瞬間。"
+    }
   },
   {
     "title": "日本の会社員はなぜ「やる気」を失ったのか",
@@ -5103,7 +5563,12 @@
     "publisher": "平凡社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-11-15"
+    "published_date": "2023-11-15",
+    "practice": {
+      "ja": "今日中に、社員への投資を再開する。教育・スキル開発への投資を「コスト」ではなく「未来への資本」として捉え直す。",
+      "en": "Today, resume investment in employees. Reframe investments in education and skill development as \"capital for the future\" rather than \"costs.\" This will enhance employees' sense of self-efficacy and revive organizational creativity.",
+      "zh_tw": "今天就重新開始對員工的投資。將教育和技能開發的投資視為「未來的資本」，而非「成本」。"
+    }
   },
   {
     "title": "世界のＤＸはどこまで進んでいるか（新潮新書）",
@@ -5155,7 +5620,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-07-18"
+    "published_date": "2023-07-18",
+    "practice": {
+      "ja": "今日中に、データ統合基盤を整備する。サイロ化されたデータを統合し、全社的な分析と意思決定を可能にする。",
+      "en": "Today, establish a Data Integration Foundation. Integrate siloed data to enable company-wide analysis and decision-making, thereby establishing the foundation for data-driven management.",
+      "zh_tw": "今天就建立數據整合基礎。整合孤立的數據，實現全公司的分析和決策，從而建立數據驅動的經營基礎。"
+    }
   },
   {
     "title": "月下のサクラ",
@@ -5209,7 +5679,12 @@
     "publisher": "徳間書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-02-09"
+    "published_date": "2024-02-09",
+    "practice": {
+      "ja": "今日中に、信念を言語化し、行動に落とし込む。",
+      "en": "Today, articulate Your Beliefs and Translate Them into Action. Clearly expressing your values in words helps maintain your judgment axis even in difficult situations.",
+      "zh_tw": "今天就明確信念並付諸行動。清楚地用語言表達自己所信仰的價值，能在困難情況下保持判斷的軸心。"
+    }
   },
   {
     "title": "書くことについて",
@@ -5261,7 +5736,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-10"
+    "published_date": "2020-11-10",
+    "practice": {
+      "ja": "今日中に、毎日「たね」を記録し、1日1ブロックを積み上げる。思考の断片を逃さず記録し、日々の積み重ねで体系化する。",
+      "en": "Today, record \"seeds\" daily and build one block each day. Capture fragments of thought without missing them, systematizing them through daily accumulation.",
+      "zh_tw": "今天就每天記錄「種子」，積累一個區塊。不放過思考的片段，通過日常的積累進行系統化。"
+    }
   },
   {
     "title": "家裁調査官・庵原かのん",
@@ -5310,7 +5790,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-01-29"
+    "published_date": "2025-01-29",
+    "practice": {
+      "ja": "今日中に、傾聴の姿勢を持つ。相手の言葉を遮らず、表情や沈黙の意味を感じ取ることを意識する。",
+      "en": "Today, adopt a Listening Attitude. Be mindful of not interrupting others and strive to understand the meanings behind expressions and silences.",
+      "zh_tw": "今天就保持傾聽的姿態。意識到不打斷對方的話，感受表情和沉默的意義。"
+    }
   },
   {
     "title": "ここはウォーターフォール市、アジャイル町 ストーリーで学ぶアジャイルな組織のつくり方",
@@ -5363,7 +5848,12 @@
     "publisher": "翔泳社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-10-14"
+    "published_date": "2020-10-14",
+    "practice": {
+      "ja": "今日中に、チケット管理と朝会・夕会を導入する。タスクを共有し、チーム全体で進捗を把握する仕組みを整える。",
+      "en": "Today, implement ticket management and daily stand-ups. Establish a system for sharing tasks and tracking progress as a team.",
+      "zh_tw": "今天就導入票證管理與晨會、夕會。整理共享任務的機制，讓整個團隊能夠掌握進度。"
+    }
   },
   {
     "title": "血の雫",
@@ -5417,7 +5907,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-10-07"
+    "published_date": "2021-10-07",
+    "practice": {
+      "ja": "今日中に、発言の責任を意識する。匿名の言葉も現実の暴力になりうる。",
+      "en": "Today, be Aware of the Responsibility of Your Words. Anonymous words can become real violence.",
+      "zh_tw": "今天就意識發言的責任。匿名的言語也可能成為現實的暴力。"
+    }
   },
   {
     "title": "チャンピオンズリーグ・クロニクル　「サッカー最高峰の舞台」がたどった激動の四半世紀",
@@ -5470,7 +5965,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-04-22"
+    "published_date": "2019-04-22",
+    "practice": {
+      "ja": "今日中に、クラブ経営に哲学を持ち込む。短期的な補強よりも、クラブの理念や育成方針を軸に据えた経営が持続的成功をもたらす。",
+      "en": "Today, incorporate Philosophy into Club Management. Focusing on the club's ideals and development policies rather than short-term reinforcements will lead to sustainable success.",
+      "zh_tw": "今天就將哲學引入俱樂部經營。相比短期的補強，應以俱樂部的理念和培育方針為核心，這樣的經營方式能帶來持續的成功。"
+    }
   },
   {
     "title": "１分で話せ　世界のトップが絶賛した大事なことだけシンプルに伝える技術",
@@ -5524,7 +6024,12 @@
     "publisher": "SBクリエイティブ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-03-13"
+    "published_date": "2018-03-13",
+    "practice": {
+      "ja": "今日中に、毎日の会話を「１分で話す」訓練に変える。",
+      "en": "Today, transform daily conversations into \"one-minute speaking\" training. By making it a habit to summarize daily reports and casual chats in one minute, one naturally develops conclusion-first thinking.",
+      "zh_tw": "今天就將每日對話轉變為「１分鐘內表達」的訓練。養成在日常報告或閒聊中將內容壓縮到1分鐘的習慣，自然能培養結論優先的思維。"
+    }
   },
   {
     "title": "読書会入門　人が本で交わる場所",
@@ -5578,7 +6083,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-09-25"
+    "published_date": "2019-09-25",
+    "practice": {
+      "ja": "今日中に、「否定しない」ルールを導入する。",
+      "en": "Today, introduce a \"no denial\" rule. By sharing the principle of not denying others' opinions in meetings or study groups, psychological safety increases, leading to creative discussions.",
+      "zh_tw": "今天就引入「不否定」的規則。在會議或學習會中共享不否定他人意見的原則，能提高心理安全性，並產生創造性的討論。"
+    }
   },
   {
     "title": "終活やーめた。　元祖バッシングの女王の「ピンチを福に転じる」思考法",
@@ -5686,7 +6196,12 @@
     "publisher": "講談社",
     "reprint_suspect": true,
     "reprint_reason": "title:合本版",
-    "published_date": "2019-07-12"
+    "published_date": "2019-07-12",
+    "practice": {
+      "ja": "今日中に、「正しさ」より「優しさ」で関わる。他者を導くとき、理屈よりも思いやりを優先する。",
+      "en": "Today, engage with \"kindness\" over \"correctness\". When guiding others, prioritize compassion over reasoning.",
+      "zh_tw": "今天就以「溫柔」而非「正確性」來互動。在引導他人時，優先考慮同理心而非理論。"
+    }
   },
   {
     "title": "ストーリーで覚えるClaude Code開発ガイド",
@@ -5738,7 +6253,12 @@
     "asin": "B0GN8TGWJ2",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-02-13"
+    "published_date": "2026-02-13",
+    "practice": {
+      "ja": "今日中に、CLAUDE.mdを整備し、チームの規約をAIと共有する。",
+      "en": "Today, organize CLAUDE.md and share team regulations with AI. By articulating the team's design philosophy and judgment criteria for AI to understand, consistency and quality of output can be ensured.",
+      "zh_tw": "今天就整備CLAUDE.md，與團隊共享規範。將團隊的設計思想和判斷標準明文化，讓AI理解，以確保輸出的一致性和質量。"
+    }
   },
   {
     "title": "コミュニケーションの問題地図 ～「で、どこから変える？」意識バラバラ、情報共有できない職場～",
@@ -5791,7 +6311,12 @@
     "publisher": "技術評論社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-07-27"
+    "published_date": "2023-07-27",
+    "practice": {
+      "ja": "今日中に、期待役割を定期的に言語化する。年度初やプロジェクト開始時に、チーム内で互いの期待役割を明確にする。",
+      "en": "Today, regularly Articulate Expected Roles. At the beginning of the year or project, clarify each other's expected roles within the team.",
+      "zh_tw": "今天就定期明確期待角色。在年度初或專案開始時，團隊內部明確彼此的期待角色。"
+    }
   },
   {
     "title": "アルプス席の母",
@@ -5845,7 +6370,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-15"
+    "published_date": "2024-03-15",
+    "practice": {
+      "ja": "今日中に、「完璧な親」を目指さず、自分の不完全さを受け入れる。",
+      "en": "Today, accept Your Imperfections Instead of Striving for \"Perfect Parenting\". Recognizing your current self without fear of failure is the first step to deepening trust with your child.",
+      "zh_tw": "今天就不追求「完美的父母」，接受自己的不完美。不要害怕失敗，認可當前的自己是與孩子建立信任關係的第一步。"
+    }
   },
   {
     "title": "みなさんのおかげです　木梨憲武自伝",
@@ -5900,7 +6430,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-01-26"
+    "published_date": "2024-01-26",
+    "practice": {
+      "ja": "今日中に、「根拠のない自信」で動いてみる。理屈よりも「やりたい」という気持ちを信じて行動する。",
+      "en": "Today, act with \"groundless confidence\". Believe in the desire to do something rather than in logic.",
+      "zh_tw": "今天就以「沒有根據的自信」行動。相信「想做」的感覺，而非理論。"
+    }
   },
   {
     "title": "荒れ地の種",
@@ -5954,7 +6489,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-26"
+    "published_date": "2024-09-26",
+    "practice": {
+      "ja": "今日中に、地域や企業の物語を発信する。数字ではなく、人々の思いや背景を伝えることで、共感と信頼を築くことができる。",
+      "en": "Today, share the stories of communities and businesses. By conveying the thoughts and backgrounds of people rather than just numbers, empathy and trust can be built.",
+      "zh_tw": "今天就發信地域和企業的故事。透過傳達人們的情感和背景，而非數字，來建立共感和信任。"
+    }
   },
   {
     "title": "14歳からの資本主義",
@@ -6058,7 +6598,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-11-14"
+    "published_date": "2018-11-14",
+    "practice": {
+      "ja": "今日中に、小さく始める勇気を持つ。完璧な計画を練るより、まずは自分の資金でできる範囲の事業を試すこと。",
+      "en": "Today, have the courage to start small. Rather than devising a perfect plan, try out projects within the scope of your own funding.",
+      "zh_tw": "今天就勇於小步開始。與其制定完美計畫，不如先嘗試自己資金能夠承擔的業務。"
+    }
   },
   {
     "title": "ダルタニャン物語１ 友を選ばば三銃士",
@@ -6114,7 +6659,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-05-17"
+    "published_date": "2024-05-17",
+    "practice": {
+      "ja": "今日中に、信頼できる仲間を選ぶ。銃士たちのように、肩書きではなく信頼で結ばれる関係を築くことが重要である。",
+      "en": "Choose trustworthy companions. Like the musketeers, it is crucial to build relationships based on trust rather than titles.",
+      "zh_tw": "今天就選擇可信賴的夥伴。如同銃士們，建立基於信任而非頭銜的關係至關重要。"
+    }
   },
   {
     "title": "SEの悲鳴 ITエンジニアを食い物にする多重下請け構造の闇",
@@ -6167,7 +6717,12 @@
     "publisher": "幻冬舎メディアコンサルティング",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-08-30"
+    "published_date": "2024-08-30",
+    "practice": {
+      "ja": "今日中に、企業はITリテラシーを高め、内製化を進める。",
+      "en": "Today, companies Should Enhance IT Literacy and Promote In-house Development. By establishing CIO positions and strengthening internal IT departments, companies can reduce dependence on SIers and enable appropriate ordering decisions.",
+      "zh_tw": "今天就企業應提高IT素養，推進內部開發。通過設置CIO和強化內部IT部門，減少對SIer的依賴，實現合理的發包判斷。"
+    }
   },
   {
     "title": "楽園の瑕",
@@ -6221,7 +6776,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-06-25"
+    "published_date": "2025-06-25",
+    "practice": {
+      "ja": "今日中に、環境と地域文化を守る選択をする。開発や投資の是非を考える際には、地域の自然や文化を守る視点を持つこと。",
+      "en": "Today, make choices to protect the environment and local culture. When considering the merits of development and investment, one should hold a perspective that values the preservation of local nature and culture.",
+      "zh_tw": "今天就做出保護環境與地方文化的選擇。在考慮開發或投資的可行性時，應持有保護地方自然和文化的視角。"
+    }
   },
   {
     "title": "写真力を上げるステップアップ思考法",
@@ -6275,7 +6835,12 @@
     "publisher": "玄光社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-10-16"
+    "published_date": "2023-10-16",
+    "practice": {
+      "ja": "今日中に、撮る前に「なぜ撮るのか」を自問する。",
+      "en": "Today, ask yourself \"Why do I take photos?\" before shooting. By articulating your shooting intentions in front of the subject, the direction of your photography becomes clearer.",
+      "zh_tw": "今天就拍攝前自問「為何拍攝」。在面對被攝體的瞬間，將拍攝意圖用言語表達出來，讓照片的方向性變得明確。"
+    }
   },
   {
     "title": "練馬純情伝",
@@ -6329,7 +6894,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-04-22"
+    "published_date": "2026-04-22",
+    "practice": {
+      "ja": "今日中に、まず手を動かすことから始める。完璧な構想を練る前に、線を引き、形にすることが創作の第一歩である。",
+      "en": "Start by Moving Your Hands. Before devising a perfect concept, drawing lines and shaping ideas is the first step in creation.",
+      "zh_tw": "今天就從動手開始。在構思完美之前，先畫出線條，將其具體化，這是創作的第一步。"
+    }
   },
   {
     "title": "コンタクトセンターマネージメントの教科書――CXに革命を起こす、世界水準の成功方程式",
@@ -6383,7 +6953,12 @@
     "publisher": "プレジデント社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-04-27"
+    "published_date": "2026-04-27",
+    "practice": {
+      "ja": "今日中に、サービスジャーニーを可視化する。顧客がどこで不満や手間を感じているかを明確にし、改善の優先順位を設定する。",
+      "en": "Today, visualize the Service Journey. Clearly identify where customers feel dissatisfaction or effort, and prioritize improvements.",
+      "zh_tw": "今天就可視化服務旅程。明確顧客在哪些地方感到不滿或麻煩，並設定改善的優先順序。"
+    }
   },
   {
     "title": "本を読めなくなった人たち　コスパとテキストメディアをめぐる現在形",
@@ -6435,7 +7010,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-02-10"
+    "published_date": "2026-02-10",
+    "practice": {
+      "ja": "今日中に、能動的に読む時間を確保する。短文や要約に頼らず、一冊の本を通読する時間を意識的に設けること。",
+      "en": "Today, allocate Time for Active Reading. Intentionally set aside time to read a complete book, rather than relying on short texts or summaries.",
+      "zh_tw": "今天就主動確保閱讀時間。不依賴短文或摘要，意識性地安排時間通讀一本書。"
+    }
   },
   {
     "title": "鴻上尚史のますますほがらか人生相談　息苦しい「世間」を楽に生きる処方箋 鴻上尚史のほがらか人生相談",
@@ -6489,7 +7069,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-04-20"
+    "published_date": "2021-04-20",
+    "practice": {
+      "ja": "今日中に、感情を整理してから言葉にする。怒りや悲しみをそのままぶつけず、紙に書き出して整理してから伝える練習をする。",
+      "en": "Today, organize emotions before expressing them. Practice writing down feelings of anger or sadness before communicating them.",
+      "zh_tw": "今天就整理情緒再表達。不要直接將憤怒或悲傷發洩出來，而是先寫下來整理，再進行傳達的練習。"
+    }
   },
   {
     "title": "アントフィナンシャル――1匹のアリがつくる新金融エコシステム",
@@ -6545,7 +7130,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-01-24"
+    "published_date": "2019-01-24",
+    "practice": {
+      "ja": "今日中に、顧客理解をデータと現場の両輪で進める。",
+      "en": "Today, advance Customer Understanding through Data and Field Observation. Ant's success is supported by a \"customer-first\" approach that combines data analysis with field observations. Capturing customer behavior and emotions qualitatively can serve as a starting point for service innovation.",
+      "zh_tw": "今天就透過數據與現場雙管齊下理解顧客。螞蟻的成功不僅依賴數據分析，還需透過現場觀察來支撐「顧客第一主義」。"
+    }
   },
   {
     "title": "資本主義の中で生きるということ",
@@ -6600,7 +7190,12 @@
     "publisher": "筑摩書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-21"
+    "published_date": "2024-09-21",
+    "practice": {
+      "ja": "今日中に、市場の中で人権を育む。市場の不平等を単に否定せず、その中に潜む人間の尊厳の可能性を見出す努力をする。",
+      "en": "Today, cultivate Human Rights within the Market. Rather than simply denying market inequalities, strive to find the potential for human dignity within them.",
+      "zh_tw": "今天就在市場中培養人權。不僅否定市場的不平等，而是努力發掘其中潛藏的人類尊嚴的可能性。"
+    }
   },
   {
     "title": "二軍監督の仕事～育てるためなら負けてもいい～",
@@ -6653,7 +7248,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-11-20"
+    "published_date": "2018-11-20",
+    "practice": {
+      "ja": "今日中に、任せて信じる勇気を持つ。部下や後輩に細かく指示するのではなく、考えさせて任せる。",
+      "en": "Today, have the Courage to Trust and Delegate. Rather than micromanaging subordinates or juniors, allow them to think and take charge.",
+      "zh_tw": "今天就擁有信任與放手的勇氣。不要對下屬或後輩進行細緻的指示，而是讓他們思考並負責。"
+    }
   },
   {
     "title": "風の港　再会の空",
@@ -6707,7 +7307,12 @@
     "publisher": "徳間書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-01-17"
+    "published_date": "2025-01-17",
+    "practice": {
+      "ja": "今日中に、日常の小さな奇跡を意識する。朝の光や人の笑顔など、当たり前の出来事に感謝する習慣を持つことで、幸福感が深まる。",
+      "en": "Today, be aware of the small miracles in daily life. By cultivating a habit of gratitude for ordinary events like morning light or a person's smile, one can deepen their sense of happiness.",
+      "zh_tw": "今天就意識到日常的小奇蹟。透過感謝早晨的光芒或他人的微笑等平常事件，來增進幸福感。"
+    }
   },
   {
     "title": "小説家になって億を稼ごう（新潮新書）",
@@ -6759,7 +7364,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-03-17"
+    "published_date": "2021-03-17",
+    "practice": {
+      "ja": "今日中に、「想造」を日常化する。メモを取る前に、物語を頭の中で反芻し、登場人物を「生かす」。",
+      "en": "Today, make \"想造\" a daily practice. Before taking notes, ruminate on the story in your mind and \"bring characters to life.\" Protecting the freedom of thought strengthens the source of creation.",
+      "zh_tw": "今天就將「想造」日常化。在記錄之前，先在腦中反覆思考故事，讓角色「活起來」。"
+    }
   },
   {
     "title": "たった1分で仕事も人生も変える　自己紹介2.0",
@@ -6811,7 +7421,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-05-24"
+    "published_date": "2019-05-24",
+    "practice": {
+      "ja": "今日中に、自己紹介を「未来→過去→現在」で構築する。",
+      "en": "Today, construct Self-Introduction in the Order of \"Future → Past → Present\". Start by sharing your vision, then provide the background, and conclude with current actions.",
+      "zh_tw": "今天就將自我介紹構建為「未來→過去→現在」。首先講述自己的願景，然後分享背景，最後以當前的行動作結。"
+    }
   },
   {
     "title": "日本史サイエンス〈弐〉　邪馬台国、秀吉の朝鮮出兵、日本海海戦の謎を解く",
@@ -6864,7 +7479,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-05-19"
+    "published_date": "2022-05-19",
+    "practice": {
+      "ja": "今日中に、歴史を科学的に再検証する姿勢を持つ。感情や通説に流されず、物理的・技術的条件をもとに事象を分析する。",
+      "en": "Today, adopt a Scientific Approach to Historical Re-examination. Analyze events based on physical and technological conditions rather than being swayed by emotions or conventional wisdom.",
+      "zh_tw": "今天就保持科學重新檢驗歷史的姿態。不受情感或通說的影響，基於物理和技術條件分析事件。"
+    }
   },
   {
     "title": "宇沢弘文　傑作論文全ファイル",
@@ -6918,7 +7538,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-10-28"
+    "published_date": "2016-10-28",
+    "practice": {
+      "ja": "今日中に、社会的費用を意識した選択を行う。",
+      "en": "Today, make Choices Conscious of Social Costs. Consider the social costs behind automobile use and energy consumption, striving for environmentally friendly choices.",
+      "zh_tw": "今天就進行考慮社會成本的選擇。考慮汽車使用和能源消耗背後的社會成本，努力做出環境負擔較小的選擇。"
+    }
   },
   {
     "title": "さらば！　店長がバカすぎて",
@@ -6972,7 +7597,12 @@
     "publisher": "角川春樹事務所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-09-08"
+    "published_date": "2025-09-08",
+    "practice": {
+      "ja": "今日中に、偶然の出会いを意識的に増やす。",
+      "en": "Today, consciously Increase Serendipitous Encounters. Move away from algorithmic choices and intentionally create opportunities to meet unknown books and people, broadening your thinking.",
+      "zh_tw": "今天就有意識地增加偶然相遇。脫離算法選擇，主動創造與未知書籍或人的相遇機會，擴展思維的廣度。"
+    }
   },
   {
     "title": "ＨＥＬＰ！　「人生をなんとかしたい」あなたのための現実的な提案",
@@ -7027,7 +7657,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-04-26"
+    "published_date": "2023-04-26",
+    "practice": {
+      "ja": "今日中に、「感謝の日記」をつける。毎日、感謝できる出来事を記録することで、幸福感と健康の両立が促される。",
+      "en": "Today, keep a \"gratitude journal\". By recording daily events you are grateful for, you can promote both happiness and health.",
+      "zh_tw": "今天就撰寫「感恩日記」。每天記錄感恩的事件，促進幸福感和健康的平衡。"
+    }
   },
   {
     "title": "巣鴨のお寿司屋で、帰れと言われたことがある",
@@ -7082,7 +7717,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-04-16"
+    "published_date": "2025-04-16",
+    "practice": {
+      "ja": "今日中に、過去の場所を再訪する。かつて通った駅や街を歩くことで、時間の経過と自分の変化を実感できる。",
+      "en": "Today, revisit Past Places. Walking through stations or streets you used to frequent can help you feel the passage of time and your own changes.",
+      "zh_tw": "今天就重新造訪過去的地方。走訪曾經的車站或街道，能夠實感時間的流逝與自我的變化。"
+    }
   },
   {
     "title": "０秒で動け　「わかってはいるけど動けない」人のための",
@@ -7136,7 +7776,12 @@
     "publisher": "SBクリエイティブ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-08-21"
+    "published_date": "2019-08-21",
+    "practice": {
+      "ja": "今日中に、「頭出しの結論」を即座に出す練習をする。完璧な答えを待たず、現時点での仮説を言語化する。",
+      "en": "Today, practice quickly coming up with a \"preliminary conclusion\". Instead of waiting for the perfect answer, verbalize your current hypothesis.",
+      "zh_tw": "今天就練習立即提出「頭出來的結論」。不要等待完美的答案，將當前的假設語言化。"
+    }
   },
   {
     "title": "転がる珠玉のように",
@@ -7190,7 +7835,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-06-25"
+    "published_date": "2024-06-25",
+    "practice": {
+      "ja": "今日中に、日常の中の「珠玉」を見つける。",
+      "en": "Today, find the \"jewels\" in everyday life. By consciously recognizing the small kindnesses and sincerity among ordinary people, one can regain trust in society.",
+      "zh_tw": "今天就在日常中尋找「珠玉」。有意識地發現平凡人身上的小善良與誠實，重建對社會的信任。"
+    }
   },
   {
     "title": "あくてえ",
@@ -7244,7 +7894,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-07-15"
+    "published_date": "2022-07-15",
+    "practice": {
+      "ja": "今日中に、優しさに境界を設ける。無制限の優しさは、相手を依存させる危険を孕む。",
+      "en": "Today, set boundaries for kindness. Unlimited kindness carries the risk of fostering dependency.",
+      "zh_tw": "今天就為善良設立界限。無限制的善良可能使對方依賴，為了對他人著想，有時需要勇氣保持距離。"
+    }
   },
   {
     "title": "虎と兎",
@@ -7298,7 +7953,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-07"
+    "published_date": "2024-03-07",
+    "practice": {
+      "ja": "今日中に、他者の幸福を自分の尺度に取り入れる。",
+      "en": "Today, incorporate Others' Happiness into Your Own Scale. By considering the happiness of those around you as part of your own happiness, you can free yourself from selfish judgments.",
+      "zh_tw": "今天就將他人的幸福納入自己的尺度。將周圍人的快樂視為自己幸福的一部分，從而擺脫自私的判斷。"
+    }
   },
   {
     "title": "書くのがしんどい",
@@ -7352,7 +8012,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-07-30"
+    "published_date": "2020-07-30",
+    "practice": {
+      "ja": "今日中に、「ネタ帳」をつくる。日常の気づきや感情をメモする習慣を持つことで、書く素材が自然に蓄積される。",
+      "en": "Today, create a \"Notebook of Ideas\". By cultivating the habit of jotting down daily observations and emotions, writing material will accumulate naturally.",
+      "zh_tw": "今天就建立「素材本」。養成記錄日常覺察和情感的習慣，自然會積累寫作素材。"
+    }
   },
   {
     "title": "山の上の家事学校",
@@ -7406,7 +8071,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-25"
+    "published_date": "2024-03-25",
+    "practice": {
+      "ja": "今日中に、家事を「自分の責任」として引き受ける。",
+      "en": "Today, take on housework as \"your responsibility\". By considering housework as \"a part of life\" rather than \"helping,\" empathy for others naturally develops. Organizing your own life becomes the first step in organizing relationships with others.",
+      "zh_tw": "今天就將家事視為「自己的責任」。將家事視為「生活的一部分」，而非「幫忙」，能自然培養對他人的關懷。"
+    }
   },
   {
     "title": "運動脳",
@@ -7458,7 +8128,12 @@
     "asin": "B0BB1N1YMB",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-08-19"
+    "published_date": "2022-08-19",
+    "practice": {
+      "ja": "今日中に、毎日20〜30分の有酸素運動を行う。",
+      "en": "Today, engage in 20-30 minutes of aerobic exercise daily. Incorporating walking or light running into your routine enhances neuroplasticity and improves stress resilience and concentration.",
+      "zh_tw": "今天就每天進行20到30分鐘的有氧運動。將步行或輕鬆跑步納入日常，能提高神經可塑性，增強抗壓能力和專注力。"
+    }
   },
   {
     "title": "書いてはいけない",
@@ -7510,7 +8185,12 @@
     "publisher": "三五館シンシャ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-07"
+    "published_date": "2024-03-07",
+    "practice": {
+      "ja": "今日中に、報道の沈黙を見抜く視点を持つ。",
+      "en": "Today, develop a Perspective to See Through Media Silence. Focus on the \"unreported aspects\" of news and consciously interpret gaps and biases in information as the first step to uncovering structures of control.",
+      "zh_tw": "今天就具備識別報導沉默的視角。專注於新聞中“未報導的部分”，有意識地識別信息的缺失和偏見，這是看穿支配結構的第一步。"
+    }
   },
   {
     "title": "今を生きる思想　福沢諭吉　最後の蘭学者",
@@ -7564,7 +8244,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-03-16"
+    "published_date": "2023-03-16",
+    "practice": {
+      "ja": "今日中に、異論を歓迎する討議文化を育む。意見の衝突を恐れず、他者と議論する場を意識的に設ける。",
+      "en": "Today, cultivate a culture of discussion that welcomes dissent. Intentionally create spaces for debate with others, unafraid of conflicting opinions.",
+      "zh_tw": "今天就培養歡迎異議的討論文化。不畏懼意見衝突，主動設立與他人討論的場合。"
+    }
   },
   {
     "title": "上を向いてアルコール",
@@ -7618,7 +8303,12 @@
     "publisher": "ミシマ社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-02-26"
+    "published_date": "2018-02-26",
+    "practice": {
+      "ja": "今日中に、「酒のない時間」を設計する。我慢ではなく、代わりに没頭できる行動を見つけることが重要である。",
+      "en": "Today, design \"Alcohol-Free Time\". It is crucial to find activities that can be engrossing instead of merely enduring.",
+      "zh_tw": "今天就設計「無酒的時間」。重要的是找到可以全心投入的行為，而不是單純忍耐。"
+    }
   },
   {
     "title": "まったく新しいアカデミック・ライティングの教科書",
@@ -7673,7 +8363,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-07-24"
+    "published_date": "2024-07-24",
+    "practice": {
+      "ja": "今日中に、「この論文は〜を示す」と書き出して主張を明確化する。",
+      "en": "Start with \"This paper shows that...\" to clarify your claim. By explicitly stating the claim that requires justification, the focus of the entire paper becomes clearer, making it easier for readers to grasp the logical direction.",
+      "zh_tw": "今天就以「這篇論文顯示〜」開始寫作，明確主張。明確論證所需的主張，能夠聚焦整篇論文，使讀者更容易把握邏輯方向。"
+    }
   },
   {
     "title": "ぼくはイエローでホワイトで、ちょっとブルー（新潮文庫）",
@@ -7728,7 +8423,12 @@
     "publisher": "新潮社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2021-06-24"
+    "published_date": "2021-06-24",
+    "practice": {
+      "ja": "今日中に、「他者の靴を履いてみる」習慣を持つ。",
+      "en": "Today, cultivate the habit of \"walking in someone else's shoes\". Incorporate daily practices that encourage imagining the perspectives of those who are different from oneself, reducing prejudice and fostering empathy.",
+      "zh_tw": "今天就培養「穿上他人的鞋子」的習慣。將想像與自己立場不同的人的視角融入日常生活，減少偏見，培養共感能力。"
+    }
   },
   {
     "title": "おでんオデッセイ",
@@ -7778,7 +8478,12 @@
         "method": "hybrid"
       }
     ],
-    "asin": "B0CLKZLWMK"
+    "asin": "B0CLKZLWMK",
+    "practice": {
+      "ja": "今日中に、地域の課題に関わるときは「制度より人」を意識する。現場の熱意や信頼関係こそが、長期的な成果を生む。",
+      "en": "Today, when engaging with local issues, prioritize \"people over systems\". The enthusiasm and trust built in the field are what yield long-term results.",
+      "zh_tw": "今天就關注地方課題時，意識到「人比制度更重要」。現場的熱情和信任關係才是長期成果的根本。"
+    }
   },
   {
     "title": "グッド・フライト、グッド・ナイト　パイロットが誘う最高の空旅",
@@ -7834,7 +8539,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-02-25"
+    "published_date": "2016-02-25",
+    "practice": {
+      "ja": "今日中に、自分の「故郷」を見直す旅をする。旅は外の世界を知るだけでなく、自分の原点を照らし出す行為である。",
+      "en": "Today, take a journey to reevaluate your \"hometown\". Travel not only reveals the outside world but also illuminates your origins.",
+      "zh_tw": "今天就重新檢視自己的「故鄉」之旅。旅行不僅是了解外部世界的行為，也是照亮自我根源的過程。"
+    }
   },
   {
     "title": "両手にトカレフ",
@@ -7889,7 +8599,12 @@
     "publisher": "ポプラ社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-06-07"
+    "published_date": "2022-06-07",
+    "practice": {
+      "ja": "今日中に、読書を「現実を超える行為」として再定義する。",
+      "en": "Today, redefine reading as an act that transcends reality. Just as Mia expands her world through books, reading stories from different classes and cultures is one of the most accessible practices to broaden one's thinking.",
+      "zh_tw": "今天就重新定義閱讀為「超越現實的行為」。就像米亞透過書籍擴展世界一樣，閱讀不同階層和文化的故事是擴展思考的最直接實踐。"
+    }
   },
   {
     "title": "ア・ピース・オブ・警句　5年間の「空気の研究」2015-2019",
@@ -7943,7 +8658,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-03-12"
+    "published_date": "2020-03-12",
+    "practice": {
+      "ja": "今日中に、言葉の使われ方を疑う。政治家やメディアの発言をそのまま受け取らず、言葉の意味や文脈を吟味する習慣を持つこと。",
+      "en": "Today, question the use of language. Cultivate the habit of scrutinizing the meaning and context of statements made by politicians and the media instead of accepting them at face value.",
+      "zh_tw": "今天就懷疑語言的使用方式。不要直接接受政治人物或媒體的發言，應該養成仔細品味語言意義與文脈的習慣。"
+    }
   },
   {
     "title": "ＧＯ！ＧＯ！アリゲーターズ",
@@ -7997,7 +8717,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-12-21"
+    "published_date": "2016-12-21",
+    "practice": {
+      "ja": "今日中に、小さな目標を設定し、継続する。アリゲーターズのように、無理のある目標でも日々の努力が変化を生む。",
+      "en": "Today, set small goals and continue. Like the Alligators, even unrealistic goals can lead to change through daily efforts.",
+      "zh_tw": "今天就設定小目標並持續努力。如同アリゲーターズ，無論目標多麼艱難，每日的努力都能帶來變化。"
+    }
   },
   {
     "title": "風に立つ",
@@ -8047,7 +8772,12 @@
         "method": "hybrid"
       }
     ],
-    "asin": "B0CRKKYMQ7"
+    "asin": "B0CRKKYMQ7",
+    "practice": {
+      "ja": "今日中に、大切な人と対話を重ねる。完璧な理解を求めずとも、言葉を交わす努力が関係を変える。",
+      "en": "Today, engage in Dialogue with Loved Ones. Even without seeking perfect understanding, the effort to communicate can transform relationships.",
+      "zh_tw": "今天就與重要的人進行對話。不必追求完美的理解，但努力交流的過程能改變關係。"
+    }
   },
   {
     "title": "誰でもできるのにほとんどの人がやっていない 科学の力で元気になる38のコツ",
@@ -8101,7 +8831,12 @@
     "publisher": "アスコム",
     "reprint_suspect": true,
     "reprint_reason": "desc:を改題",
-    "published_date": "2022-12-01"
+    "published_date": "2022-12-01",
+    "practice": {
+      "ja": "今日中に、まず動く。やる気を待たずに行動を起こす。",
+      "en": "Start Moving First. Take action without waiting for motivation.",
+      "zh_tw": "今天就先行動。不要等待動力，立即開始行動。"
+    }
   },
   {
     "title": "空き家幸福論　問題解決のカギは「心」と「新しい経済」にあった",
@@ -8155,7 +8890,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-20"
+    "published_date": "2020-11-20",
+    "practice": {
+      "ja": "今日中に、空き家を「練習台」として購入する。安価な空き家を通じて、不動産の基礎知識と実践経験を積む。",
+      "en": "Today, purchase Vacant Houses as \"Practice Grounds\". Gain foundational real estate knowledge and practical experience through inexpensive vacant houses.",
+      "zh_tw": "今天就將空屋作為「練習平台」購買。透過低價空屋積累不動產的基礎知識與實踐經驗。"
+    }
   },
   {
     "title": "ポスト平成のキャリア戦略",
@@ -8210,7 +8950,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-12-26"
+    "published_date": "2017-12-26",
+    "practice": {
+      "ja": "今日中に、キャリアを「掛け算」で設計する。異なる分野のスキルや経験を意識的に組み合わせ、自分だけの専門領域を築く。",
+      "en": "Today, design Your Career with \"Multiplication\". Consciously combine skills and experiences from different fields to build your unique area of expertise.",
+      "zh_tw": "今天就以「乘法」設計職業。有意識地結合不同領域的技能和經驗，建立屬於自己的專業領域。"
+    }
   },
   {
     "title": "みずほ銀行システム統合、苦闘の19年史　史上最大のITプロジェクト「3度目の正直」",
@@ -8268,7 +9013,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-02-14"
+    "published_date": "2020-02-14",
+    "practice": {
+      "ja": "今日中に、業務標準化を統合プロジェクトの前提とする。業務統合が不十分なままシステムを統合すると、矛盾が増幅する。",
+      "en": "Today, make Business Standardization a Prerequisite for Integration Projects. Integrating systems without sufficient business integration amplifies contradictions.",
+      "zh_tw": "今天就將業務標準化作為整合項目的前提。在業務整合不充分的情況下進行系統整合，會放大矛盾。"
+    }
   },
   {
     "title": "The DevOps　逆転だ！究極の継続的デリバリー",
@@ -8324,7 +9074,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2014-08-18"
+    "published_date": "2014-08-18",
+    "practice": {
+      "ja": "今日中に、「4つの仕事」を可視化する。",
+      "en": "Today, visualize the \"four types of work\". Classify your organization's tasks into \"business projects,\" \"internal projects,\" \"program changes,\" and \"unplanned work\" to clarify how time is being spent. This will reveal areas for improvement.",
+      "zh_tw": "今天就可視化「四個工作」。將自組織的業務分類為「商業項目」「內部項目」「程式變更」「意外工作」，明確時間的使用方式。"
+    }
   },
   {
     "title": "小説　盛田昭夫学校　上下合本版",
@@ -8378,7 +9133,12 @@
     "publisher": "講談社",
     "reprint_suspect": true,
     "reprint_reason": "title:合本版",
-    "published_date": "2020-10-02"
+    "published_date": "2020-10-02",
+    "practice": {
+      "ja": "今日中に、価値を基準に価格を決める。",
+      "en": "Today, set Prices Based on Value. By designing prices centered around the value perceived by customers rather than costs, brands can establish uniqueness and trust.",
+      "zh_tw": "今天就以價值為基準決定價格。以顧客所感受到的價值為中心設計價格，能夠建立品牌的獨特性與信任。"
+    }
   },
   {
     "title": "エクストリーム大家",
@@ -8430,7 +9190,12 @@
     "publisher": "ライチブックス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-08-04"
+    "published_date": "2023-08-04",
+    "practice": {
+      "ja": "今日中に、ターゲット層に合わせた物件改修を行う。高額なリフォームよりも、清潔で修繕しやすい素材を選ぶことが重要である。",
+      "en": "Today, renovate properties according to the target demographic. Choosing clean and easy-to-repair materials is more important than expensive renovations.",
+      "zh_tw": "今天就根據目標群體進行物件改建。選擇清潔且易於維修的材料比高額裝修更為重要。"
+    }
   },
   {
     "title": "50代の壁 人生の分かれ道を決断する36のヒント",
@@ -8484,7 +9249,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-09-01"
+    "published_date": "2022-09-01",
+    "practice": {
+      "ja": "今日中に、「のに」を手放し、今を肯定する。過去の不満や後悔を手放し、「今の自分」を受け入れる姿勢を意識する。",
+      "en": "Today, let Go of \"But\" and Affirm the Present. Consciously release past grievances and regrets, and adopt a mindset that accepts \"the current me.\" Eliminating the \"but\" in your mind will lead to positive thinking and mental stability.",
+      "zh_tw": "今天就放下『雖然』，肯定當下。放下對過去的不滿和遺憾，意識到接受「現在的自己」。"
+    }
   },
   {
     "title": "戦前回帰 「大日本病」の再発",
@@ -8538,7 +9308,12 @@
     "publisher": "学研プラス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2015-09-01"
+    "published_date": "2015-09-01",
+    "practice": {
+      "ja": "今日中に、「形式」と「実質」を見抜く習慣を持つ。",
+      "en": "Today, cultivate the Habit of Distinguishing Between \"Form\" and \"Substance\". By not taking politicians' and media's words at face value and training to read the intentions behind them, one can become less susceptible to information manipulation.",
+      "zh_tw": "今天就培養辨識「形式」與「實質」的習慣。不輕信政治家或媒體的言辭，訓練自己解讀背後的意圖，以減少受到信息操控的影響。"
+    }
   },
   {
     "title": "4 3 2 1",
@@ -8594,7 +9369,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-11-28"
+    "published_date": "2024-11-28",
+    "practice": {
+      "ja": "今日中に、働く意味を再定義する。労働を義務ではなく、自分の存在を確かめる行為と捉える。",
+      "en": "Today, redefine the meaning of work. View labor not as an obligation but as an act of affirming your existence.",
+      "zh_tw": "今天就重新定義工作的意義。將勞動視為確認自我存在的行為，而非義務。"
+    }
   },
   {
     "title": "見てはいけない！　ヤバい会社烈伝",
@@ -8648,7 +9428,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-08-21"
+    "published_date": "2024-08-21",
+    "practice": {
+      "ja": "今日中に、理念を明確にし、全員で共有する。組織の自律性は理念の共有から生まれる。",
+      "en": "Today, clarify and share ideals with everyone. The autonomy of an organization arises from the sharing of ideals.",
+      "zh_tw": "今天就明確理念，並全員共享。組織的自律性源於理念的共享。"
+    }
   },
   {
     "title": "カイシャデイズ",
@@ -8702,7 +9487,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2011-03-10"
+    "published_date": "2011-03-10",
+    "practice": {
+      "ja": "今日中に、完璧を目指さず誠実に向き合う。上司や同僚に対し、完璧さではなく誠実さで接すること。",
+      "en": "Today, engage Honestly Without Striving for Perfection. Approach superiors and colleagues with sincerity rather than perfection.",
+      "zh_tw": "今天就不追求完美，誠實面對。對上司和同事，不以完美為標準，而以誠實相待。"
+    }
   },
   {
     "title": "演習で身につく要件定義の実践テクニック",
@@ -8755,7 +9545,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-11-17"
+    "published_date": "2017-11-17",
+    "practice": {
+      "ja": "今日中に、初期段階で「システム化方針ドキュメント」を作成する。",
+      "en": "Today, create a \"systemization policy document\" in the initial stages. Clearly articulate the purpose, scope, and expected outcomes, and share it with management to prevent later discrepancies in understanding.",
+      "zh_tw": "今天就在初期階段製作「系統化方針文件」。明確目的、範圍和預期成果，並與經營層分享，以防止後期的認知偏差。"
+    }
   },
   {
     "title": "なぜ九州のホームセンターが国内有数のDX企業になれたか",
@@ -8808,7 +9603,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-02-15"
+    "published_date": "2022-02-15",
+    "practice": {
+      "ja": "今日中に、成果の出やすい領域からDXを始める。",
+      "en": "Start DX in areas where results are easily achievable. It is important to accumulate success experiences through immediate measures, such as refreshing PC environments or groupware.",
+      "zh_tw": "今天就從容易見效的領域開始DX。首先應該從PC環境或群組軟體的更新等即時見效的措施著手，積累成功經驗。"
+    }
   },
   {
     "title": "70歳、これからは湯豆腐――私の方丈記",
@@ -8863,7 +9663,12 @@
     "publisher": "亜紀書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-08"
+    "published_date": "2020-12-08",
+    "practice": {
+      "ja": "今日中に、自分の「方丈」をつくる。",
+      "en": "Today, create your own \"方丈\". Securing a small room nearby or making a favorite café your personal space can bring mental stability.",
+      "zh_tw": "今天就創造自己的「方丈」。租一個小房間，或將自己喜愛的咖啡店作為自己的居所，確保有一個獨處的空間來帶來心靈的安定。"
+    }
   },
   {
     "title": "失敗マップのすすめ　2つの質問に答えるだけで「ミスしない・させない」を仕組み化できる新ツール！",
@@ -9329,7 +10134,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-11-07"
+    "published_date": "2023-11-07",
+    "practice": {
+      "ja": "今日中に、「退屈しない時間」を意識的に作る。小さな読書や散歩、料理など、日常の中に「小さな発見」を組み込む。",
+      "en": "Today, consciously Create \"Non-Boring Time\". Incorporate \"small discoveries\" into your daily routine through activities like reading, walking, or cooking. Avoiding boredom is the most practical way to prevent lethargy and self-denial.",
+      "zh_tw": "今天就有意識地創造「不無聊的時間」。將小小的閱讀、散步、烹飪等日常活動中融入「小發現」。"
+    }
   },
   {
     "title": "未来の年表　業界大変化　瀬戸際の日本で起きること",
@@ -9383,7 +10193,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-12-15"
+    "published_date": "2022-12-15",
+    "practice": {
+      "ja": "今日中に、縮小を前提とした経営戦略を策定する。",
+      "en": "Today, develop management strategies based on contraction. It is necessary to abandon the mindset of market expansion and build models that ensure sustainable profits through efficiency, high value-added, and concentrated investment.",
+      "zh_tw": "今天就制定以縮小為前提的經營戰略。需要拋棄以市場擴大為前提的思維，構建通過效率化、高附加價值化和集中投資來確保持續利益的模型。"
+    }
   },
   {
     "title": "解読　ウェーバー『プロテスタンティズムの倫理と資本主義の精神』",
@@ -9437,7 +10252,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-07-12"
+    "published_date": "2019-07-12",
+    "practice": {
+      "ja": "今日中に、勤勉と節制を生活の軸に据える。",
+      "en": "Today, center diligence and moderation in daily life. Viewing daily work as a \"calling\" and self-actualizing it fosters spiritual fulfillment and social trust.",
+      "zh_tw": "今天就將勤勉與節制作為生活的核心。將日常工作視為「天職」，使其自我目的化，將帶來精神上的充實與社會信任。"
+    }
   },
   {
     "title": "親切の人類史――ヒトはいかにして利他の心を獲得したか",
@@ -9492,7 +10312,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-12-16"
+    "published_date": "2022-12-16",
+    "practice": {
+      "ja": "今日中に、共感を意識的に拡張する。",
+      "en": "Today, consciously expand empathy. Natural empathy tends to be biased towards those close to us, so training to imagine \"distant others\" through education, reading, and cross-cultural exchanges is necessary. This can broaden the reach of empathy.",
+      "zh_tw": "今天就有意識地擴展共感。自然的共感往往偏向身邊的人，因此需要通過教育、閱讀和異文化交流來訓練想像「遙遠的他者」。"
+    }
   },
   {
     "title": "歴史戦と思想戦　――歴史問題の読み解き方",
@@ -9544,7 +10369,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-05-22"
+    "published_date": "2019-05-22",
+    "practice": {
+      "ja": "今日中に、「日本」と「大日本帝国」を明確に区別する。歴史を語る際には、戦前と戦後の国家体制を混同しない視点を持つ。",
+      "en": "Today, clearly Distinguish Between \"Japan\" and \"Empire of Japan\". When discussing history, maintain a perspective that does not confuse pre-war and post-war state systems.",
+      "zh_tw": "今天就明確區分「日本」與「大日本帝國」。在講述歷史時，應持有不混淆戰前與戰後國家體制的視角。"
+    }
   },
   {
     "title": "狗賓童子の島",
@@ -9598,7 +10428,12 @@
     "publisher": "小学館",
     "reprint_suspect": true,
     "reprint_reason": "desc:文庫化",
-    "published_date": "2019-09-11"
+    "published_date": "2019-09-11",
+    "practice": {
+      "ja": "今日中に、理念より行動を選ぶ。理想を掲げるだけでなく、目の前の人を助ける行動を取ること。",
+      "en": "Choose Action Over Ideals. Rather than merely advocating for ideals, take actions to help those around you.",
+      "zh_tw": "今天就選擇行動而非理念。不僅僅是高舉理想，還要採取行動幫助眼前的人。"
+    }
   },
   {
     "title": "復活への底力　運命を受け入れ、前向きに生きる",
@@ -9652,7 +10487,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-07-21"
+    "published_date": "2022-07-21",
+    "practice": {
+      "ja": "今日中に、困難を「受け入れ、楽しむ」。苦境を否定せず、そこに新たな意味や楽しみを見出す姿勢が、精神的な回復を支える。",
+      "en": "Today, \"Accept and Enjoy\" Difficulties. Rather than denying adversity, finding new meaning and enjoyment within it supports mental recovery.",
+      "zh_tw": "今天就接受並享受困難。不否定困境，而是在其中找到新的意義與樂趣的態度，能夠支持精神的恢復。"
+    }
   },
   {
     "title": "外資系コンサルが教える　読書を仕事につなげる技術",
@@ -9704,7 +10544,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2015-10-17"
+    "published_date": "2015-10-17",
+    "practice": {
+      "ja": "今日中に、読書ノートを作り、重要箇所を5〜9点に絞る。",
+      "en": "Today, create a reading notebook and focus on 5 to 9 key points. Instead of trying to record everything, extract and digitize only the core insights.",
+      "zh_tw": "今天就製作閱讀筆記，將重要內容精簡至5至9點。不必試圖記錄所有內容，而是提取核心洞察並數位化。"
+    }
   },
   {
     "title": "しょぼい生活革命",
@@ -9758,7 +10603,12 @@
     "publisher": "晶文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-01-20"
+    "published_date": "2020-01-20",
+    "practice": {
+      "ja": "今日中に、貨幣を贈与として使う。余剰を貯め込まず、必要とする人に回すことで経済の循環を生む。",
+      "en": "Today, use money as a gift. Instead of hoarding surplus, circulate it to those in need, creating economic flow.",
+      "zh_tw": "今天就將貨幣用作贈與。不要囤積剩餘，將其回饋給需要的人，以促進經濟的循環。"
+    }
   },
   {
     "title": "上級国民／下級国民（小学館新書）",
@@ -9810,7 +10660,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-08-06"
+    "published_date": "2019-08-06",
+    "practice": {
+      "ja": "今日中に、生産性を高めるスキル投資を怠らない。構造的な停滞の中でも、個人のスキルや知識が付加価値を左右する。",
+      "en": "Today, do not neglect skill investment to enhance productivity. Even amid structural stagnation, individual skills and knowledge can influence added value.",
+      "zh_tw": "今天就不忽視提升生產力的技能投資。即使在結構性停滯中，個人的技能和知識仍然影響附加價值。"
+    }
   },
   {
     "title": "ハッピークラシー――「幸せ」願望に支配される日常",
@@ -9865,7 +10720,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-11-01"
+    "published_date": "2022-11-01",
+    "practice": {
+      "ja": "今日中に、「幸福」を疑う視点を持つ。幸福が誰の利益に結びついているのかを問うことが出発点となる。",
+      "en": "Today, adopt a Critical Perspective on \"Happiness\". Question whose interests happiness serves as a starting point.",
+      "zh_tw": "今天就懷疑「幸福」的視角。質疑幸福與誰的利益相連結是出發點。"
+    }
   },
   {
     "title": "AI失業　生成AIは私たちの仕事をどう奪うのか？",
@@ -9917,7 +10777,12 @@
     "publisher": "SBクリエイティブ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-11-06"
+    "published_date": "2023-11-06",
+    "practice": {
+      "ja": "今日中に、AIを使いこなしつつ、自分の頭で考える力を鍛える。AIに依存するほど思考力は退化する。",
+      "en": "Today, master AI while honing your own thinking skills. Over-reliance on AI can lead to a decline in critical thinking.",
+      "zh_tw": "今天就善用AI，同時鍛鍊自己的思考能力。過度依賴AI會導致思考能力退化。"
+    }
   },
   {
     "title": "５０歳からの性教育",
@@ -9975,7 +10840,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-04-26"
+    "published_date": "2023-04-26",
+    "practice": {
+      "ja": "今日中に、更年期を「自分事」として学ぶ。パートナーや同僚の身体変化を理解することで、支え合う関係が築ける。",
+      "en": "Today, learn About Menopause as \"Your Own Issue\". Understanding the bodily changes of partners and colleagues can foster supportive relationships.",
+      "zh_tw": "今天就將更年期視為「自我事務」來學習。理解伴侶或同事的身體變化，能夠建立互相支持的關係。"
+    }
   },
   {
     "title": "悩める時の百冊百話　人生を救うあのセリフ、この思索",
@@ -10027,7 +10897,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-10"
+    "published_date": "2024-03-10",
+    "practice": {
+      "ja": "今日中に、「与えること」を日常化する。見返りを求めずに与える行為を意識的に行う。",
+      "en": "Today, make \"giving\" a part of your daily routine. Consciously engage in acts of giving without expecting anything in return.",
+      "zh_tw": "今天就將「付出」日常化。有意識地進行無需回報的付出行為。"
+    }
   },
   {
     "title": "にほんでいきる——外国からきた子どもたち",
@@ -10079,7 +10954,12 @@
     "publisher": "明石書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-26"
+    "published_date": "2020-12-26",
+    "practice": {
+      "ja": "今日中に、地域コミュニティによる支援ネットワークを広げる。",
+      "en": "Today, expand Support Networks through Local Communities. By developing systems that support the entire community starting from schools, as seen in Kani City, we can prevent the isolation of foreign families and enhance the vitality of local societies.",
+      "zh_tw": "今天就擴大社區支持網絡。像可兒市那樣，從學校出發，建立全社區的支持機制，能防止外籍家庭的孤立，提升社區活力。"
+    }
   },
   {
     "title": "熊本かわりばんこ",
@@ -10132,7 +11012,12 @@
     "publisher": "NHK出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-01-29"
+    "published_date": "2024-01-29",
+    "practice": {
+      "ja": "今日中に、老いの変化を観察し、笑いに変える。加齢による不便をユーモラスに捉えることで、心の余裕が生まれる。",
+      "en": "Today, observe Changes in Aging and Turn Them into Laughter. By humorously perceiving the inconveniences of aging, mental space is created.",
+      "zh_tw": "今天就觀察老去的變化，並將其轉化為笑聲。以幽默的方式看待衰老帶來的不便，能夠產生心靈的寬裕。"
+    }
   },
   {
     "title": "医者が教える食事術　最強の教科書――２０万人を診てわかった医学的に正しい食べ方６８",
@@ -10184,7 +11069,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-09-21"
+    "published_date": "2017-09-21",
+    "practice": {
+      "ja": "今日中に、主食を減らし、おかず中心の食事に切り替える。ごはんやパンを減らし、肉・魚・豆腐・野菜を中心に構成する。",
+      "en": "Today, reduce staple foods and switch to a side-dish-centered diet. Decrease rice and bread, focusing on meat, fish, tofu, and vegetables.",
+      "zh_tw": "今天就減少主食，轉向以配菜為主的飲食。減少米飯和麵包的攝取，以肉類、魚類、豆腐和蔬菜為主。"
+    }
   },
   {
     "title": "シルクロード世界史",
@@ -10237,7 +11127,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-09-11"
+    "published_date": "2020-09-11",
+    "practice": {
+      "ja": "今日中に、歴史を多視点で捉える。西洋・東洋という二項対立を超え、中央ユーラシアの視点から世界史を再考する。",
+      "en": "Today, approach history from multiple perspectives. Rethink world history from the viewpoint of Central Eurasia, transcending the binary opposition of West and East.",
+      "zh_tw": "今天就從多視角理解歷史。超越西方與東方的二元對立，從中央歐亞的視角重新思考世界史。"
+    }
   },
   {
     "title": "潜入ルポ　ａｍａｚｏｎ帝国",
@@ -10289,7 +11184,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-08-01"
+    "published_date": "2022-08-01",
+    "practice": {
+      "ja": "今日中に、消費者としての選択を再考する。利便性だけでなく、企業の倫理や社会的責任を考慮して購買行動を選ぶこと。",
+      "en": "Today, reconsider Choices as Consumers. Choose purchasing behaviors that consider not only convenience but also corporate ethics and social responsibility.",
+      "zh_tw": "今天就重新思考作為消費者的選擇。不僅考慮便利性，還要考慮企業的倫理和社會責任，選擇購買行為。"
+    }
   },
   {
     "title": "水と礫",
@@ -10343,7 +11243,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-13"
+    "published_date": "2020-11-13",
+    "practice": {
+      "ja": "今日中に、自分の風景を記録する。",
+      "en": "Today, record Your Own Landscape. Document everyday landscapes through photos or writing and share them with family and friends, allowing personal memories to remain in the souls of others.",
+      "zh_tw": "今天就記錄自己的風景。透過照片或文字記錄日常風景，並與家人朋友分享，讓個人記憶留存在他人的靈魂中。"
+    }
   },
   {
     "title": "発達系女子とモラハラ男",
@@ -10398,7 +11303,12 @@
     "publisher": "晶文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-03-26"
+    "published_date": "2021-03-26",
+    "practice": {
+      "ja": "今日中に、家事や負担を「脳の消費量」で見直す。",
+      "en": "Today, reassess household chores and burdens based on \"cognitive consumption\". By redesigning responsibilities based on mental and cognitive loads rather than task duration, feasible coexistence becomes possible.",
+      "zh_tw": "今天就重新檢視家務和負擔的「腦部消耗量」。以精神和認知負擔為基準重新設計分擔，實現無壓力的共生。"
+    }
   },
   {
     "title": "ふたつの日本　「移民国家」の建前と現実",
@@ -10452,7 +11362,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-03-13"
+    "published_date": "2019-03-13",
+    "practice": {
+      "ja": "今日中に、この本の主張を一つ選び、自分の行動に置き換えて一文で書く。",
+      "en": "Today, pick one claim from this book and rewrite it as one action you can take.",
+      "zh_tw": "今天就從這本書選出一個主張，改寫成自己做得到的一件行動。"
+    }
   },
   {
     "title": "16世紀「世界史」のはじまり",
@@ -10507,7 +11422,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-04-20"
+    "published_date": "2021-04-20",
+    "practice": {
+      "ja": "今日中に、グローバルな視点で歴史を再構築する。",
+      "en": "Today, reconstruct History from a Global Perspective. It is crucial to view world history not as \"Eurocentric,\" but as a \"history of interconnectedness.\" By being aware of inter-regional connections, insights relevant to modern international issues can be gained.",
+      "zh_tw": "今天就以全球視角重構歷史。將世界史視為「相互連結的歷史」，而非「歐洲中心」，是非常重要的。"
+    }
   },
   {
     "title": "生成ＡＩ革命　社会は根底から変わる",
@@ -10559,7 +11479,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-01-19"
+    "published_date": "2024-01-19",
+    "practice": {
+      "ja": "今日中に、AIの仕組みを理解する。",
+      "en": "Today, understand the Mechanisms of AI. By learning the basics of transformers and attention mechanisms, you can critically evaluate AI outputs.",
+      "zh_tw": "今天就理解AI的運作原理。學習變壓器和注意力機制的基本知識，以便能夠批判性地評估AI的輸出。"
+    }
   },
   {
     "title": "最終飛行",
@@ -10611,7 +11536,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-08-06"
+    "published_date": "2024-08-06",
+    "practice": {
+      "ja": "今日中に、現実を直視する勇気を持つ。困難な状況ほど、目を背けずに向き合うことが尊厳を守る第一歩である。",
+      "en": "Today, have the Courage to Face Reality. In difficult situations, confronting them head-on is the first step to preserving dignity.",
+      "zh_tw": "今天就擁有直視現實的勇氣。在困難的情況下，面對現實是保護尊嚴的第一步。"
+    }
   },
   {
     "title": "サンセット・パーク",
@@ -10664,7 +11594,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-11-28"
+    "published_date": "2025-11-28",
+    "practice": {
+      "ja": "今日中に、壊れたものを見つめ直す。自分の中の欠けや痛みを避けずに見つめることが、再生の第一歩となる。",
+      "en": "Today, re-examine Broken Things. Facing your own gaps and pains without avoidance is the first step toward renewal.",
+      "zh_tw": "今天就重新凝視破碎的事物。不逃避內心的缺陷與痛苦，凝視它們是重生的第一步。"
+    }
   },
   {
     "title": "アンダークラス",
@@ -10718,7 +11653,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-01-06"
+    "published_date": "2023-01-06",
+    "practice": {
+      "ja": "今日中に、消費の裏側を見つめる。安価な商品やサービスの背景にある労働構造を意識すること。",
+      "en": "Today, examine the realities behind consumption. Be aware of the labor structures behind cheap products and services.",
+      "zh_tw": "今天就關注消費背後的真相。意識到廉價商品和服務背後的勞動結構。"
+    }
   },
   {
     "title": "女って何だ？　コミュ障の私が考えてみた",
@@ -10773,7 +11713,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-06"
+    "published_date": "2024-09-06",
+    "practice": {
+      "ja": "今日中に、ラベル化から自由になる。「○○系」といった分類を自分に当てはめず、変化する自分を肯定する。",
+      "en": "Today, free yourself from labeling. Avoid fitting yourself into categories like \"○○ type\" and affirm your evolving self. Choosing a way of living based on your own feelings rather than social categories is the first step towards alleviating suffocation.",
+      "zh_tw": "今天就擺脫標籤化。不要將自己歸類為「○○系」，而是肯定不斷變化的自己。"
+    }
   },
   {
     "title": "希望病棟",
@@ -10827,7 +11772,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-11-11"
+    "published_date": "2020-11-11",
+    "practice": {
+      "ja": "今日中に、「希望」を語る前に、相手の現実を理解する。励ましの言葉が時に重荷になる。",
+      "en": "Today, understand the other person's reality before speaking of \"hope\". Words of encouragement can sometimes become a burden.",
+      "zh_tw": "今天就在談論「希望」之前，理解對方的現實。鼓勵的話語有時會成為負擔。"
+    }
   },
   {
     "title": "カトク　過重労働撲滅特別対策班",
@@ -10881,7 +11831,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-07-10"
+    "published_date": "2018-07-10",
+    "practice": {
+      "ja": "今日中に、労働監督体制の強化と透明化を進める。",
+      "en": "Today, strengthen and Enhance Transparency of Labor Supervision Systems. Increasing the number of inspectors and introducing digital monitoring can prevent inspector fatigue while enhancing deterrents against misconduct.",
+      "zh_tw": "今天就加強和透明化勞動監督體系。通過增加監督官人數和引入數位監控，既能防止監督方的疲憊，又能提高對不正行為的威懾力。"
+    }
   },
   {
     "title": "「教える」ということ　日本を救う、［尖った人］を増やすには",
@@ -10933,7 +11888,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-08-09"
+    "published_date": "2024-08-09",
+    "practice": {
+      "ja": "今日中に、「タテ・ヨコ・算数」で日常を分析する。",
+      "en": "Today, analyze daily life using \"Vertical, Horizontal, and Mathematics\". Develop a habit of considering news and events through the three axes of historical background, international perspectives, and data support.",
+      "zh_tw": "今天就以「縱・橫・數學」分析日常。養成從歷史背景、國際視角和數據支持三個軸心來思考新聞和事件的習慣。"
+    }
   },
   {
     "title": "賢者たちの街",
@@ -10988,7 +11948,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-06-18"
+    "published_date": "2020-06-18",
+    "practice": {
+      "ja": "今日中に、小さな幸福を意識的に味わう。日常の中にある静かな喜びを見逃さないこと。",
+      "en": "Today, consciously Savor Small Happiness. Do not overlook the quiet joys in daily life.",
+      "zh_tw": "今天就有意識地品味小幸福。不要忽視日常中的靜謐喜悅。"
+    }
   },
   {
     "title": "ワーク・イズ・ライフ　宇宙一チャラい仕事論",
@@ -11042,7 +12007,12 @@
     "publisher": "ＣＥメディアハウス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-04-26"
+    "published_date": "2024-04-26",
+    "practice": {
+      "ja": "今日中に、仕事をおもしろくする工夫を取り入れる。退屈を感じた瞬間こそ創造のチャンス。",
+      "en": "Today, incorporate ways to make work interesting. The moment you feel bored is a chance for creativity.",
+      "zh_tw": "今天就融入讓工作有趣的創意。當感到無聊的瞬間正是創造的機會。"
+    }
   },
   {
     "title": "リスペクト　――Ｒ・Ｅ・Ｓ・Ｐ・Ｅ・Ｃ・Ｔ",
@@ -11096,7 +12066,12 @@
     "publisher": "筑摩書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-08-07"
+    "published_date": "2023-08-07",
+    "practice": {
+      "ja": "今日中に、沈黙をやめ、自分の声を取り戻す。不条理に対して黙ることは支配の再生産である。",
+      "en": "Today, stop the silence and reclaim your voice. Remaining silent in the face of absurdity reproduces domination.",
+      "zh_tw": "今天就停止沉默，找回自己的聲音。對不合理的沉默是支配的再生產。"
+    }
   },
   {
     "title": "The DevOps 勝利をつかめ！　技術的負債を一掃せよ",
@@ -11151,7 +12126,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-10-24"
+    "published_date": "2020-10-24",
+    "practice": {
+      "ja": "今日中に、継続的ビルドと自動テストを導入する。",
+      "en": "Today, implement continuous builds and automated testing. Establish a foundation that allows changes to be reflected safely and quickly, thereby balancing development speed and quality.",
+      "zh_tw": "今天就導入持續建置和自動化測試。透過建立安全且快速反映變更的基礎，實現開發速度和品質的平衡。"
+    }
   },
   {
     "title": "海の向こうでニッポンは",
@@ -11203,7 +12183,12 @@
     "publisher": "平凡社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-15"
+    "published_date": "2023-05-15",
+    "practice": {
+      "ja": "今日中に、誤読を恐れず、創造的に受け入れる。",
+      "en": "Today, embrace misunderstandings and accept them creatively. Rather than denying misunderstandings between cultures, adopt an attitude that utilizes them as sources for new expressions and ideas.",
+      "zh_tw": "今天就不畏誤讀，創造性地接受。不否定異文化間的誤解，並將其作為新表達或新想法的源泉。"
+    }
   },
   {
     "title": "死にたくなったら筋トレ　たった10分の筋トレが君の人生を変える",
@@ -11255,7 +12240,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-22"
+    "published_date": "2024-03-22",
+    "practice": {
+      "ja": "今日中に、1日10分の筋トレを習慣化する。タイマーをセットし、短時間でも限界まで追い込む。",
+      "en": "Today, make 10 Minutes of Strength Training a Habit. Set a timer and push yourself to your limits, even for a short time.",
+      "zh_tw": "今天就將每天10分鐘的健身習慣化。設定計時器，即使時間短也要全力以赴。"
+    }
   },
   {
     "title": "捏造の科学者　STAP細胞事件",
@@ -11307,7 +12297,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-10-06"
+    "published_date": "2018-10-06",
+    "practice": {
+      "ja": "今日中に、研究データの完全な記録と公開。",
+      "en": "Today, complete Recording and Public Disclosure of Research Data. The refusal to submit original data caused confusion in the incident, highlighting the need for researchers to ensure thorough data management and sharing.",
+      "zh_tw": "今天就研究數據的完整記錄與公開。由於拒絕提交原始數據使事件陷入混亂，研究者應徹底加強數據管理與共享。"
+    }
   },
   {
     "title": "人生はそれでも続く（新潮新書） （「あれから」シリーズ）",
@@ -11359,7 +12354,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-08-18"
+    "published_date": "2022-08-18",
+    "practice": {
+      "ja": "今日中に、他者との関係を恐れず築く。",
+      "en": "Today, build Relationships Without Fear. As shown by examples of being saved by the warmth of others in difficult times, seeking help and not isolating oneself is the first step toward regeneration.",
+      "zh_tw": "今天就勇於建立與他人的關係。正如在困境中受到他人溫暖的案例所示，不孤立自己，勇於尋求幫助是重生的第一步。"
+    }
   },
   {
     "title": "小飼弾の超訳「お金」理論",
@@ -11411,7 +12411,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-01-30"
+    "published_date": "2021-01-30",
+    "practice": {
+      "ja": "今日中に、まず自分に投資する。現金1000万円以下の段階では、金融商品よりもスキルや知識への投資が最も効率的である。",
+      "en": "Today, invest in yourself first. At a stage where cash is below 10 million yen, investing in skills and knowledge is more efficient than financial products.",
+      "zh_tw": "今天就首先投資於自己。在現金少於1000萬日圓的階段，投資於技能與知識比金融商品更有效率。"
+    }
   },
   {
     "title": "情シスの定石　～失敗事例から学ぶシステム企画・開発・保守・運用のポイント～",
@@ -11464,7 +12469,12 @@
     "publisher": "技術評論社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-02-16"
+    "published_date": "2022-02-16",
+    "practice": {
+      "ja": "今日中に、企画段階での要求・要件を徹底的に明確化する。",
+      "en": "Today, thoroughly clarify requirements and needs in the planning phase. To prevent the inflation of correction costs, utilize 5W2H and review meetings to eliminate ambiguity.",
+      "zh_tw": "今天就徹底明確企劃階段的需求與要件。為了防止修正成本的膨脹，利用5W2H和審查會議來消除模糊性。"
+    }
   },
   {
     "title": "幸福な退職―「その日」に向けた気持ちいい仕事術―（新潮新書）",
@@ -11518,7 +12528,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-17"
+    "published_date": "2023-05-17",
+    "practice": {
+      "ja": "今日中に、「ＭＭＫ」を日常に導入する。",
+      "en": "Today, introduce \"MMK\" into daily life. By consciously working without waste, without strain, and with a good mood, stress resilience and productivity will improve.",
+      "zh_tw": "今天就將「ＭＭＫ」導入日常生活。只需意識到省去無駄、不勉強、愉快地工作，就能提高抗壓能力和生產力。"
+    }
   },
   {
     "title": "ナポレオン　３　転落篇",
@@ -11570,7 +12585,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-10-04"
+    "published_date": "2019-10-04",
+    "practice": {
+      "ja": "今日中に、理想と現実のバランスを取る。理念に溺れず、現実の制約を見据えることが、持続的な成功の鍵である。",
+      "en": "Today, balance Idealism and Reality. Avoid drowning in ideals; recognizing the constraints of reality is key to sustainable success.",
+      "zh_tw": "今天就平衡理想與現實。不沉溺於理念，應該直視現實的制約，這是持續成功的關鍵。"
+    }
   },
   {
     "title": "思考は文字化すると現実化する",
@@ -11624,7 +12644,12 @@
     "publisher": "WAVE出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-07-04"
+    "published_date": "2020-07-04",
+    "practice": {
+      "ja": "今日中に、1日15分、思考を文字化する時間を設ける。",
+      "en": "Today, set aside 15 minutes a day to write down your thoughts. Even a short daily practice of jotting down your thoughts and feelings in a notebook can help organize your thinking and clarify actions.",
+      "zh_tw": "今天就每天花15分鐘將思考文字化。即使是短時間，每天將自己的想法和情感寫在筆記本上，可以促進思考的整理和行動的明確化。"
+    }
   },
   {
     "title": "反省記―― ビル・ゲイツとともに成功をつかんだ僕が、ビジネスの“地獄”で学んだこと",
@@ -11678,7 +12703,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-09-08"
+    "published_date": "2020-09-08",
+    "practice": {
+      "ja": "今日中に、人と直接会うことを恐れない。オンライン全盛の時代でも、信頼と情報の核心はリアルな対話から生まれる。",
+      "en": "Today, do Not Fear Meeting People Face-to-Face. Even in an online-dominated era, the core of trust and information arises from real dialogue.",
+      "zh_tw": "今天就不怕與人直接會面。在網絡盛行的時代，信任與資訊的核心仍然源於真實的對話。"
+    }
   },
   {
     "title": "お金のむこうに人がいる――元ゴールドマン・サックス金利トレーダーが書いた　予備知識のいらない経済新入門",
@@ -11730,7 +12760,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-09-28"
+    "published_date": "2021-09-28",
+    "practice": {
+      "ja": "今日中に、お金のむこうにいる人を想像する。",
+      "en": "Today, imagine the people behind the money. Every time you consume or invest, think about \"who is working\" and \"who will benefit from this\" to reframe the economy as a human endeavor.",
+      "zh_tw": "今天就想像金錢背後的人。在每次消費或投資時，思考「誰在工作」「誰會因此受益」，這樣可以重新理解經濟作為人類活動的本質。"
+    }
   },
   {
     "title": "友情を哲学する～七人の哲学者たちの友情観～",
@@ -11784,7 +12819,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-02-15"
+    "published_date": "2023-02-15",
+    "practice": {
+      "ja": "今日中に、友を「理解しよう」としすぎない。",
+      "en": "Today, don’t try too hard to \"understand\" your friends. Accept others as they are without reconstructing them in your imagination; this is the true starting point of friendship.",
+      "zh_tw": "今天就不要過度「理解」朋友。接受他人作為其本身，而不是用自己的想像重新構建，這才是真正友情的起點。"
+    }
   },
   {
     "title": "世界は贈与でできている　資本主義の「すきま」を埋める倫理学",
@@ -11838,7 +12878,12 @@
     "publisher": "ニューズピックス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-03-11"
+    "published_date": "2020-03-11",
+    "practice": {
+      "ja": "今日中に、自分が受け取った贈与を振り返る。過去の出来事の中に、他者からの思いや支援を見出す時間を持つ。",
+      "en": "Today, reflect on the gifts you have received. Take time to find the thoughts and support from others in past events.",
+      "zh_tw": "今天就反思自己所接受的贈與。花時間在過去的事件中，發現來自他人的關懷與支持。"
+    }
   },
   {
     "title": "マナーはいらない　小説の書きかた講座",
@@ -11890,7 +12935,12 @@
     "publisher": "集英社",
     "reprint_suspect": true,
     "reprint_reason": "desc:文庫化",
-    "published_date": "2026-01-19"
+    "published_date": "2026-01-19",
+    "practice": {
+      "ja": "今日中に、「構想ノート」を作る。",
+      "en": "Today, create a \"Planning Notebook\". By clarifying the \"core\" of your work and organizing characters, settings, and structure in a notebook, you can avoid losing sight of the story's direction.",
+      "zh_tw": "今天就製作「構思筆記」。明確作品的「核心」，整理角色、舞台和結構的筆記，以便不迷失故事的方向。"
+    }
   },
   {
     "title": "Uberland　ウーバーランド　アルゴリズムはいかに働き方を変えているか",
@@ -11943,7 +12993,12 @@
     "publisher": "青土社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-07-25"
+    "published_date": "2019-07-25",
+    "practice": {
+      "ja": "今日中に、データ権を自らの手に取り戻す。",
+      "en": "Today, reclaim data rights. Advocate for the right to access personal behavior and evaluation data, asserting the right to choose how this data is used.",
+      "zh_tw": "今天就奪回數據權。主張對自己的行為數據和評價數據的訪問權，並選擇利用目的的權利。"
+    }
   },
   {
     "title": "貨幣の「新」世界史　ハンムラビ法典からビットコインまで",
@@ -11996,7 +13051,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-04-25"
+    "published_date": "2016-04-25",
+    "practice": {
+      "ja": "今日中に、お金の使い方を価値観の表現として再定義する。",
+      "en": "Today, redefine the use of money as an expression of values. By consciously viewing spending and investment as acts that express one's beliefs, the ethics of consumption become clearer.",
+      "zh_tw": "今天就重新定義金錢的使用方式為價值觀的表達。將支出和投資視為「表達自我信念的行為」，使消費的倫理變得明確。"
+    }
   },
   {
     "title": "パシヨン",
@@ -12050,7 +13110,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-06-23"
+    "published_date": "2023-06-23",
+    "practice": {
+      "ja": "今日中に、赦しを選ぶ勇気を持つ。他者の過ちに対して報復ではなく赦しを選ぶことは、対立の連鎖を断ち切る第一歩である。",
+      "en": "Today, have the courage to choose forgiveness. Choosing forgiveness over revenge in response to others' mistakes is the first step in breaking the cycle of conflict.",
+      "zh_tw": "今天就擁有選擇寬恕的勇氣。對他人的過錯選擇寬恕而非報復，是斷開對立連鎖的第一步。"
+    }
   },
   {
     "title": "「今どきの若者」のリアル",
@@ -12104,7 +13169,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-11-15"
+    "published_date": "2023-11-15",
+    "practice": {
+      "ja": "今日中に、構造的視点から世代間対話を始める。",
+      "en": "Today, initiate Intergenerational Dialogue from a Structural Perspective. Understanding the biases in social security systems and employment structures, rather than engaging in emotional \"youth criticism\" or \"old-age blame,\" is the first step in building a common foundation.",
+      "zh_tw": "今天就從結構性視角開始世代對話。以情感化的「年輕人批判」或「老害論」為起點，理解社會保障制度和就業結構的偏差，將是建立共同基礎的第一步。"
+    }
   },
   {
     "title": "Before DX",
@@ -12157,7 +13227,12 @@
     "asin": "B09ZY52DW8",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-05-09"
+    "published_date": "2022-05-09",
+    "practice": {
+      "ja": "今日中に、定例業務を仕組み化・外部化して「考える時間」を確保する。",
+      "en": "Today, systematize and externalize routine tasks to secure \"thinking time\". Automate and outsource daily operations to create time for improvement and strategy formulation.",
+      "zh_tw": "今天就將例行業務制度化和外部化，以確保「思考時間」。自動化和外包日常業務，創造可用於改善和策略規劃的時間。"
+    }
   },
   {
     "title": "ザ、コラム",
@@ -12212,7 +13287,12 @@
     "publisher": "晶文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2016-10-21"
+    "published_date": "2016-10-21",
+    "practice": {
+      "ja": "今日中に、言葉の選択を意識する。流行語やスローガンに頼らず、自分の言葉で考え、語る習慣を持つこと。",
+      "en": "Today, be Conscious of Word Choice. Cultivate the habit of thinking and speaking in your own words, rather than relying on buzzwords or slogans.",
+      "zh_tw": "今天就意識到語言的選擇。不依賴流行語或口號，養成用自己的語言思考和表達的習慣。"
+    }
   },
   {
     "title": "思考の方法学",
@@ -12264,7 +13344,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-09-21"
+    "published_date": "2023-09-21",
+    "practice": {
+      "ja": "今日中に、自分の思考をモデルとして可視化する。",
+      "en": "Today, visualize your thinking as a model. By being aware of which elements you prioritize and what you discard, you can enhance the transparency and reproducibility of your thought processes.",
+      "zh_tw": "今天就將自己的思考可視化為模型。意識到重視哪些要素，捨棄了什麼，可以提高思考的透明性和可重現性。"
+    }
   },
   {
     "title": "YABUNONAKAーヤブノナカー",
@@ -12318,7 +13403,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-04-10"
+    "published_date": "2025-04-10",
+    "practice": {
+      "ja": "今日中に、「正しさ」を疑う勇気を持つ。",
+      "en": "Today, have the courage to question \"correctness\". It is important to distance oneself from the impulse to condemn others, based on the premise that ethical standards change over time.",
+      "zh_tw": "今天就擁有懷疑「正確性」的勇氣。在以時代變遷為前提的倫理觀下，保持與他人斷罪衝動的距離是重要的。"
+    }
   },
   {
     "title": "ビジネスの未来――エコノミーにヒューマニティを取り戻す",
@@ -12372,7 +13462,12 @@
     "publisher": "プレジデント社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-21"
+    "published_date": "2020-12-21",
+    "practice": {
+      "ja": "今日中に、「真にやりたいこと」に取り組む。",
+      "en": "Today, engage in what you truly want to do. Acting according to your inner impulses rather than the expectations of others or society is the starting point for a consumatory way of life.",
+      "zh_tw": "今天就投入「真正想做的事情」。不要依賴他人或社會的期待，而是遵循內心的衝動行動，這是消費主義生活方式的起點。"
+    }
   },
   {
     "title": "医者が教える食事術２　実践バイブル――２０万人を診てわかった医学的に正しい食べ方７０",
@@ -12425,7 +13520,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-08-07"
+    "published_date": "2019-08-07",
+    "practice": {
+      "ja": "今日中に、糖質摂取を1日100g以下に抑える。",
+      "en": "Today, limit carbohydrate intake to under 100g per day. Carbohydrate restriction is central to preventing obesity and diabetes, especially by reducing carbohydrates at night.",
+      "zh_tw": "今天就將糖質攝取控制在每天100克以下。糖質限制是肥胖和糖尿病預防的核心，特別是減少夜間的碳水化合物攝取效果顯著。"
+    }
   },
   {
     "title": "スポーツ精神科医が教える日常で活かせるスポーツメンタル",
@@ -12479,7 +13579,12 @@
     "publisher": "法研",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-07-27"
+    "published_date": "2021-07-27",
+    "practice": {
+      "ja": "今日中に、「いいこと日記」を始める。毎日一つ、良かったことを記録する。",
+      "en": "Start a \"Gratitude Journal\". Record one positive thing each day.",
+      "zh_tw": "今天就開始「好事日記」。每天記錄一件好事，能將大腦的焦點轉向正面，培養感恩和幸福感。"
+    }
   },
   {
     "title": "そして、バトンは渡された",
@@ -12533,7 +13638,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-09-02"
+    "published_date": "2020-09-02",
+    "practice": {
+      "ja": "今日中に、今そばにいる人を大切にする。過去や未来にとらわれず、今目の前にいる人と丁寧に関わることが、幸福の基礎となる。",
+      "en": "Today, cherish the people who are here now. Engaging meaningfully with those in front of you, without being bound by the past or future, forms the foundation of happiness.",
+      "zh_tw": "今天就珍惜身邊的人。不被過去或未來所束縛，與眼前的人建立細膩的關係，這是幸福的基礎。"
+    }
   },
   {
     "title": "日本の15歳はなぜ学力が高いのか？　５つの教育大国に学ぶ成功の秘密",
@@ -12589,7 +13699,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2017-10-15"
+    "published_date": "2017-10-15",
+    "practice": {
+      "ja": "今日中に、早期選別を避け、支援による公平性を確保する。",
+      "en": "Today, avoid early selection and ensure equity through support. Instead of dividing children based on academic ability, it is preferable to increase support to uplift everyone.",
+      "zh_tw": "今天就避免早期選拔，確保支援帶來的公平性。不應因學力差異而分隔孩子，而是應增加支援以提升整體水平。"
+    }
   },
   {
     "title": "ハードウェアハッカー～新しいモノをつくる破壊と創造の冒険",
@@ -12643,7 +13758,12 @@
     "publisher": "技術評論社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-10-09"
+    "published_date": "2018-10-09",
+    "practice": {
+      "ja": "今日中に、現場に足を運び、関係を築く。製造や開発の現場を直接見ることで、品質・コスト・信頼の三要素を同時に理解できる。",
+      "en": "Today, visit the site and build relationships. By directly observing manufacturing and development sites, you can simultaneously understand the three elements of quality, cost, and trust.",
+      "zh_tw": "今天就親自到現場，建立關係。直接觀察製造或開發現場，可以同時理解品質、成本和信任三要素。"
+    }
   },
   {
     "title": "早く読めて、忘れない、思考力が深まる　「紙１枚！」読書法",
@@ -12697,7 +13817,12 @@
     "publisher": "SBクリエイティブ",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-12-20"
+    "published_date": "2021-12-20",
+    "practice": {
+      "ja": "今日中に、読書内容を「紙１枚」にまとめる。「What」「Why」「How」で構成し、要点を一枚に凝縮する。",
+      "en": "Today, summarize Reading Content on \"One Sheet of Paper\". Structure it with \"What,\" \"Why,\" and \"How,\" condensing key points onto one page. The constraints clarify the focus of thought and aid memory retention.",
+      "zh_tw": "今天就將閱讀內容總結為「一張紙」。以「What」「Why」「How」構成，將要點濃縮於一張紙上。"
+    }
   },
   {
     "title": "ゼロからの『資本論』",
@@ -12750,7 +13875,12 @@
     "publisher": "NHK出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-01-10"
+    "published_date": "2023-01-10",
+    "practice": {
+      "ja": "今日中に、〈コモン〉を守り、再生する行動を取る。",
+      "en": "Today, take action to protect and regenerate the commons. Safeguarding shared assets like public libraries, parks, and water resources from commodification is the first step toward societal regeneration.",
+      "zh_tw": "今天就採取行動保護和再生〈共同體〉。保護公共圖書館、公園、水資源等共享財產，將是社會再生的第一步。"
+    }
   },
   {
     "title": "菅原道真　学者政治家の栄光と没落",
@@ -12805,7 +13935,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-09-25"
+    "published_date": "2019-09-25",
+    "practice": {
+      "ja": "今日中に、学問を社会実装の視点で捉える。",
+      "en": "Today, approach Scholarship from a Social Implementation Perspective. By adopting a stance like Michizane's, which connects knowledge to real-world problem-solving, we can reaffirm the public value of scholarship.",
+      "zh_tw": "今天就從社會實施的角度看待學問。像道真一樣，將知識與現實問題解決相結合，重新確認學問的公共價值。"
+    }
   },
   {
     "title": "あなたの会社、その働き方は幸せですか？",
@@ -12859,7 +13994,12 @@
     "publisher": "祥伝社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-01-10"
+    "published_date": "2021-01-10",
+    "practice": {
+      "ja": "今日中に、仕事を「人生の3割」として位置づける。",
+      "en": "Today, position work as \"30% of life\". By not seeking excessive meaning in work and being aware of the balance in overall life, one can prevent burnout and overwork.",
+      "zh_tw": "今天就將工作定位為「人生的30%」。不對工作賦予過多意義，意識到生活整體的平衡，以防止倦怠和過勞。"
+    }
   },
   {
     "title": "「利他」とは何か",
@@ -12915,7 +14055,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-03-17"
+    "published_date": "2021-03-17",
+    "practice": {
+      "ja": "今日中に、結果を手放す勇気を持つ。行為の成果を支配しようとせず、他者や状況の変化を受け入れる姿勢を意識する。",
+      "en": "Today, have the courage to let go of outcomes. Be conscious of accepting changes in others and situations without trying to control the results of actions.",
+      "zh_tw": "今天就擁有放手結果的勇氣。不要試圖支配行為的成果，意識到接受他者或情況的變化。"
+    }
   },
   {
     "title": "超ライティング大全――「バズる記事」にはこの1冊さえあればいい",
@@ -12969,7 +14114,12 @@
     "publisher": "プレジデント社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-06-11"
+    "published_date": "2021-06-11",
+    "practice": {
+      "ja": "今日中に、ネタ帳を日常的に更新する。思いついたアイデアを即座に記録することで、継続的な発信の基盤を作る。",
+      "en": "Today, regularly Update a Notebook of Ideas. By immediately recording ideas as they come, you create a foundation for continuous output.",
+      "zh_tw": "今天就日常更新靈感筆記。即時記錄想到的點子，為持續發信打下基礎。"
+    }
   },
   {
     "title": "全面改訂　第3版　ほったらかし投資術",
@@ -13022,7 +14172,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-03-11"
+    "published_date": "2022-03-11",
+    "practice": {
+      "ja": "今日中に、全世界株式インデックスファンドを一本化して積立する。",
+      "en": "Today, consolidate and regularly invest in a global stock index fund. By regularly investing in \"ｅＭＡＸＩＳ Ｓｌｉｍ 全世界株式（オール・カントリー）,\" you can automatically diversify your investments across global stock markets. This eliminates complex decision-making and maximizes the power of continuity.",
+      "zh_tw": "今天就將全世界股票指數基金整合為定期投資。定期定額投資「ｅＭＡＸＩＳ Ｓｌｉｍ 全世界股票（全國）」可自動分散投資於全球股票市場。"
+    }
   },
   {
     "title": "コロナ後の世界",
@@ -13083,7 +14238,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-07-20"
+    "published_date": "2020-07-20",
+    "practice": {
+      "ja": "今日中に、生涯学習を生活習慣に組み込む。変化の激しい時代において、学び続けること自体が最大の資産である。",
+      "en": "Today, incorporate lifelong learning into daily habits. In a rapidly changing era, the ability to continue learning itself is the greatest asset.",
+      "zh_tw": "今天就將終身學習融入生活習慣。在變化劇烈的時代，持續學習本身就是最大的資產。"
+    }
   },
   {
     "title": "良いデジタル化　悪いデジタル化　生産性を上げ、プライバシーを守る改革を",
@@ -13135,7 +14295,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-06-19"
+    "published_date": "2021-06-19",
+    "practice": {
+      "ja": "今日中に、分散型IDの理解と導入を検討する。",
+      "en": "Today, consider Understanding and Implementing Decentralized IDs. Decentralized IDs utilizing blockchain allow individuals to manage their own data.",
+      "zh_tw": "今天就考慮理解與導入分散型ID。利用區塊鏈的分散型ID，讓個人能夠管理自己的數據。"
+    }
   },
   {
     "title": "ルポ　トランプ王国２　ラストベルト再訪",
@@ -13188,7 +14353,12 @@
     "publisher": "岩波書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-09-20"
+    "published_date": "2019-09-20",
+    "practice": {
+      "ja": "今日中に、先入観を手放して聞く。異なる意見を持つ人の話を遮らずに聞くこと。",
+      "en": "Today, let Go of Preconceptions and Listen. Listen to people with differing opinions without interrupting.",
+      "zh_tw": "今天就放下先入為主的觀念，傾聽。不打斷持有不同意見的人的話，首先要有「聆聽」的姿態，這是超越分裂的第一步。"
+    }
   },
   {
     "title": "街とその不確かな壁",
@@ -13242,7 +14412,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-04-13"
+    "published_date": "2023-04-13",
+    "practice": {
+      "ja": "今日中に、自分の影と向き合う時間を持つ。否定したい感情や過去を見つめ直すことで、自己理解が深まる。",
+      "en": "Today, take time to confront your shadow. Reflecting on emotions or past experiences you wish to deny can deepen your self-understanding.",
+      "zh_tw": "今天就與自己的影子對話。重新審視那些想要否定的情感和過去，能夠深化自我理解。"
+    }
   },
   {
     "title": "平等についての小さな歴史",
@@ -13295,7 +14470,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-19"
+    "published_date": "2024-09-19",
+    "practice": {
+      "ja": "今日中に、経済リテラシーを高める。",
+      "en": "Today, enhance economic literacy. Learning about economic indicators and tax systems, and critically examining media and political discourse, is the first step to empowering citizens.",
+      "zh_tw": "今天就提升經濟素養。自行學習經濟指標和稅制的運作，批判性地檢視媒體和政治的言論，將是增強市民力量的第一步。"
+    }
   },
   {
     "title": "リベラリズムへの不満",
@@ -13350,7 +14530,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-03-17"
+    "published_date": "2023-03-17",
+    "practice": {
+      "ja": "今日中に、科学的方法と理性的対話を社会規範として再確認。",
+      "en": "Today, reaffirm scientific methods and rational dialogue as social norms. To increase immunity against fake news and conspiracy theories, it is essential to reconstruct a culture that emphasizes fact-checking and logical thinking.",
+      "zh_tw": "今天就重新確認科學方法和理性對話作為社會規範。為了提高對假新聞和陰謀論的免疫力，重建重視事實檢驗和邏輯思考的文化。"
+    }
   },
   {
     "title": "欲望の資本主義４　スティグリッツ×ファーガソン　不確実性への挑戦―コロナ危機の本質",
@@ -13405,7 +14590,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-10-23"
+    "published_date": "2020-10-23",
+    "practice": {
+      "ja": "今日中に、短期効率よりも回復力を重視する。",
+      "en": "Today, prioritize Resilience Over Short-term Efficiency. In decision-making for businesses and individuals, redundancy and stockpiling should not be dismissed as \"waste,\" but strategically incorporated to enhance resilience against crises.",
+      "zh_tw": "今天就重視韌性而非短期效率。企業和個人的決策中，應將冗餘和儲備納入戰略，並不視為「浪費」，以增強對危機的抵抗力。"
+    }
   },
   {
     "title": "すべてはノートからはじまる　あなたの人生をひらく記録術",
@@ -13458,7 +14648,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-07-26"
+    "published_date": "2021-07-26",
+    "practice": {
+      "ja": "今日中に、まず一行、「今日からノートを使いはじめた」と書く。完璧な始まりを求めず、書くことで思考が動き出す。",
+      "en": "Write a line: \"I started using a notebook today.\". Without seeking a perfect beginning, writing will set thoughts in motion.",
+      "zh_tw": "今天就首先寫下「今天開始使用筆記本」。不必追求完美的開始，書寫能夠啟動思考。"
+    }
   },
   {
     "title": "２１　Ｌｅｓｓｏｎｓ　２１世紀の人類のための２１の思考",
@@ -13511,7 +14706,12 @@
     "publisher": "河出書房新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-11-05"
+    "published_date": "2021-11-05",
+    "practice": {
+      "ja": "今日中に、自己観察を習慣化する。日々の瞑想や内省を通じて、自分の思考や感情のパターンを観察する。",
+      "en": "Today, make Self-Observation a Habit. Through daily meditation and introspection, observe your thought and emotional patterns.",
+      "zh_tw": "今天就養成自我觀察的習慣。通過每日的冥想和內省，觀察自己的思考和情感模式。"
+    }
   },
   {
     "title": "未来を語る人（インターナショナル新書）",
@@ -13573,7 +14773,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-10-26"
+    "published_date": "2023-10-26",
+    "practice": {
+      "ja": "今日中に、教育への長期的投資を行う。幼少期から生涯にわたる教育投資を拡充し、格差を縮小する。",
+      "en": "Today, invest Long-Term in Education. Expand investments in education from early childhood through lifelong learning to reduce inequality.",
+      "zh_tw": "今天就進行教育的長期投資。擴大從幼年到終身的教育投資，以縮小貧富差距。"
+    }
   },
   {
     "title": "ぶっちゃけ相続――日本一の相続専門YouTuber税理士がお金のソン・トクをとことん教えます！",
@@ -13625,7 +14830,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-16"
+    "published_date": "2023-05-16",
+    "practice": {
+      "ja": "今日中に、遺言書作成時に「意思能力の診断書」を取得する。",
+      "en": "Today, obtain a \"capacity assessment certificate\" when creating a will. Attaching a doctor's certification ensures the validity of the will and prevents later claims of invalidity.",
+      "zh_tw": "今天就在撰寫遺囑時取得「意識能力診斷書」。附上醫師的證明可以確保遺囑的有效性，防止後續的無效主張。"
+    }
   },
   {
     "title": "おっさん社会が生きづらい",
@@ -13679,7 +14889,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-08-10"
+    "published_date": "2022-08-10",
+    "practice": {
+      "ja": "今日中に、「傾聴」と「ケアのコミュニケーション」を日常に取り入れる。相手の話を遮らず、評価や結論を急がずに耳を傾ける。",
+      "en": "Today, incorporate \"active listening\" and \"care communication\" into daily life. Listen without interrupting, and avoid rushing to judgments or conclusions.",
+      "zh_tw": "今天就將「傾聽」與「關懷的溝通」融入日常。不打斷對方的話，不急於評價或下結論，專心傾聽。"
+    }
   },
   {
     "title": "世界の凋落を見つめて　クロニクル２０１１－２０２０",
@@ -13731,7 +14946,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-05-17"
+    "published_date": "2021-05-17",
+    "practice": {
+      "ja": "今日中に、情報の出所を確認する習慣を持つ。",
+      "en": "Today, cultivate the Habit of Verifying Information Sources. In an era where the reliability of information is collapsing, confirming the source and context is the first step toward intellectual integrity.",
+      "zh_tw": "今天就養成確認資訊來源的習慣。在資訊信任崩潰的時代，確認發信源與文脈是知識誠實的第一步。"
+    }
   },
   {
     "title": "ガラパゴス 下",
@@ -13785,7 +15005,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2018-07-11"
+    "published_date": "2018-07-11",
+    "practice": {
+      "ja": "今日中に、消費者として「安さの裏側」を考える。",
+      "en": "Today, consider the \"Hidden Costs\" as Consumers. Being aware of the exploitation behind cheap products and services and choosing ethical consumption can be the first step toward social change.",
+      "zh_tw": "今天就作為消費者思考「便宜背後」。意識到廉價商品或服務背後的剝削結構，選擇倫理消費，這是社會變革的第一步。"
+    }
   },
   {
     "title": "聞く技術　聞いてもらう技術",
@@ -13837,7 +15062,12 @@
     "publisher": "筑摩書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-10-11"
+    "published_date": "2022-10-11",
+    "practice": {
+      "ja": "今日中に、「なにかあった？」と声をかける勇気を持つ。相手の変化に気づいたとき、小さな一言が関係を再生させる。",
+      "en": "Today, have the Courage to Ask, \"Is Something Wrong?\". When you notice a change in someone, a small word can revive the relationship.",
+      "zh_tw": "今天就勇敢地問「發生了什麼？」。當注意到對方的變化時，一句小小的話語可以重建關係。"
+    }
   },
   {
     "title": "正欲",
@@ -13891,7 +15121,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-29"
+    "published_date": "2023-05-29",
+    "practice": {
+      "ja": "今日中に、自分の「正しさ」を疑う。日常の中で、自分の常識や倫理観が誰かを排除していないかを意識的に点検すること。",
+      "en": "Today, question Your Own \"Correctness\". Consciously inspect whether your common sense or ethics are excluding someone in your daily life.",
+      "zh_tw": "今天就質疑自己的「正確性」。在日常生活中，有意識地檢視自己的常識和倫理觀是否在排除他人。"
+    }
   },
   {
     "title": "名著の予知能力",
@@ -13945,7 +15180,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-05-31"
+    "published_date": "2023-05-31",
+    "practice": {
+      "ja": "今日中に、名著を現代の課題と接続して読む。",
+      "en": "Today, read great works in connection with contemporary issues. Approach classics not as \"past knowledge\" but as mirrors for interpreting modern societal problems. This transforms reading into a practice that connects thought and action.",
+      "zh_tw": "今天就將名著與當代課題連結閱讀。將古典視為解讀現代社會問題的鏡子，而非「過去的知識」。"
+    }
   },
   {
     "title": "お酒の経済学　日本酒のグローバル化からサワーの躍進まで",
@@ -13997,7 +15237,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-07-25"
+    "published_date": "2020-07-25",
+    "practice": {
+      "ja": "今日中に、ブランドの「意味的価値」を高める。",
+      "en": "Today, enhancing the \"Meaningful Value\" of Brands. By conveying the stories of localities and the philosophies of artisans, brands can develop cultural depth beyond mere taste and price.",
+      "zh_tw": "今天就提升品牌的「意義價值」。不僅僅是味道或價格，而是傳達地域的故事和工匠的哲學，形成品牌的文化厚度。"
+    }
   },
   {
     "title": "幸福学の先生に、聞きづらいことぜんぶ聞く",
@@ -14051,7 +15296,12 @@
     "publisher": "大和書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-12-08"
+    "published_date": "2022-12-08",
+    "practice": {
+      "ja": "今日中に、毎日「小さな幸せ」を記録する。",
+      "en": "Today, record \"small happiness\" daily. By jotting down one good thing that happened each day, you can enhance your sensitivity to happiness and distance yourself from comparison and anxiety.",
+      "zh_tw": "今天就每天記錄「小確幸」。寫下一件當天發生的好事，能提高幸福感，並與比較和焦慮保持距離。"
+    }
   },
   {
     "title": "光のとこにいてね",
@@ -14103,7 +15353,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": true,
     "reprint_reason": "desc:文庫化",
-    "published_date": "2025-09-03"
+    "published_date": "2025-09-03",
+    "practice": {
+      "ja": "今日中に、小さな約束を心の灯として持ち続ける。約束は時間を超えて人をつなぐ。",
+      "en": "Today, keep Small Promises as Beacons in Your Heart. Promises connect people across time.",
+      "zh_tw": "今天就持續心中懷有小小的約定之光。約定超越時間連結人心。"
+    }
   },
   {
     "title": "決定版 下村湖人全集 決定版日本文学全集",
@@ -14156,7 +15411,12 @@
     "publisher": "千歳出版",
     "reprint_suspect": true,
     "reprint_reason": "title:全集",
-    "published_date": "2022-12-16"
+    "published_date": "2022-12-16",
+    "practice": {
+      "ja": "今日中に、子どもの「正しい勇気」を育む。信念に基づいて行動する力を支援する。",
+      "en": "Today, cultivating Children's \"True Courage\". Support the ability to act based on beliefs.",
+      "zh_tw": "今天就培養孩子的「正確勇氣」。支持基於信念的行動能力。"
+    }
   },
   {
     "title": "世界史の針が巻き戻るとき 「新しい実在論」は世界をどう見ているか",
@@ -14210,7 +15470,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-02-14"
+    "published_date": "2020-02-14",
+    "practice": {
+      "ja": "今日中に、情報の前提を問い直す。",
+      "en": "Today, reexamine the premises of information. By cultivating the habit of considering the premises on which information is created, rather than just its truthfulness, one can develop the ability to discern reality without being misled by fiction.",
+      "zh_tw": "今天就重新審視資訊的前提。培養思考資訊真偽的習慣，關注其製作的前提，以此增強辨識現實的能力，避免被虛構所迷惑。"
+    }
   },
   {
     "title": "利他・ケア・傷の倫理学",
@@ -14264,7 +15529,12 @@
     "publisher": "晶文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-27"
+    "published_date": "2024-03-27",
+    "practice": {
+      "ja": "今日中に、他者の「大切にしているもの」を探る。",
+      "en": "Today, explore what others cherish. Listening carefully to the values behind others' words and actions is the beginning of true care.",
+      "zh_tw": "今天就探索他人「珍視的事物」。細心聆聽對方言語與行為背後的價值，是真正關懷的開始。"
+    }
   },
   {
     "title": "三行で撃つ 〈善く、生きる〉ための文章塾",
@@ -14318,7 +15588,12 @@
     "publisher": "ＣＥメディアハウス",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-12-11"
+    "published_date": "2020-12-11",
+    "practice": {
+      "ja": "今日中に、「三行で撃つ」練習を日課にする。毎日、どんなテーマでも三行で読者を惹きつける練習をする。",
+      "en": "Today, make \"Shooting in Three Lines\" a Daily Practice. Every day, practice captivating readers in three lines on any theme.",
+      "zh_tw": "今天就將「三行で撃つ」練習納入日常。每天無論主題為何，都進行三行吸引讀者的練習。"
+    }
   },
   {
     "title": "「AIクソ上司」の脅威 2030年、日本企業の序列がひっくり返る",
@@ -14372,7 +15647,12 @@
     "publisher": "PHP研究所",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-12-15"
+    "published_date": "2023-12-15",
+    "practice": {
+      "ja": "今日中に、AIを恐れず、積極的に使いこなす。AIに支配されるのではなく、AIを使いこなす側に回ることが生存戦略である。",
+      "en": "Today, embrace AI and learn to use it proactively. Rather than being dominated by AI, becoming adept at using it is a survival strategy.",
+      "zh_tw": "今天就不懼怕AI，積極駕馭。不應被AI支配，而是應成為駕馭AI的一方，這是生存策略。"
+    }
   },
   {
     "title": "貧乏人の経済学――もういちど貧困問題を根っこから考える",
@@ -14426,7 +15706,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2012-04-02"
+    "published_date": "2012-04-02",
+    "practice": {
+      "ja": "今日中に、行動を「あと押し」する仕組みを設計する。即時的な報酬やデフォルト設定を活用し、人々の先送りや無関心を防ぐ。",
+      "en": "Today, design Mechanisms to \"Nudge\" Behavior. Utilize immediate rewards and default settings to prevent procrastination and apathy.",
+      "zh_tw": "今天就設計「推動行為」的機制。利用即時獎勵或預設選項，防止人們的拖延或冷漠。"
+    }
   },
   {
     "title": "ニュータイプの時代",
@@ -14480,7 +15765,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-07-03"
+    "published_date": "2019-07-03",
+    "practice": {
+      "ja": "今日中に、「なぜ？」を問い直す習慣を持つ。",
+      "en": "Today, cultivate the Habit of Questioning \"Why?\". By asking \"not what to do, but why we do it\" in daily tasks, one can sharpen their problem-setting skills. This becomes the starting point for new-type thinking.",
+      "zh_tw": "今天就養成重新思考「為什麼？」的習慣。在日常業務中，不是問「做什麼」，而是問「為什麼要這樣做」，這樣可以磨練課題設定能力。"
+    }
   },
   {
     "title": "みんなにお金を配ったら――ベーシックインカムは世界でどう議論されているか？",
@@ -14533,7 +15823,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-10-10"
+    "published_date": "2019-10-10",
+    "practice": {
+      "ja": "今日中に、財政支出を「投資」として再定義する。",
+      "en": "Today, redefine fiscal expenditure as \"investment\". A paradigm shift is needed to view social security not as a cost, but as an investment in future productivity and social stability.",
+      "zh_tw": "今天就將財政支出重新定義為「投資」。需要將社會保障視為未來生產力和社會穩定的投資，而非成本的思維轉變。"
+    }
   },
   {
     "title": "なぜ働いていると本が読めなくなるのか",
@@ -14585,7 +15880,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-04-17"
+    "published_date": "2024-04-17",
+    "practice": {
+      "ja": "今日中に、「半身」で働く意識を持つ。仕事に全身を捧げず、意識的に余白を残す。",
+      "en": "Today, cultivate a \"half-body\" work consciousness. Do not dedicate your entire self to work; consciously leave space.",
+      "zh_tw": "今天就保持「半身」工作的意識。不要全心全意投入工作，故意保留餘白。"
+    }
   },
   {
     "title": "水車小屋のネネ",
@@ -14639,7 +15939,12 @@
     "publisher": "毎日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-03-02"
+    "published_date": "2023-03-02",
+    "practice": {
+      "ja": "今日中に、助けを受ける勇気を持つ。自立とは他者を拒むことではなく、信頼し合うことから始まる。",
+      "en": "Today, have the Courage to Accept Help. Independence begins not with rejecting others, but with mutual trust.",
+      "zh_tw": "今天就勇於接受幫助。自立並不是拒絕他人，而是從互信開始。"
+    }
   },
   {
     "title": "民主主義とは何か",
@@ -14693,7 +15998,12 @@
     "publisher": "講談社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-10-21"
+    "published_date": "2020-10-21",
+    "practice": {
+      "ja": "今日中に、公共的議論への積極的参加。",
+      "en": "Today, actively participate in public discussions. Engaging in discussions through social media or local activities can directly contribute to the revival of democracy.",
+      "zh_tw": "今天就積極參與公共討論。通過社交媒體或社區活動等身邊的討論，恢復對政治的關心，這將直接促進民主主義的再生。"
+    }
   },
   {
     "title": "あなたが消された未来――テクノロジーと優生思想の売り込みについて",
@@ -14746,7 +16056,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-05-17"
+    "published_date": "2021-05-17",
+    "practice": {
+      "ja": "今日中に、科学の物語を批判的に読む。",
+      "en": "Today, read Scientific Narratives Critically. Consciously decode the values and exclusions hidden behind narratives that emphasize the benefits of technology.",
+      "zh_tw": "今天就批判性地閱讀科學故事。有意識地解讀強調技術恩惠的言論背後潛藏的價值觀和排斥，這是市民具備倫理判斷力的第一步。"
+    }
   },
   {
     "title": "スクエア・アンド・タワー　【合本版】",
@@ -14799,7 +16114,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": true,
     "reprint_reason": "title:合本版",
-    "published_date": "2019-12-06"
+    "published_date": "2019-12-06",
+    "practice": {
+      "ja": "今日中に、自分のネットワーク構造を可視化する。",
+      "en": "Today, visualize your network structure. By diagramming your relationships and information pathways, you can understand which nodes hold influence, enabling more strategic communication.",
+      "zh_tw": "今天就可視化自己的網絡結構。將人際關係和信息路徑圖示化，了解哪些節點具有影響力，從而實現更具戰略性的溝通。"
+    }
   },
   {
     "title": "トーキング・トゥ・ストレンジャーズ～「よく知らない人」について私たちが知っておくべきこと～",
@@ -14854,7 +16174,12 @@
     "publisher": "光文社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-06-30"
+    "published_date": "2020-06-30",
+    "practice": {
+      "ja": "今日中に、「他者を完全に理解できる」という幻想を手放す。",
+      "en": "Today, let go of the illusion of \"fully understanding others\". Stop viewing expressions and attitudes as true indicators and approach people with the premise that misunderstandings can occur.",
+      "zh_tw": "今天就放下「能完全理解他者」的幻想。停止將表情和態度視為真實的指標，並以可能產生誤解的前提來面對他人。"
+    }
   },
   {
     "title": "里奈の物語",
@@ -14906,7 +16231,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-11-27"
+    "published_date": "2019-11-27",
+    "practice": {
+      "ja": "今日中に、教育に「生き抜く力」を取り入れる。",
+      "en": "Today, incorporate \"Survival Skills\" into Education. Teaching practical survival knowledge that resonates with Shiori's \"nighttime practical knowledge\" in school education is key to preventing the reproduction of poverty.",
+      "zh_tw": "今天就在教育中融入「生存能力」。在學校教育中教授與志緒里「夜的實學」相關的現實生存知識，是防止貧困再生產的關鍵。"
+    }
   },
   {
     "title": "世界史のミカタ",
@@ -14962,7 +16292,12 @@
     "publisher": "祥伝社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-11-25"
+    "published_date": "2019-11-25",
+    "practice": {
+      "ja": "今日中に、ニュースを読むときに「中心ではなく媒介者」に注目する。",
+      "en": "Today, when reading the news, focus on the intermediaries, not just the centers. Instead of fixating on great powers, leaders, or military might, pay attention to port cities, trade routes, middle states, minority groups, and diasporas.",
+      "zh_tw": "今天就閱讀新聞時，關注「媒介者」而非「中心」。不僅要看大國領袖與軍事力量，也應注意港口城市、資源運輸路線、中間國家、少數民族與離散族群的角色。"
+    }
   },
   {
     "title": "結婚滅亡～「オワ婚時代」のしあわせのカタチ～",
@@ -15015,7 +16350,12 @@
     "publisher": "あさ出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-11-13"
+    "published_date": "2019-11-13",
+    "practice": {
+      "ja": "今日中に、家族以外のつながりを意識的に増やす。",
+      "en": "Today, consciously build connections beyond family. Having friends, hobby groups, learning communities, or neighbors you can rely on is important not only for singles but also for married people.",
+      "zh_tw": "今天就有意識地增加家庭以外的連結。無論是朋友、興趣夥伴、學習社群或鄰里關係，建立可依靠的多重連結對未婚者與已婚者都同樣重要。"
+    }
   },
   {
     "title": "女と文明",
@@ -15069,7 +16409,12 @@
     "publisher": "中央公論新社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-06-25"
+    "published_date": "2020-06-25",
+    "practice": {
+      "ja": "今日中に、家事を「全部必要」とみなさず、まず棚卸しする。",
+      "en": "Today, take inventory—don’t assume all housework is necessary. Instead of continuing daily chores out of habit, review each one: “Is this really necessary?",
+      "zh_tw": "今天就不要把所有家務都視為「必要」，先進行盤點。與其機械地延續每日家務，不如逐一檢視：「真的需要嗎？」「能否降低頻率？」「不做會怎樣？」本書提醒我們，減輕家務負擔的第一步，不在於努力或效率，而在於減少作業本身。"
+    }
   },
   {
     "title": "数の発明――私たちは数をつくり、数につくられた",
@@ -15122,7 +16467,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-05-06"
+    "published_date": "2021-05-06",
+    "practice": {
+      "ja": "今日中に、日常の「数値化」を一度立ち止まって見直す。",
+      "en": "Today, pause and reconsider everyday “quantification”. We manage time, age, evaluations, budgets, and rankings through numbers.",
+      "zh_tw": "今天就暫停一下，重新審視日常的「數據化」。時間、年齡、評價、預算、排名——我們用數字管理許多事物。"
+    }
   },
   {
     "title": "反穀物の人類史――国家誕生のディープヒストリー",
@@ -15176,7 +16526,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-12-19"
+    "published_date": "2019-12-19",
+    "practice": {
+      "ja": "今日中に、可視化や数値化に出会ったとき、“誰のための整理か”を問う。",
+      "en": "Today, when faced with visualization or quantification, ask “who benefits from this order?”. As the book shows, records and standardization are not neutral knowledge but forms of power tied to governance.",
+      "zh_tw": "今天就面對可視化與數據化時，問一句「這是為誰整理的？」。如本書所示，記錄與標準化並非中立知識，而是與統治相連的力量。"
+    }
   },
   {
     "title": "自転しながら公転する",
@@ -15230,7 +16585,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-10-28"
+    "published_date": "2022-10-28",
+    "practice": {
+      "ja": "今日中に、身近な人の不調に対して、すぐに説明や解決を与えようとしない。",
+      "en": "Today, don’t rush to explain or fix a loved one’s distress. The novel teaches that labeling suffering with a diagnosis or common sense can deepen the person’s loneliness.",
+      "zh_tw": "今天就面對身邊人的不適，不急著給出解釋或解方。本作提醒我們，當以病名或常識去整理痛苦時，反而可能加深當事者的孤獨。"
+    }
   },
   {
     "title": "スティグリッツ　ＰＲＯＧＲＥＳＳＩＶＥ　ＣＡＰＩＴＡＬＩＳＭ（プログレッシブ　キャピタリズム）",
@@ -15285,7 +16645,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-12-20"
+    "published_date": "2019-12-20",
+    "practice": {
+      "ja": "今日中に、公共投資を「コスト」ではなく将来の生産力として考える。",
+      "en": "Today, view public investment as future productivity, not cost. Spending on education, R&D, infrastructure, healthcare, and retraining should be seen not as fiscal burdens but as investments in society’s foundational capacities.",
+      "zh_tw": "今天就將公共投資視為未來生產力，而非成本。教育、研發、基礎建設、醫療、再訓練等支出，不應僅視為財政負擔，而應視為提升社會基礎能力的投資。"
+    }
   },
   {
     "title": "スマートマシンはこうして思考する",
@@ -15340,7 +16705,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-03-02"
+    "published_date": "2020-03-02",
+    "practice": {
+      "ja": "今日中に、AIシステムを見るときは、まず“何を最適化しているか”を確認する。",
+      "en": "Today, when evaluating an AI system, first ask what it’s optimizing. When you encounter an impressive AI, consciously ask: “What objective function was it trained on?",
+      "zh_tw": "今天就觀察 AI 系統時，先確認「它在最佳化什麼」。面對看似便利的 AI，應主動思考「它是以什麼目標函數訓練的？」「它學習的正確答案是什麼？」。"
+    }
   },
   {
     "title": "実力も運のうち　能力主義は正義か？",
@@ -15396,7 +16766,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-04-14"
+    "published_date": "2021-04-14",
+    "practice": {
+      "ja": "今日中に、成功を「贈り物」として受け止める。",
+      "en": "Today, accept success as a “gift”. By acknowledging the roles of luck and others’ support rather than attributing success solely to personal responsibility, we can regain humility and gratitude.",
+      "zh_tw": "今天就將成功視為「禮物」。不要將自己的成果完全歸因於個人責任，承認運氣與他人的支持，才能重新找回謙卑與感恩的情感。"
+    }
   },
   {
     "title": "プロトタイプシティ　深センと世界的イノベーション",
@@ -15453,7 +16828,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-07-31"
+    "published_date": "2020-07-31",
+    "practice": {
+      "ja": "今日中に、まず手を動かして試すことから始める。完璧な計画よりも、まず小さなプロトタイプを作ることが重要。",
+      "en": "Start by Making Something. Instead of waiting for the perfect plan, begin with a small prototype.",
+      "zh_tw": "今天就從動手試作開始。與其追求完美計畫，不如先做出小型原型。"
+    }
   },
   {
     "title": "超約ヨーロッパの歴史【mobi_リフロー版】",
@@ -15507,7 +16887,12 @@
     "publisher": "東京書籍",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2019-04-22"
+    "published_date": "2019-04-22",
+    "practice": {
+      "ja": "今日中に、歴史を「再構成の連続」として学ぶ。",
+      "en": "Today, study history as a continuous process of reconstruction. View the past not as a mere accumulation of events, but as a process of reuse and reinvention.",
+      "zh_tw": "今天就將歷史視為「重構的連續體」來學習。不把過去當作事件的堆疊，而是作為再利用與再創造的過程，能更深入理解現代制度與價值觀的背景。"
+    }
   },
   {
     "title": "人新世の「資本論」",
@@ -15559,7 +16944,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2020-09-22"
+    "published_date": "2020-09-22",
+    "practice": {
+      "ja": "今日中に、生活のスケールダウンを意識する。消費を減らし、生活の質を再定義することは、地球環境への倫理的責任である。",
+      "en": "Today, embrace a Smaller-Scale Lifestyle. Reducing consumption and redefining quality of life is an ethical responsibility toward the planet.",
+      "zh_tw": "今天就有意識地縮小生活規模。減少消費、重新定義生活品質，是對地球環境的倫理責任。"
+    }
   },
   {
     "title": "村上春樹 雑文集（新潮文庫）",
@@ -15614,7 +17004,12 @@
     "publisher": "新潮社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2015-11-01"
+    "published_date": "2015-11-01",
+    "practice": {
+      "ja": "今日中に、判断を急がず観察を深める。日常の中で即断を避け、事象を丁寧に観察することで、より多層的な理解が得られる。",
+      "en": "Today, deepen observation before making judgments. Avoid snap decisions in daily life; by observing carefully, you gain a more layered understanding.",
+      "zh_tw": "今天就避免急於判斷，深化觀察。在日常中避免即時下結論，細緻觀察事物，能獲得更多層次的理解。"
+    }
   },
   {
     "title": "シンプルで合理的な人生設計",
@@ -15666,7 +17061,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-03-07"
+    "published_date": "2023-03-07",
+    "practice": {
+      "ja": "今日中に、優先順位を明確にし、非本質的な選択を自動化する。重要でない決定を減らすことで、時間と意志力を節約できる。",
+      "en": "Today, clarify priorities and automate non-essential choices. Reducing trivial decisions saves time and willpower, allowing you to focus on what truly matters.",
+      "zh_tw": "今天就明確優先順序，將非核心選擇自動化。減少不重要的決策能節省時間與意志力，讓你專注於真正有價值的行動。"
+    }
   },
   {
     "title": "「人生が充実する」時間のつかい方 UCLAのMBA教授が教える“いつも時間に追われる自分”をやめるメソッド",
@@ -15722,7 +17122,12 @@
     "publisher": "翔泳社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2023-10-06"
+    "published_date": "2023-10-06",
+    "practice": {
+      "ja": "今日中に、「時間記録エクササイズ」で現状を見える化する。",
+      "en": "Today, visualize your current time use with a “time-tracking exercise”. Record how you spend your time and how each activity makes you feel.",
+      "zh_tw": "今天就透過「時間記錄練習」讓現況可視化。記錄自己如何使用時間、當下的情緒與感受，能讓無意識的浪費變得明顯，這是重新檢視「時間投資方向」的第一步。"
+    }
   },
   {
     "title": "双頭の鷲（上下）合本版（新潮文庫）",
@@ -15776,7 +17181,12 @@
     "publisher": "新潮社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2021-08-20"
+    "published_date": "2021-08-20",
+    "practice": {
+      "ja": "今日中に、理性と直感を両立させる訓練をする。",
+      "en": "Today, train to Balance Reason and Intuition. By consciously switching between logical thinking and intuitive judgment, one can make more flexible and creative decisions.",
+      "zh_tw": "今天就訓練理性與直覺的並行運用。有意識地切換邏輯思考與直覺判斷，能讓決策更靈活、更具創造性。"
+    }
   },
   {
     "title": "パンデミックから何を学ぶか――子育て・仕事・コミュニティをめぐる医療人文学",
@@ -15829,7 +17239,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-09-16"
+    "published_date": "2022-09-16",
+    "practice": {
+      "ja": "今日中に、分断を超えて対話する。政治的・社会的に異なる立場の人と意識的に対話すること。",
+      "en": "Today, engage in dialogue beyond division. Make a conscious effort to talk with people who hold different political or social views.",
+      "zh_tw": "今天就跨越分裂，主動對話。有意識地與政治、社會立場不同的人交流。"
+    }
   },
   {
     "title": "民主主義のルールと精神――それはいかにして生き返るのか",
@@ -15884,7 +17299,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2022-08-16"
+    "published_date": "2022-08-16",
+    "practice": {
+      "ja": "今日中に、民主主義の「精神」を学び直す。",
+      "en": "Today, relearn the “spirit” of democracy. Beyond understanding electoral systems and institutional mechanisms, reaffirming values such as “equality,” “freedom,” and “acceptance of uncertainty” is the first step toward democratic renewal.",
+      "zh_tw": "今天就重新學習民主主義的「精神」。不僅要理解選舉與制度的運作，更要重新確認「平等」「自由」「接納不確定性」等核心價值，這是民主再生的第一步。"
+    }
   },
   {
     "title": "一気読み日本史",
@@ -15936,7 +17356,12 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-12-19"
+    "published_date": "2025-12-19",
+    "practice": {
+      "ja": "今日中に、歴史を「構造」で読む習慣を持つ。",
+      "en": "Today, develop the habit of reading history through structures. Instead of focusing solely on events or individuals, pay attention to underlying factors such as climate, economy, and power structures to gain deeper insight into modern social change.",
+      "zh_tw": "今天就養成以「結構」閱讀歷史的習慣。不僅關注事件與人物，而是意識到氣候、經濟、權力結構等背景，能更深入理解現代社會的變化。"
+    }
   },
   {
     "title": "釣り侍",
@@ -15990,7 +17415,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-02-18"
+    "published_date": "2026-02-18",
+    "practice": {
+      "ja": "今日中に、日常の行為を「修行」として捉える。",
+      "en": "Today, view Everyday Actions as “Discipline”. By treating work or hobbies not merely as tasks but as opportunities for self-cultivation, one can bring greater depth to daily life.",
+      "zh_tw": "今天就將日常行為視為「修行」。將工作或興趣視為鍛鍊心志的場域，而非單純的作業，能讓日常行動更具深度。"
+    }
   },
   {
     "title": "巨人をクビになりハローワークに通った男が、工場勤務で見つけた“本当の幸せ”",
@@ -16046,7 +17476,12 @@
     "publisher": "カンゼン",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-02-16"
+    "published_date": "2026-02-16",
+    "practice": {
+      "ja": "今日中に、努力の「質」を見直す。量よりも、目的と方法を明確にした努力を意識する。",
+      "en": "Today, reevaluate the “quality” of your effort. Focus on effort that has clear purpose and method rather than sheer quantity.",
+      "zh_tw": "今天就重新檢視努力的「品質」。與其追求努力的量，不如明確設定目的與方法。"
+    }
   },
   {
     "title": "南海王国記",
@@ -16100,7 +17535,12 @@
     "publisher": "小学館",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-07-30"
+    "published_date": "2025-07-30",
+    "practice": {
+      "ja": "今日中に、信義を行動原理に据える。短期的な利益よりも信頼を重んじる姿勢を貫くことが、長期的な安定をもたらす。",
+      "en": "Today, make integrity your guiding principle. Prioritizing trust over short-term gain leads to long-term stability.",
+      "zh_tw": "今天就以信義為行動原則。比起短期利益，更應重視信任。"
+    }
   },
   {
     "title": "ザ・ロイヤルファミリー（新潮文庫）",
@@ -16154,7 +17594,12 @@
     "publisher": "新潮社",
     "reprint_suspect": true,
     "reprint_reason": "title:文庫",
-    "published_date": "2022-11-28"
+    "published_date": "2022-11-28",
+    "practice": {
+      "ja": "今日中に、信頼を基盤に人と向き合う。成果よりも人を信じる姿勢を持つことで、長期的な関係性が築かれる。",
+      "en": "Today, face people with trust as your foundation. By prioritizing trust over results, one can build lasting relationships.",
+      "zh_tw": "今天就以信任為基礎面對他人。與其追求成果，不如以信任為出發點，才能建立長久關係。"
+    }
   },
   {
     "title": "あいにくあんたのためじゃない",
@@ -16208,7 +17653,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-03-21"
+    "published_date": "2024-03-21",
+    "practice": {
+      "ja": "今日中に、自分の感じたことを言葉にする勇気を持つ。",
+      "en": "Today, have the courage to express what you truly feel. Go beyond saying “it was good” and make an effort to articulate your honest impressions.",
+      "zh_tw": "今天就勇於表達真實感受。不只停留在「很好看」的感想，而是努力誠實地說出自己的感受。"
+    }
   },
   {
     "title": "日本経済AI成長戦略",
@@ -16261,7 +17711,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-01-09"
+    "published_date": "2026-01-09",
+    "practice": {
+      "ja": "今日中に、AIを「部下」にできるボス力を鍛える。AIを使うのではなく、AIに指示を出し、判断を下す側に立つ訓練が必要だ。",
+      "en": "Today, develop the “boss power” to make AI your subordinate. Rather than simply using AI, one must learn to direct it and make decisions based on its output.",
+      "zh_tw": "今天就鍛鍊能讓AI成為「部屬」的老闆力。不只是使用AI，而是要能指揮AI、做出判斷。"
+    }
   },
   {
     "title": "社員食堂に三つ星を",
@@ -16313,7 +17768,12 @@
     "publisher": "KADOKAWA",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-09-24"
+    "published_date": "2024-09-24",
+    "practice": {
+      "ja": "今日中に、自分の専門性を信じて行動する。現場にある課題を見逃さず、改善のアイデアを実行に移す勇気を持とう。",
+      "en": "Today, act with Confidence in Your Expertise. Don’t overlook problems in your workplace—have the courage to turn your ideas for improvement into action.",
+      "zh_tw": "今天就相信自己的專業並付諸行動。不要忽視現場的問題，勇於將改善的想法化為行動。"
+    }
   },
   {
     "title": "バルセロナで豆腐屋になった 定年後の「一身二生」奮闘記",
@@ -16365,7 +17825,12 @@
     "publisher": "岩波書店",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-01-17"
+    "published_date": "2025-01-17",
+    "practice": {
+      "ja": "今日中に、「一身二生」を自分の人生に取り入れる。",
+      "en": "Today, adopt the “two lives in one body” mindset. View retirement not as the end but as the beginning of a second life.",
+      "zh_tw": "今天就將「一身二生」融入自己的人生。將退休後的時光視為「第二人生」而非「餘生」，規劃挑戰全新領域的計畫。"
+    }
   },
   {
     "title": "コモングッド―暴走する資本主義社会で倫理を語る",
@@ -16419,7 +17884,12 @@
     "publisher": "東洋経済新報社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-10-16"
+    "published_date": "2024-10-16",
+    "practice": {
+      "ja": "今日中に、教育を「公共善」として支える。教育を自己利益の手段ではなく、社会全体の知的基盤として捉え直す。",
+      "en": "Today, support education as a public good. Reframe education not as a means of personal gain but as the intellectual foundation of society.",
+      "zh_tw": "今天就將教育視為「公共善」並予以支持。不將教育視為個人利益的手段，而是整個社會的知識基礎。"
+    }
   },
   {
     "title": "虚言の国　　アメリカ・ファンタスティカ",
@@ -16474,7 +17944,12 @@
     "publisher": "ハーパーコリンズ・ジャパン",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-02-28"
+    "published_date": "2025-02-28",
+    "practice": {
+      "ja": "今日中に、情報を嗅ぎ分ける訓練をする。",
+      "en": "Today, train Yourself to Detect Information Bias. Always examine the source and intent of information.",
+      "zh_tw": "今天就訓練辨識資訊的能力。隨時檢視資訊來源與意圖，培養以理性而非情緒反應的判斷力，這是生存在虛假社會中的生存技巧。"
+    }
   },
   {
     "title": "ダルタニャン物語11　剣よ、さらば",
@@ -16530,7 +18005,12 @@
     "publisher": "グーテンベルク２１",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2024-11-16"
+    "published_date": "2024-11-16",
+    "practice": {
+      "ja": "今日中に、忠誠の対象を見極める。誰に、何に忠誠を誓うのかを自覚的に選ぶことが、現代社会ではますます重要である。",
+      "en": "Today, discern the Object of Your Loyalty. In today’s complex society, it is increasingly vital to consciously choose whom and what we pledge our loyalty to.",
+      "zh_tw": "今天就明辨忠誠的對象。在現代社會中，清楚意識到自己忠誠的對象是誰、是什麼，愈發重要。"
+    }
   },
   {
     "title": "テクノ封建制　デジタル空間の領主たちが私たち農奴を支配する　とんでもなく醜くて、不公平な経済の話。（集英社シリーズ・コモン）",
@@ -16584,7 +18064,12 @@
     "publisher": "集英社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-02-26"
+    "published_date": "2025-02-26",
+    "practice": {
+      "ja": "今日中に、デジタル行動の自覚化。",
+      "en": "Today, be conscious of your digital behavior. Recognizing whose interests your online actions serve is the first step toward escaping cloud capital.",
+      "zh_tw": "今天就覺察數位行為。意識到每一次社群互動與搜尋行為究竟在為誰創造利益，是脫離雲端資本的第一步。"
+    }
   },
   {
     "title": "自炊の壁",
@@ -16638,7 +18123,12 @@
     "publisher": "ダイヤモンド社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-03-05"
+    "published_date": "2025-03-05",
+    "practice": {
+      "ja": "今日中に、「パックご飯＋冷凍餃子」から始める。完璧な食卓を目指さず、まずは“できる範囲”で火を使う経験を積む。",
+      "en": "Start with “Packaged Rice + Frozen Dumplings”. Don’t aim for a perfect meal—just start with what’s doable.",
+      "zh_tw": "今天就從「微波飯＋冷凍餃子」開始。不追求完美的餐桌，先從「做得到的範圍」開始動手。"
+    }
   },
   {
     "title": "Neverland Diner 二度と行けないあの店で",
@@ -16693,7 +18183,12 @@
     "publisher": "クラーケン",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2021-01-22"
+    "published_date": "2021-01-22",
+    "practice": {
+      "ja": "今日中に、今ある店を記録する。どんなに平凡な場所でも、いつかは「二度と行けない店」になる。",
+      "en": "Today, record the places that exist now. Even the most ordinary spot will one day become a “place you can never visit again.” Take photos, write notes, talk about it—the act of recording turns the everyday into future cultural heritage.",
+      "zh_tw": "今天就記錄當下仍存在的店。再平凡的地方，終有一天也會成為「再也去不了的店」。"
+    }
   },
   {
     "title": "バズらない人生 ３００人それぞれの理由～調査ルポ この日本の片隅で",
@@ -16747,7 +18242,12 @@
     "publisher": "鉄人社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-09-25"
+    "published_date": "2025-09-25",
+    "practice": {
+      "ja": "今日中に、「今会いたい人に会う」ことを後回しにしない。多くの語り手が「もっと早く会っておけばよかった」と後悔している。",
+      "en": "Today, don’t Postpone Meeting the People You Want to See. Many interviewees regret not reaching out sooner.",
+      "zh_tw": "今天就不要再拖延「想見的人」。許多受訪者都後悔沒能早點去見想見的人。"
+    }
   },
   {
     "title": "ブラックスワン",
@@ -16801,7 +18301,12 @@
     "publisher": "幻冬舎",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-09-18"
+    "published_date": "2025-09-18",
+    "practice": {
+      "ja": "今日中に、情報を鵜呑みにせず、自ら調べる習慣を持つ。",
+      "en": "Today, don’t take information at face value—verify it yourself. Instead of accepting what the state or media presents, compare multiple sources and think critically.",
+      "zh_tw": "今天就不要盲目接受資訊，養成自行查證的習慣。不應直接接受國家或媒體的訊息，而要比較多方資料、獨立思考。"
+    }
   },
   {
     "title": "ラストインタビュー―藤島ジュリー景子との47時間―",
@@ -16853,7 +18358,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-07-18"
+    "published_date": "2025-07-18",
+    "practice": {
+      "ja": "今日中に、不都合な真実から目を逸らさない勇気を持つ。",
+      "en": "Today, have the courage to face inconvenient truths. Whether as individuals or organizations, claiming “we didn’t know” is tantamount to abandoning responsibility.",
+      "zh_tw": "今天就勇於面對不願面對的真相。當組織或個人以「不知道」作為藉口時，實際上等同於放棄責任。"
+    }
   },
   {
     "title": "お金の不安という幻想　一生働く時代で希望をつかむ8つの視点",
@@ -16907,7 +18417,12 @@
     "publisher": "朝日新聞出版",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-10-07"
+    "published_date": "2025-10-07",
+    "practice": {
+      "ja": "今日中に、「お金」より「人」を優先する選択を意識すること。",
+      "en": "Today, first, consciously choose to prioritize *people* over *money*.",
+      "zh_tw": "今天就首先，要有意識地選擇「以人為本」而非「以錢為本」。"
+    }
   },
   {
     "title": "その針がさすのは",
@@ -16961,7 +18476,12 @@
     "publisher": "新潮社",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-11-27"
+    "published_date": "2025-11-27",
+    "practice": {
+      "ja": "今日中に、自分の時間感覚を観察する。日常を「直線的な時間」ではなく、重なり合う層として捉える練習をしてみよう。",
+      "en": "Today, observe your own sense of time. Try perceiving daily life not as a linear flow but as overlapping layers.",
+      "zh_tw": "今天就觀察自己的時間感。嘗試將日常視為「重疊的時間層」，而非單一的直線。"
+    }
   },
   {
     "title": "【電子版限定特典付き】 給食営業マン サバイバル戦記　カスハラ地獄、失注連鎖、米の仕入れも赤信号",
@@ -17016,7 +18536,12 @@
     "publisher": "家の光協会",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-09-18"
+    "published_date": "2025-09-18",
+    "practice": {
+      "ja": "今日中に、リスクを見極め、断る勇気を持つ。採算の合わない案件を避けることは、短期的な損失ではなく長期的な防衛策である。",
+      "en": "Today, assess Risk and Have the Courage to Decline. Avoiding unprofitable deals isn’t a short-term loss but a long-term defense strategy.",
+      "zh_tw": "今天就辨識風險，勇於拒絕。避免接下無法獲利的案子，並非短期損失，而是長期防禦策略。"
+    }
   },
   {
     "title": "GROWTH――「脱」でも「親」でもない新成長論",
@@ -17069,7 +18594,12 @@
     "publisher": "みすず書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-08-20"
+    "published_date": "2025-08-20",
+    "practice": {
+      "ja": "今日中に、技術の倫理的ガバナンスを確立する。",
+      "en": "Today, establish ethical governance of technology. Integrate ethical considerations into the design phase of AI and automation technologies, holding developers accountable for their social impact.",
+      "zh_tw": "今天就建立技術的倫理治理。從AI與自動化技術的設計階段即納入倫理考量，要求開發者承擔社會責任，引導技術力量朝「共享繁榮」的方向發展。"
+    }
   },
   {
     "title": "メルカリで知らん子の絵を買う",
@@ -17124,7 +18654,12 @@
     "publisher": "文藝春秋",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-03-07"
+    "published_date": "2025-03-07",
+    "practice": {
+      "ja": "今日中に、あえて無駄なことをしてみる。意味や目的を求めず、非合理な行為を意識的に行う。",
+      "en": "Today, deliberately do something useless. Engage in irrational acts without seeking meaning or purpose.",
+      "zh_tw": "今天就刻意去做無用的事。不追求意義或目的，刻意進行非理性的行動。"
+    }
   },
   {
     "title": "平等について、いま話したいこと",
@@ -17180,7 +18715,12 @@
     "publisher": "早川書房",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-01-17"
+    "published_date": "2025-01-17",
+    "practice": {
+      "ja": "今日中に、この本の主張を一つ選び、自分の行動に置き換えて一文で書く。",
+      "en": "Today, pick one claim from this book and rewrite it as one action you can take.",
+      "zh_tw": "今天就從這本書選出一個主張，改寫成自己做得到的一件行動。"
+    }
   },
   {
     "title": "GitHub実践入門　チーム開発を成功に導くためのブランチ戦略とコードレビュー 技術の泉シリーズ",
@@ -17233,7 +18773,12 @@
     "publisher": "インプレス NextPublishing",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2026-01-23"
+    "published_date": "2026-01-23",
+    "practice": {
+      "ja": "今日中に、チームに新メンバーを迎える前にリポジトリーを整理し、READMEや.gitignoreを整備すべきである。",
+      "en": "Today, before welcoming a new team member, tidy up your repository and refine your README and `.gitignore` files.",
+      "zh_tw": "今天就首先，在迎接新成員加入團隊之前，先整理儲存庫，完善 README 與 .gitignore。"
+    }
   },
   {
     "title": "＃100日チャレンジ 毎日連続100本アプリを作ったら人生が変わった",
@@ -17287,6 +18832,11 @@
     "publisher": "日経BP",
     "reprint_suspect": false,
     "reprint_reason": "",
-    "published_date": "2025-01-11"
+    "published_date": "2025-01-11",
+    "practice": {
+      "ja": "今日中に、小さな改善を積み重ねる。毎日完璧を目指すのではなく、「昨日より1％良くする」意識を持つ。",
+      "en": "Today, focus on 1% daily improvement. Instead of chasing perfection, aim to be slightly better than yesterday.",
+      "zh_tw": "今天就意識到「每天進步1%」的重要性。與其追求完美，不如每天比昨天好一點點。"
+    }
   }
 ]
