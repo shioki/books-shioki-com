@@ -52,9 +52,9 @@
       }
     ],
     "practice": {
-      "ja": "今日中に、相手も話せる話題を一つ用意する。初対面なら、参加した催しや共通の仕事など、双方が自分の経験を語れる題材を選ぶ。",
-      "en": "Today, have one topic the other person can contribute to. If you’re meeting someone for the first time, choose something you both have experience with, such as an event you attended or work you have in common.",
-      "zh_tw": "今天就準備一個對方也有話可說的話題。初次見面時，可以聊聊彼此都參加過的活動，或工作上的共同經驗，讓雙方都有機會說說自己的經歷。"
+      "ja": "次に会う人のために、相手も自分も話せる話題を一つ用意する。",
+      "en": "Prepare one topic that both you and the next person you meet can talk about.",
+      "zh_tw": "為下一位見面的人，準備一個彼此都能聊的話題。"
     }
   },
   {
@@ -111,9 +111,9 @@
       }
     ],
     "practice": {
-      "ja": "今日中に、生活費を二通りで見積もる。今の暮らしにかかる月額と、支出を抑えた場合の月額を書き出す。",
-      "en": "Today, work out two versions of your monthly budget. Write down what you spend now and what you’d spend if you cut back.",
-      "zh_tw": "今天就試算兩種生活費。分別列出維持目前生活方式和縮減開支時，每個月各需要多少錢。"
+      "ja": "過去の失敗を一つ、「後で役立ったこと」と「もう引き受けないこと」に分けて書く。",
+      "en": "Split one past failure into what later helped you and what you will not take on again.",
+      "zh_tw": "把一次過去的失敗，分成「後來有幫助的」和「不再承擔的」寫下。"
     }
   },
   {
@@ -168,9 +168,9 @@
     "reprint_reason": "",
     "published_date": "2026-09-07",
     "practice": {
-      "ja": "今日中に、診察前に疑問と希望を書き出す。身体の状態について知りたいことと、続けたい生活を整理する。",
-      "en": "Write down your questions and priorities before appointments. Clarify what you want to know about your health and which aspects of your life you want to maintain.",
-      "zh_tw": "今天就看診前，先寫下疑問與期望。整理自己想了解的身體狀況，以及希望維持的生活方式。"
+      "ja": "次の診察か健診で聞きたいことを三つ、紙に書いて財布に入れる。",
+      "en": "Write three questions for your next medical visit and put the note in your wallet.",
+      "zh_tw": "把下次看診或健檢想問的三個問題寫在紙上，放進錢包。"
     }
   },
   {
@@ -228,9 +228,9 @@
     "reprint_reason": "",
     "published_date": "2026-10-23",
     "practice": {
-      "ja": "今日中に、評価する成果と裁量を書き出す。売上、品質、離職率などを分け、本人が変更できる範囲を確認する。",
-      "en": "Today, list the outcomes being evaluated and the scope of discretion. Consider sales, quality, employee turnover, and other measures separately, and establish what the person can actually change.",
-      "zh_tw": "今天就列出要評估的成果與自主決策範圍。將營收、品質、離職率等指標分開，確認當事人能夠改變的範圍。"
+      "ja": "自分が休んでも困らないように、担当していることを一つ、手順にして残す。",
+      "en": "Write out the steps for one thing only you handle, so it runs without you.",
+      "zh_tw": "把一件只有你會處理的事寫成步驟，讓你不在時也能運作。"
     }
   },
   {
@@ -285,9 +285,9 @@
     "reprint_reason": "",
     "published_date": "2026-10-21",
     "practice": {
-      "ja": "今日中に、日常業務を三つの層に分類する。",
-      "en": "Today, classify daily tasks into three layers. Divide tasks into \"work to delegate to AI,\" \"light decisions from AI's options,\" and \"important decisions held by humans.\" By delegating tasks like email formatting and information organization, one can grasp the effects and limitations of AI utilization with low risk.",
-      "zh_tw": "今天就將日常業務分為三個層次。將任務分為「交給AI的工作」「從AI候選中輕鬆選擇的判斷」「人類掌握的重要判斷」。"
+      "ja": "今日の作業を三つ選び、「AIに任せる」「相談する」「自分で決める」に分ける。",
+      "en": "Sort three tasks into: hand to AI, discuss with AI, and decide myself.",
+      "zh_tw": "選三件今天的工作，分成「交給AI」「和AI討論」「自己決定」。"
     }
   },
   {
@@ -462,9 +462,9 @@
     "reprint_reason": "",
     "published_date": "2026-08-26",
     "practice": {
-      "ja": "今日中に、政治的主張を事実・感情・責任帰属に分解する。",
-      "en": "Today, deconstruct political claims into facts, emotions, and attribution of responsibility. When encountering words that provoke strong anger, one should separate verifiable facts, stimulated emotions, and the targets of responsibility.",
-      "zh_tw": "今天就將政治主張分解為事實、情感和責任歸屬。當接觸到強烈的憤怒詞語時，應將可驗證的事實、激發的情感和被歸責的對象分開。"
+      "ja": "怒りを誘う投稿か演説を一つ選び、事実と感情の部分に分けて線を引く。",
+      "en": "Take one post or speech meant to stir anger and mark which parts are fact and which are emotion.",
+      "zh_tw": "找一則煽動憤怒的貼文或演說，標出哪些是事實、哪些是情緒。"
     }
   },
   {
@@ -521,9 +521,9 @@
     "reprint_reason": "",
     "published_date": "2026-09-16",
     "practice": {
-      "ja": "今日中に、選択に混ざる他人の期待を書き分ける。",
-      "en": "Today, differentiate others' expectations in your choices. When unsure about career paths or jobs, it’s helpful to write down \"my hopes,\" \"family and friends' expectations,\" and \"roles assigned by others.\" This makes it clearer to see the difference between being influenced and relinquishing decision-making power.",
-      "zh_tw": "今天就將他人的期待與選擇區分開來。在進路或工作上迷惘時，可以將「自己的希望」、「家人或朋友的期待」、「周圍賦予的角色」分開寫下。"
+      "ja": "誰かに頼みたいことを一つ、「みんな」ではなく「私は」で始めて伝える。",
+      "en": "Make one request today that starts with \"I\" rather than \"everyone.\"",
+      "zh_tw": "提出一個請求時，用「我」而不是「大家」開頭。"
     }
   },
   {
@@ -581,9 +581,9 @@
     "reprint_reason": "",
     "published_date": "2026-08-19",
     "practice": {
-      "ja": "今日中に、身体の違和感を「メンテナンス案件」として扱う。",
-      "en": "Today, treat bodily discomfort as a \"maintenance issue\". Instead of trying to endure pain or discomfort with perseverance, connect it to medical visits, rest, and reassessing exercise habits.",
-      "zh_tw": "今天就將身體的不適視為「維護項目」。不要試圖用忍耐來克服疼痛或不適，而是應該尋求就診、休息和運動習慣的調整。"
+      "ja": "気になっている体の不調を一つ選び、受診の予約か、休む時間の確保をする。",
+      "en": "Pick one thing bothering your body and either book a checkup or set aside time to rest.",
+      "zh_tw": "選一個在意的身體不適，預約看診或安排休息時間。"
     }
   },
   {
@@ -642,9 +642,9 @@
     "reprint_reason": "",
     "published_date": "2015-10-30",
     "practice": {
-      "ja": "今日中に、感情が揺れた直後に三分間呼吸する。問題解決を急ぐ前に、姿勢を整えて呼吸へ注意を向ける。",
-      "en": "Today, take three minutes to breathe right after an emotional upheaval. Before rushing to solve problems, take a moment to adjust your posture and focus on your breathing.",
-      "zh_tw": "今天就情緒波動後立即進行三分鐘的深呼吸。在急於解決問題之前，調整姿勢並將注意力集中在呼吸上。"
+      "ja": "困ったときに頼れる人を三人書き、「話を聞く」「助言する」など役割を添える。",
+      "en": "List three people you can rely on and note each one's role, such as listening or advising.",
+      "zh_tw": "寫下三位遇到困難時能依靠的人，並註明「傾聽」「建議」等角色。"
     }
   },
   {
@@ -703,9 +703,9 @@
     "reprint_reason": "",
     "published_date": "2016-06-05",
     "practice": {
-      "ja": "今日中に、怒りを0～10点で採点する。怒りが生じた直後に強度を数値化する。",
-      "en": "Today, rate your anger from 0 to 10. Immediately after feeling anger, quantify its intensity.",
-      "zh_tw": "今天就將怒氣評分0至10分。在怒氣產生後立即將強度數值化。"
+      "ja": "最近の怒りを一つ選び、0〜10点で点数を付け、その裏にある「べき」を書く。",
+      "en": "Rate one recent moment of anger from 0 to 10 and write the \"should\" behind it.",
+      "zh_tw": "選一次最近的怒氣，用0到10分評分，寫下背後的「應該」。"
     }
   },
   {
@@ -760,9 +760,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-24",
     "practice": {
-      "ja": "今日中に、複数の媒体を照合する。政府や大企業の問題では、全国紙やテレビだけでなく、地方紙、雑誌、独立系媒体も確認する。",
-      "en": "Today, cross-check multiple media. For issues involving the government or large corporations, check not only national newspapers and television but also local papers, magazines, and independent media.",
-      "zh_tw": "今天就交叉比對多個媒體。在政府或大型企業的問題上，不僅要查看全國報紙和電視，還要確認地方報紙、雜誌和獨立媒體。"
+      "ja": "気になるニュースを一つ選び、二つの媒体で読み比べて、違いを一つメモする。",
+      "en": "Read one news story in two different outlets and note one difference between them.",
+      "zh_tw": "選一則新聞，比較兩家媒體的報導，記下一個不同之處。"
     }
   },
   {
@@ -819,9 +819,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-24",
     "practice": {
-      "ja": "今日中に、抽象語を具体的な条件へ分解する。",
-      "en": "Today, break down abstract terms into concrete conditions. When terms like \"culture\" or \"psychological safety\" arise in meetings, re-examine who, in which process, and what disadvantages they may face. Translating abstract terms into evaluation, placement, deadlines, and authority reveals actionable issues.",
-      "zh_tw": "今天就將抽象詞彙具體化。在會議中提到「風土」「心理安全性」等詞彙時，應重新詢問誰在何種過程中會受到何種不利影響。"
+      "ja": "「風土」「意識」のような曖昧な言葉を一つ選び、誰が何をすることかに言い換える。",
+      "en": "Take one vague word such as \"culture\" or \"mindset\" and rewrite it as who does what.",
+      "zh_tw": "選一個「風氣」「意識」之類的模糊詞，改寫成「誰做什麼」。"
     }
   },
   {
@@ -879,9 +879,9 @@
     "reprint_reason": "",
     "published_date": "2014-07-03",
     "practice": {
-      "ja": "今日中に、原因の後に目的を問う。",
-      "en": "Today, ask about purpose after identifying causes. When a problem arises, don’t just stop at \"why did I fail?\" but also ask, \"what state do I want to achieve next?\" By concretizing future goals, you can shift your focus from regret and blame to actionable challenges.",
-      "zh_tw": "今天就在原因之後詢問目的。當問題發生時，不要僅停留在「為什麼失敗了」的思考上，而是重新詢問「接下來想實現什麼狀態」。"
+      "ja": "誰かの結果ではなく、工夫や努力を一つ見つけて本人に伝える。",
+      "en": "Notice one effort someone made, not the result, and tell them about it.",
+      "zh_tw": "找出某人付出的一個努力或巧思，而不是成果，並告訴對方。"
     }
   },
   {
@@ -936,9 +936,9 @@
     "reprint_reason": "",
     "published_date": "2026-08-05",
     "practice": {
-      "ja": "今日中に、目標の完成図を一文で書く。重要な仕事や人生上の課題について、最終的にどの状態を実現したいのかを明文化する。",
-      "en": "Write a one-sentence vision of your goals. For important tasks or life challenges, articulate the ultimate state you wish to achieve.",
-      "zh_tw": "今天就用一句話寫下目標的完成圖。對於重要的工作或人生課題，明確表達最終希望實現的狀態。"
+      "ja": "進めていることを一つ選び、「こうなったらやめる」という条件を一文で書く。",
+      "en": "Choose one thing you are working on and write one sentence on when you would stop.",
+      "zh_tw": "選一件正在進行的事，用一句話寫下「到什麼情況就停止」。"
     }
   },
   {
@@ -994,9 +994,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-27",
     "practice": {
-      "ja": "今日中に、成功要因を複数に分解する。",
-      "en": "Today, break down success factors into multiple components. Avoid attributing achievements solely to the leader's talent; instead, list out factors such as personnel, collaborators, funding, tools, systems, timing, and chance.",
-      "zh_tw": "今天就將成功因素細分。不將成果歸因於領導者的才能，而是列出人力、合作夥伴、資金、工具、制度、時機和偶然性。"
+      "ja": "昔の同じ出来事について家族か友人に聞き、自分の記憶との違いを一つ書く。",
+      "en": "Ask a relative or friend about an event you share and note one way your memories differ.",
+      "zh_tw": "向家人或朋友問起一件共同的往事，寫下一個和自己記憶不同之處。"
     }
   },
   {
@@ -1053,9 +1053,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-29",
     "practice": {
-      "ja": "今日中に、作ってくれた人へ具体的な感想を返す。「おいしい」だけでなく、好きな味や香り、また食べたい点を言葉にする。",
-      "en": "Today, provide specific feedback to the person who cooked for you. Instead of just saying \"delicious,\" express your favorite flavors, aromas, or what you'd like to eat again. Even brief feedback serves as a testament to the effort and care put into the cooking.",
-      "zh_tw": "今天就向製作人回饋具體的感想。不僅僅是「好吃」，還要表達喜歡的味道、香氣以及想再吃的地方。"
+      "ja": "「また今度」と言ったままの相手に、候補の日を一つ入れて連絡する。",
+      "en": "Message someone you told \"let's meet sometime\" and suggest one actual date.",
+      "zh_tw": "聯絡一位你說過「下次再約」的人，提出一個具體日期。"
     }
   },
   {
@@ -1111,9 +1111,9 @@
     "reprint_reason": "",
     "published_date": "2026-06-23",
     "practice": {
-      "ja": "今日中に、成果をチーム単位で再計算する。個人売上だけでなく、離職、欠勤、手戻り、育成停滞、情報共有への影響も確認する。",
-      "en": "Today, recalculate results at the team level. Check not only individual sales but also the impacts on turnover, absenteeism, rework, stagnation in training, and information sharing.",
-      "zh_tw": "今天就以團隊為單位重新計算成果。不僅要考慮個人銷售，還要確認離職、缺勤、返工、培訓停滯和信息共享的影響。"
+      "ja": "人の話をさえぎった場面を一つ思い出し、その人に「続きを聞かせて」と伝える。",
+      "en": "Recall one time you cut someone off and ask that person to finish what they were saying.",
+      "zh_tw": "想起一次打斷別人說話的情形，對那個人說「請把後續告訴我」。"
     }
   },
   {
@@ -1171,9 +1171,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-18",
     "practice": {
-      "ja": "今日中に、小さく実用的な題材から始める。",
-      "en": "Start with small, practical topics. Focus on tools you need or small improvements you've long neglected, completing them with AI.",
-      "zh_tw": "今天就從小而實用的題材開始。應該與AI一起完成自己所需的工具或長期被忽視的小規模改進。"
+      "ja": "AIの「できました」を一つ選び、自分の手で実際に動かすか調べて確かめる。",
+      "en": "Take one answer an AI said was done and check it yourself by running it or looking it up.",
+      "zh_tw": "選一個AI說「完成了」的結果，親自執行或查證是否正確。"
     }
   },
   {
@@ -1230,9 +1230,9 @@
     "reprint_reason": "",
     "published_date": "2026-07-03",
     "practice": {
-      "ja": "今日中に、他者の評価を、事実と解釈に分ける。",
-      "en": "Today, separate others' evaluations into facts and interpretations. When receiving hurtful words, it helps to write down verifiable facts, the other person's interpretations, presumed intentions, and your own emotions separately.",
-      "zh_tw": "今天就將他人的評價分為事實和解釋。當受到傷害的話語時，應將可確認的事實、對方的解釋、推測的意圖和自己的情感分開寫出。"
+      "ja": "言われて傷ついた言葉を一つ、「事実」と「相手の解釈」に分けて書く。",
+      "en": "Take one remark that hurt you and split it into facts and the other person's opinion.",
+      "zh_tw": "選一句曾讓你受傷的話，分成「事實」和「對方的解讀」寫下來。"
     }
   },
   {
@@ -1289,9 +1289,9 @@
     "reprint_reason": "",
     "published_date": "2024-04-17",
     "practice": {
-      "ja": "今日中に、リレーションシップ・バンキングを実践する。",
-      "en": "Today, practice relationship banking. Management should be based on trust with customers, emphasizing long-term social credibility over short-term profits.",
-      "zh_tw": "今天就實踐關係銀行。以顧客信任為基礎進行經營，重視長期的社會信用而非短期利益。"
+      "ja": "身近な会社を一つ選び、決算の資料で売上と利益の増減だけを見る。",
+      "en": "Pick one familiar company and check in its financial report whether sales and profit rose or fell.",
+      "zh_tw": "選一家熟悉的公司，從財報中只看營收和獲利的增減。"
     }
   },
   {
@@ -1349,9 +1349,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-25",
     "practice": {
-      "ja": "今日中に、自分の嗜好の社会的背景を省察する。",
-      "en": "Today, reflect on the social background of your preferences. By questioning what you feel \"likes\" and recognizing the social conditions and cultural capital behind them, you can lead a more conscious life.",
-      "zh_tw": "今天就反思自己的嗜好的社會背景。重新思考自己所「喜歡」的事物，意識到其背後的社會條件和文化資本，能夠使生活更加自覺。"
+      "ja": "好きな音楽か食べ物を一つ選び、誰の影響で好きになったかをたどって書く。",
+      "en": "Choose one song or food you love and trace who or what led you to like it.",
+      "zh_tw": "選一首喜歡的音樂或一種食物，寫下是受誰影響而喜歡上的。"
     }
   },
   {
@@ -1410,9 +1410,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-28",
     "practice": {
-      "ja": "今日中に、データ利用の透明性を求める。",
-      "en": "Today, demanding transparency in data use. Given the reality that metadata can become a weapon of surveillance, it is crucial to hold corporations and governments accountable for explaining their data collection and usage.",
-      "zh_tw": "今天就要求數據使用的透明性。鑑於元數據成為監視武器的現實，要求企業和政府對數據收集和使用負責至關重要。"
+      "ja": "スマホで位置情報の履歴を開き、残すか消すかを決める。",
+      "en": "Open the location history on your phone and decide whether to keep it or delete it.",
+      "zh_tw": "打開手機的定位紀錄，決定保留還是刪除。"
     }
   },
   {
@@ -1471,9 +1471,9 @@
     "reprint_reason": "",
     "published_date": "2025-07-08",
     "practice": {
-      "ja": "今日中に、こだわりを手放して自由になる。完璧さや過去の栄光への執着が心を縛る。",
-      "en": "Today, let go of attachments to become free. Obsession with perfection or past glories can bind the heart.",
-      "zh_tw": "今天就放下執著以獲得自由。對完美或過去榮耀的執著會束縛心靈。"
+      "ja": "昔住んでいた街か、よく通った街を一つ選び、覚えている店や景色を三つ書く。",
+      "en": "Choose a town you once lived in or often visited and write down three shops or views you remember.",
+      "zh_tw": "選一個以前住過或常去的地方，寫下記得的三家店或三處風景。"
     }
   },
   {
@@ -1531,9 +1531,9 @@
     "reprint_reason": "title:文庫",
     "published_date": "2026-06-05",
     "practice": {
-      "ja": "今日中に、手作業の時間を取り戻す。",
-      "en": "Today, reclaim time for manual tasks. Incorporating analog activities like writing in a notebook or organizing materials into your digital life can deepen your thoughts and enhance emotional engagement.",
-      "zh_tw": "今天就重拾手動的時間。在數位化的生活中，融入手寫日記、整理等類比行為，能夠帶來思考的深度與情感的真實感。"
+      "ja": "とっさに返事をしたくなったら、15秒待ってから口を開くか送信する。",
+      "en": "When you feel the urge to reply at once, wait 15 seconds before you speak or send.",
+      "zh_tw": "想立刻回應時，先等15秒再開口或送出。"
     }
   },
   {
@@ -1589,9 +1589,9 @@
     "reprint_reason": "",
     "published_date": "2025-10-29",
     "practice": {
-      "ja": "今日中に、「防御力」となる基盤を整える。",
-      "en": "Today, establish a strong foundation for defense. Learning from the lessons of defeat due to lack of strongholds, it is crucial for organizations and individuals to solidify their foundations in terms of resources, personnel, and systems.",
-      "zh_tw": "今天就建立「防禦力」的基礎。從缺乏據點的失敗中吸取教訓，組織與個人應固守資金、人力、制度等基礎。"
+      "ja": "家族の中で受け継がれている物か言葉を一つ、次の世代に向けて書き残す。",
+      "en": "Write down one object or saying passed down in your family, for the next generation.",
+      "zh_tw": "把家中代代相傳的一件物品或一句話，寫下來留給下一代。"
     }
   },
   {
@@ -1649,9 +1649,9 @@
     "reprint_reason": "",
     "published_date": "2025-02-06",
     "practice": {
-      "ja": "今日中に、制度に依存せず、自らの倫理で判断する。",
-      "en": "Today, make ethical judgments independently of institutions. It is necessary to confront the reality that institutions do not necessarily guarantee justice and to cultivate individual ethical sensitivity.",
-      "zh_tw": "今天就不依賴制度，自行以倫理做判斷。直視制度不一定保證正義的現實，並磨練個人的倫理敏感性是必要的。"
+      "ja": "困ったときに相談できる公的な窓口を一つ調べ、電話番号を保存する。",
+      "en": "Look up one public helpline or support office and save its number in your phone.",
+      "zh_tw": "查一個遇到困難時能求助的公家單位，把電話存進手機。"
     }
   },
   {
@@ -1712,9 +1712,9 @@
     "reprint_reason": "",
     "published_date": "2019-08-23",
     "practice": {
-      "ja": "今日中に、希望を行動に変える。理想を掲げるだけでなく、日々の小さな行動で希望を形にする。",
-      "en": "Today, transform hope into action. Rather than just setting ideals, shape hope through small daily actions.",
-      "zh_tw": "今天就將希望轉化為行動。不僅僅是提出理想，還要在日常的小行動中具體化希望。"
+      "ja": "「なりたい自分」を職業名を使わずに一文で書く。",
+      "en": "Describe who you want to become in one sentence, without naming a job.",
+      "zh_tw": "用一句話寫下「想成為的自己」，不要使用職業名稱。"
     }
   },
   {
@@ -1772,9 +1772,9 @@
     "reprint_reason": "",
     "published_date": "2022-06-17",
     "practice": {
-      "ja": "今日中に、学びを日常の中心に置く。ナポレオンのように、環境を超えるための武器として知識を活用する。",
-      "en": "Today, make learning the center of daily life. Like Napoleon, utilize knowledge as a weapon to transcend your environment.",
-      "zh_tw": "今天就將學習置於日常生活的中心。像拿破崙一樣，利用知識作為超越環境的武器。"
+      "ja": "今の自分の武器になる知識を一つ決め、その本か記事を15分読む。",
+      "en": "Decide on one area of knowledge that would strengthen you and read about it for 15 minutes.",
+      "zh_tw": "決定一項能成為自己武器的知識，花15分鐘閱讀相關書籍或文章。"
     }
   },
   {
@@ -1832,9 +1832,9 @@
     "reprint_reason": "title:文庫",
     "published_date": "2026-04-25",
     "practice": {
-      "ja": "今日中に、恐怖を受け入れ、行動する。不安や恐れを否定せず、それを行動のエネルギーに変える。",
-      "en": "Today, accept fear and take action. Do not deny anxiety or fear; instead, transform it into energy for action.",
-      "zh_tw": "今天就接受恐懼並付諸行動。不否定不安和恐懼，而是將其轉化為行動的能量。"
+      "ja": "怖くて避けていることを一つ書き、いちばん小さな一手を今日試す。",
+      "en": "Write down one thing you avoid out of fear and try the smallest possible step.",
+      "zh_tw": "寫下一件因害怕而逃避的事，今天試著踏出最小的一步。"
     }
   },
   {
@@ -1953,9 +1953,9 @@
     "reprint_reason": "",
     "published_date": "2024-06-25",
     "practice": {
-      "ja": "今日中に、自分の言葉で語る。他人の価値観や流行語に頼らず、自分の感情や経験を自分の言葉で表現する。",
-      "en": "Today, speak in your own words. Instead of relying on others' values or trendy phrases, express your feelings and experiences in your own words.",
-      "zh_tw": "今天就用自己的語言表達。不依賴他人的價值觀或流行語，將自己的情感與經驗用自己的語言表達。"
+      "ja": "今日の自分の体に起きていることを、飾らない言葉で三行の詩にする。",
+      "en": "Write a three-line poem in plain words about what your body is doing today.",
+      "zh_tw": "用樸實的話，把今天身體的狀態寫成三行詩。"
     }
   },
   {
@@ -2012,9 +2012,9 @@
     "reprint_reason": "desc:単行本 2020年",
     "published_date": "2025-02-05",
     "practice": {
-      "ja": "今日中に、異分野の視点を積極的に取り入れる。組織の硬直を打破するには、あえて「門外漢」を登用する勇気が必要である。",
-      "en": "Today, actively incorporate perspectives from different fields. To break organizational rigidity, it takes courage to appoint \"outsiders.\" Insights from different industries can bring in fresh ideas.",
-      "zh_tw": "今天就積極引入異領域的視角。打破組織的僵化需要勇氣去任用「門外漢」。"
+      "ja": "自分の仕事や趣味とは無縁の分野の記事を一つ読み、使えそうな工夫を一つ書く。",
+      "en": "Read one article from a field unrelated to yours and note one idea you could borrow.",
+      "zh_tw": "讀一篇與自己工作或興趣無關領域的文章，記下一個可借用的巧思。"
     }
   },
   {
@@ -2072,9 +2072,9 @@
     "reprint_reason": "",
     "published_date": "2024-10-25",
     "practice": {
-      "ja": "今日中に、世間体より自分の幸福を優先する。他人の目を気にして生きることは、自己犠牲の連鎖を生む。",
-      "en": "Today, prioritize your happiness over social appearances. Living with concern for others' opinions creates a cycle of self-sacrifice.",
-      "zh_tw": "今天就優先考慮自己的幸福而非世俗觀念。在意他人目光的生活會產生自我犧牲的連鎖反應。"
+      "ja": "我慢している小さなことを一つ書き、やめるか伝えるかを決める。",
+      "en": "Write down one small thing you put up with and decide to stop it or speak up.",
+      "zh_tw": "寫下一件一直忍耐的小事，決定要停止還是說出來。"
     }
   },
   {
@@ -2132,9 +2132,9 @@
     "reprint_reason": "",
     "published_date": "2023-11-14",
     "practice": {
-      "ja": "今日中に、日常の小さな努力を認める。",
-      "en": "Today, acknowledge small daily efforts. By being aware of the \"slight effort,\" one can affirm daily life without self-blame. Continuing without forcing oneself is the first step toward gently accepting aging.",
-      "zh_tw": "今天就認可日常的小努力。意識到「稍微努力一下的感覺」，可以不責備自己地肯定每天的生活。"
+      "ja": "しばらく話していない年上の人に、電話か手紙で近況を一つ伝える。",
+      "en": "Call or write to an older person you have not spoken to in a while and share one bit of news.",
+      "zh_tw": "打電話或寫信給一位許久沒聯絡的長輩，分享一件近況。"
     }
   },
   {
@@ -2190,9 +2190,9 @@
     "reprint_reason": "",
     "published_date": "2023-09-15",
     "practice": {
-      "ja": "今日中に、「ありがとう」を積極的に伝える。感謝の言葉を惜しまず使うことで、他者との信頼が生まれる。",
-      "en": "Today, make a point of saying “thank you.” Being generous with your thanks helps build trust with others.",
-      "zh_tw": "今天就主動向別人說聲「謝謝」。不吝表達感謝，就能和他人建立信任。"
+      "ja": "今日の一食を誰かと食べ、「ありがとう」を一度、声に出して伝える。",
+      "en": "Share one meal with someone and say \"thank you\" out loud once.",
+      "zh_tw": "今天和別人一起吃一餐，並親口說一次「謝謝」。"
     }
   },
   {
@@ -2250,9 +2250,9 @@
     "reprint_reason": "desc:を改題",
     "published_date": "2023-01-25",
     "practice": {
-      "ja": "今日中に、自分の「拳」が吼える場所を見つける。",
-      "en": "Today, find a place where your \"fists\" can roar. Having a space to constructively express emotions and energy is the first step toward self-growth.",
-      "zh_tw": "今天就找到自己「拳頭」吼叫的地方。擁有一個能夠建設性地發揮情感與能量的場所，是自我成長的第一步。"
+      "ja": "腹の立つことを一つ思い浮かべ、こぶしを握って10秒、開いて10秒を3回くり返す。",
+      "en": "Think of something that angers you, then clench your fists for ten seconds and open them for ten, three times.",
+      "zh_tw": "想一件讓你生氣的事，握拳十秒、放開十秒，重複三次。"
     }
   },
   {
@@ -2310,9 +2310,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-06",
     "practice": {
-      "ja": "今日中に、SNSでの発信を戦略的に行う。発言が誤解や攻撃を招くリスクを前提に、発信の目的と範囲を明確にする。",
-      "en": "Today, strategically communicate on social media. Acknowledge the risks of misunderstanding or attack in your statements, and clarify your purpose and scope of communication.",
-      "zh_tw": "今天就在社交媒體上戰略性地發聲。在發言可能引發誤解或攻擊的風險下，明確發聲的目的與範圍。"
+      "ja": "自分の家だけの「当たり前」を一つ書き、ほかの人の家ではどうかを聞いてみる。",
+      "en": "Write down one thing that was normal only in your home, and ask someone how theirs was.",
+      "zh_tw": "寫下一件只在你家才算「理所當然」的事，問問別人家是怎麼樣的。"
     }
   },
   {
@@ -2369,9 +2369,9 @@
     "reprint_reason": "",
     "published_date": "2023-02-14",
     "practice": {
-      "ja": "今日中に、製造能力を重視した技術評価を行う。",
-      "en": "Today, conduct technology assessments that emphasize manufacturing capability. Evaluating not just design capabilities but also manufacturing equipment, materials, and process management is key to accurately assessing the competitiveness of companies and nations.",
-      "zh_tw": "今天就重視製造能力的技術評估。不僅要考量設計能力，還要全面評估製造設備、材料和流程管理的綜合技術力，這是正確評估企業和國家競爭力的關鍵。"
+      "ja": "使っているスマホかパソコンの中の半導体を一つ調べ、設計した会社と作った会社を書く。",
+      "en": "Look up the main chip in your phone or computer and note who designed it and who made it.",
+      "zh_tw": "查查手機或電腦的主要晶片，寫下設計和製造的公司。"
     }
   },
   {
@@ -2430,9 +2430,9 @@
     "reprint_reason": "",
     "published_date": "2022-05-20",
     "practice": {
-      "ja": "今日中に、最悪ケースを前提に思考する。災害や危機は平均的な確率ではなく、極端な事象として起こる。",
-      "en": "Today, think with worst-case scenarios in mind. Disasters and crises occur as extreme events rather than average probabilities.",
-      "zh_tw": "今天就以最壞情況為前提進行思考。災害或危機不是以平均概率發生，而是以極端事件的形式出現。"
+      "ja": "自分の住所をハザードマップで調べ、いちばん近い避難場所を確かめる。",
+      "en": "Look up your address on a hazard map and confirm the nearest evacuation site.",
+      "zh_tw": "用防災地圖查自己的住址，確認最近的避難場所。"
     }
   },
   {
@@ -2492,9 +2492,9 @@
     "reprint_reason": "",
     "published_date": "2024-04-19",
     "practice": {
-      "ja": "今日中に、少数者への言説の変化を観察する。差別は常に言葉から始まる。",
-      "en": "Today, observe changes in discourse regarding minorities. Discrimination always begins with language.",
-      "zh_tw": "今天就觀察對少數族群言論的變化。歧視始終從語言開始。"
+      "ja": "二択を迫る言葉を一つ見つけ、三つ目の選択肢を考えて書く。",
+      "en": "Find one slogan that offers only two choices and write a third.",
+      "zh_tw": "找一句逼人二選一的口號，想出第三個選項並寫下。"
     }
   },
   {
@@ -2552,9 +2552,9 @@
     "reprint_reason": "",
     "published_date": "2019-08-07",
     "practice": {
-      "ja": "今日中に、社会構造が思考を形づくることを理解する。",
-      "en": "Today, understand how social structures shape thought. Recognizing that your values and beliefs are products of your social environment deepens your understanding of others and enables dialogue that transcends conflict.",
-      "zh_tw": "今天就理解社會結構如何塑造思考。認識到自己的價值觀和信念是社會環境的產物，將深化對他人的理解，並使超越對立的對話成為可能。"
+      "ja": "「なぜ生きるのか」など大きな問いを一つ選び、今の答えを三行で書く。",
+      "en": "Choose one big question, such as why we live, and write your answer for now in three lines.",
+      "zh_tw": "選一個大問題，例如「為何而活」，用三行寫下現在的答案。"
     }
   },
   {
@@ -2611,9 +2611,9 @@
     "reprint_reason": "",
     "published_date": "2022-03-10",
     "practice": {
-      "ja": "今日中に、仕事を「タスク単位」で再定義する。自身の職務を細分化し、どの部分が自動化されやすいかを見極める。",
-      "en": "Today, redefine work in \"task units\". Break down your job into smaller tasks and identify which parts are more susceptible to automation.",
-      "zh_tw": "今天就將工作重新定義為「任務單位」。將自己的職務細分，辨識哪些部分容易自動化。"
+      "ja": "給料が出なくても続けたいことを一つ書き、今日15分やってみる。",
+      "en": "Write down one thing you would do even unpaid and spend 15 minutes on it.",
+      "zh_tw": "寫下一件沒有薪水也想做的事，今天做15分鐘。"
     }
   },
   {
@@ -2671,9 +2671,9 @@
     "reprint_reason": "",
     "published_date": "2019-07-25",
     "practice": {
-      "ja": "今日中に、エネルギー問題を歴史の文脈で捉える。",
-      "en": "Today, frame energy issues in historical context. Avoid judging current discussions solely based on short-term costs or efficiencies; referencing the impacts of past transitions can provide a more sustainable perspective.",
-      "zh_tw": "今天就在歷史背景中理解能源問題。不要僅僅根據短期成本或效率來評估當前的討論，而是參考過去轉型所帶來的影響，以獲得更可持續的視角。"
+      "ja": "電気料金の明細を開き、先月の使用量を前の年の同じ月と比べる。",
+      "en": "Open your electricity bill and compare last month's usage with the same month a year earlier.",
+      "zh_tw": "打開電費帳單，比較上個月與去年同月的用電量。"
     }
   },
   {
@@ -2731,9 +2731,9 @@
     "reprint_reason": "",
     "published_date": "2021-07-16",
     "practice": {
-      "ja": "今日中に、チーム知性を設計する。成果を個人に依存させず、分業と共有の仕組みを整える。",
-      "en": "Today, design team intelligence. Establish systems for division of labor and sharing that do not rely on individual contributions.",
-      "zh_tw": "今天就設計團隊智慧。不依賴個人成果，建立分工與共享的機制。"
+      "ja": "今日見る文章か数字の中から、くり返し出てくるものを一つ見つけて書き留める。",
+      "en": "Find one thing that keeps repeating in the text or numbers you see today and write it down.",
+      "zh_tw": "從今天看到的文字或數字中，找出一個反覆出現的規律並記下來。"
     }
   },
   {
@@ -2791,9 +2791,9 @@
     "reprint_reason": "",
     "published_date": "2020-09-18",
     "practice": {
-      "ja": "今日中に、補完型スキルを磨く。AIや自動化を「使う側」に立つために、創造性・対人能力・分析力を重点的に鍛える。",
-      "en": "Today, hone complementary skills. To position oneself as a user of AI and automation, focus on developing creativity, interpersonal skills, and analytical abilities—traits that are less likely to be replaced by machines.",
-      "zh_tw": "今天就磨練補充型技能。為了成為AI與自動化的「使用者」，重點鍛煉創造力、人際能力與分析能力。"
+      "ja": "自分の仕事を一つ選び、機械に「助けられる部分」と「置き換わる部分」に分ける。",
+      "en": "Take one of your tasks and mark which parts machines can assist and which they can replace.",
+      "zh_tw": "選一項自己的工作，分成「機器能協助」和「機器能取代」的部分。"
     }
   },
   {
@@ -2850,9 +2850,9 @@
     "reprint_reason": "title:合本版",
     "published_date": "2019-07-26",
     "practice": {
-      "ja": "今日中に、形式を活用して関係を強化する。",
-      "en": "Today, utilize formalities to strengthen relationships. Like kings who connected people through titles and rituals, formalizing roles, contracts, and regular meetings can institutionalize relationships.",
-      "zh_tw": "今天就利用形式強化關係。如同國王透過名義和儀式將人們聯繫在一起，應將職位、契約和定期會議形式化，制度化關係。"
+      "ja": "なくなると困る家や職場の決まりを一つ、他の人が見ても分かるように書き出す。",
+      "en": "Write down one unwritten rule of your home or workplace so that anyone could follow it.",
+      "zh_tw": "把家裡或職場一條不成文的規則寫下來，讓別人也看得懂。"
     }
   },
   {
@@ -2910,9 +2910,9 @@
     "reprint_reason": "",
     "published_date": "2026-04-20",
     "practice": {
-      "ja": "今日中に、試合の背後にある構造を読む。",
-      "en": "Today, read the structures behind the matches. By consciously tracking not just the outcomes and tactics but also the capital structures of clubs and their national backgrounds, one can gain a deeper understanding of soccer.",
-      "zh_tw": "今天就解讀比賽背後的結構。不僅關注勝敗與戰術，還要有意識地追蹤俱樂部的資本結構與國家背景，這樣能更深入理解足球。"
+      "ja": "応援するチームのユニフォームの広告主を一つ調べ、何の会社かを書く。",
+      "en": "Look up one sponsor on a team's uniform and write down what that company does.",
+      "zh_tw": "查一家球隊球衣上的贊助商，寫下它是做什麼的公司。"
     }
   },
   {
@@ -2970,9 +2970,9 @@
     "reprint_reason": "",
     "published_date": "2020-05-22",
     "practice": {
-      "ja": "今日中に、対話の目的を「説得」から「理解」へ転換する。",
-      "en": "Today, shift the purpose of dialogue from \"persuasion\" to \"understanding\". By adopting an attitude of understanding others' values and backgrounds, constructive discussions that transcend division become possible.",
-      "zh_tw": "今天就將對話的目的從「說服」轉變為「理解」。透過理解對方的價值觀與背景，能夠進行超越分裂的建設性討論。"
+      "ja": "「平均」を伝えるニュースを一つ選び、得をした人と損をした人を一組ずつ考えて書く。",
+      "en": "Take one news item that cites an average and write who likely gained and who lost.",
+      "zh_tw": "選一則提到「平均」的新聞，想想誰得利、誰受損，各寫一類。"
     }
   },
   {
@@ -3030,9 +3030,9 @@
     "reprint_reason": "title:合本版",
     "published_date": "2018-09-05",
     "practice": {
-      "ja": "今日中に、理想を掲げる前に現実を検証する。理想と現実の乖離が悲劇を生む。",
-      "en": "Today, examine reality before raising ideals. The gap between ideals and reality can lead to tragedy.",
-      "zh_tw": "今天就在提出理想之前檢驗現實。理想與現實的脫節會導致悲劇。"
+      "ja": "自分が正しいと思う主張を一つ選び、行き過ぎたら誰が困るかを書く。",
+      "en": "Take one cause you believe in and write who would be hurt if it went too far.",
+      "zh_tw": "選一個你認為正確的主張，寫下若做過頭誰會受苦。"
     }
   },
   {
@@ -3086,9 +3086,9 @@
     "updated_at": "2026-06-30T08:29:04.980314",
     "asin": "B08TWPSYTK",
     "practice": {
-      "ja": "今日中に、完璧を求めず、より良い選択を積み重ねる。不確実な状況では「最善の判断」を選び続けることが重要である。",
-      "en": "Today, focus on making better choices rather than seeking perfection. In uncertain situations, it is crucial to continue choosing the \"best judgment.\" This mindset can be applied not only in politics but also in everyday decision-making.",
-      "zh_tw": "今天就不求完美，積累更好的選擇。在不確定的情況下，持續選擇「最好的判斷」是重要的。"
+      "ja": "完璧な答えが出ないことを一つ選び、今より少し良くなる案を一つ実行する。",
+      "en": "Choose one problem with no perfect answer and carry out one thing that makes it a little better.",
+      "zh_tw": "選一個沒有完美解答的問題，實行一個能稍微改善的做法。"
     }
   },
   {
@@ -3146,9 +3146,9 @@
     "reprint_reason": "",
     "published_date": "2024-06-10",
     "practice": {
-      "ja": "今日中に、自分の欲望を定期的に点検する。",
-      "en": "Today, regularly inspect your desires. By becoming aware of \"what you seek when spending money,\" you can prevent wasteful spending driven by the need for approval or anxiety. Visualizing the structure of your desires is the first step to breaking the chain of dependency.",
-      "zh_tw": "今天就定期檢視自己的欲望。意識到「自己為何花錢」可以防止基於認可需求和不安的浪費。"
+      "ja": "今月の支払いから、なくても困らなかったものを一つ見つけて金額を書く。",
+      "en": "Find one thing you paid for this month but did not need, and write down the amount.",
+      "zh_tw": "從本月支出中找出一項其實不需要的，寫下金額。"
     }
   },
   {
@@ -3205,9 +3205,9 @@
     "reprint_reason": "",
     "published_date": "2018-08-23",
     "practice": {
-      "ja": "今日中に、逃避ではなく直視を選ぶ。問題から逃げることは一時的な安息を与えるが、根本的な解決にはならない。",
-      "en": "Choose to face reality instead of escape. Running away from problems may provide temporary relief, but it does not lead to fundamental solutions.",
-      "zh_tw": "今天就選擇直視而非逃避。逃避問題雖然能帶來短暫的安息，但無法根本解決。"
+      "ja": "先送りにしている気まずい用件を一つ選び、最初の連絡だけ済ませる。",
+      "en": "Choose one awkward matter you keep avoiding and make just the first contact.",
+      "zh_tw": "選一件一直逃避的尷尬事，先完成第一次聯絡。"
     }
   },
   {
@@ -3266,9 +3266,9 @@
     "reprint_reason": "",
     "published_date": "2024-11-16",
     "practice": {
-      "ja": "今日中に、感情に流されず理性を保つ訓練をする。",
-      "en": "Today, train to maintain reason without being led by emotions. The characters, dominated by love and anger, teach us that emotional outbursts can lead to tragedy.",
-      "zh_tw": "今天就訓練保持理性，不被情感左右。角色們在愛與憤怒中被支配的情景，教會我們情感的失控會帶來悲劇。"
+      "ja": "言いにくかった本音を一つ、相手を責めない言い方に直して書く。",
+      "en": "Write one honest feeling you have held back, worded so it does not blame anyone.",
+      "zh_tw": "把一句難以啟齒的真心話，改寫成不責怪對方的說法。"
     }
   },
   {
@@ -3325,9 +3325,9 @@
     "reprint_reason": "",
     "published_date": "2022-06-03",
     "practice": {
-      "ja": "今日中に、孤独を否定せず、肯定的に受け止める。孤独は欠陥ではなく、自己を見つめ直す契機である。",
-      "en": "Today, do not deny loneliness; embrace it positively. Loneliness is not a defect but an opportunity for self-reflection.",
-      "zh_tw": "今天就不否定孤獨，積極接受。孤獨不是缺陷，而是重新審視自我的契機。"
+      "ja": "捨てられずにいる物を一つ選び、そこに残る思い出を三行で書く。",
+      "en": "Pick one thing you cannot throw away and write three lines about the memory it holds.",
+      "zh_tw": "選一件捨不得丟的東西，用三行字寫下它承載的回憶。"
     }
   },
   {
@@ -3384,9 +3384,9 @@
     "reprint_reason": "",
     "published_date": "2015-09-15",
     "practice": {
-      "ja": "今日中に、「空気」に流されないために立ち止まる。",
-      "en": "Today, pause to resist the flow of \"atmosphere.\" Before forming opinions, take a moment to ask yourself why you think this. This habit can help distance you from peer pressure.",
-      "zh_tw": "今天就停下來以避免被「空氣」影響。在形成意見之前，先深呼吸，養成自問「為什麼這樣想」的習慣，從而與同調壓力保持距離。"
+      "ja": "すぐには役に立たない本か記事を一つ選び、面白かった点を一つ書く。",
+      "en": "Read something with no practical use and write down one thing you enjoyed.",
+      "zh_tw": "選一篇沒有實用性的文章或書來讀，寫下一個有趣的地方。"
     }
   },
   {
@@ -3445,9 +3445,9 @@
     "reprint_reason": "",
     "published_date": "2026-05-21",
     "practice": {
-      "ja": "今日中に、地域に「小さな共有空間」を設ける。",
-      "en": "Today, establish a \"little shared space\" in the community. By creating a shared space that everyone can participate in, like the \"little library\" in this book, we can alleviate isolation and foster community solidarity.",
-      "zh_tw": "今天就在社區設立「小型共享空間」。像本作中的「小型圖書館」一樣，創造一個人人可參與的共享空間，以減輕孤立感，培養社區的連帶感。"
+      "ja": "停電したつもりで、懐中電灯や電池のある場所を確かめ、実際に点けてみる。",
+      "en": "Pretend the power is out, find your flashlight and batteries, and check that the light works.",
+      "zh_tw": "假裝停電，找出手電筒和電池放在哪裡，實際打開試試看。"
     }
   },
   {
@@ -3504,9 +3504,9 @@
     "reprint_reason": "",
     "published_date": "2023-08-24",
     "practice": {
-      "ja": "今日中に、格差を「自然」とみなす言説を批判する。",
-      "en": "Today, critique discourses that view inequality as \"natural\". It is important to discern the ideologies behind words and policies that render inequality as unavoidable.",
-      "zh_tw": "今天就批判將不平等視為「自然」的言論。重要的是洞察將不平等視為不可避免的言辭與政策背後的意識形態。"
+      "ja": "「仕方がない」と思ってきた格差を一つ選び、どんな決まりが支えているかを調べる。",
+      "en": "Choose one inequality you took as natural and look up a rule or law that keeps it in place.",
+      "zh_tw": "選一個你以為「沒辦法」的不平等，查查是什麼制度在支撐它。"
     }
   },
   {
@@ -3562,9 +3562,9 @@
     "reprint_reason": "",
     "published_date": "2017-05-26",
     "practice": {
-      "ja": "今日中に、「対立回避」よりも「建設的対話」を奨励する。異論を封じる文化は衰退の温床となる。",
-      "en": "Today, encourage \"constructive dialogue\" over \"conflict avoidance\". A culture that stifles dissent becomes a breeding ground for decline.",
-      "zh_tw": "今天就鼓勵「建設性對話」而非「對立迴避」。壓制異議的文化是衰退的溫床。"
+      "ja": "波風を立てないために言わずにいる意見を一つ、根拠を添えて書く。",
+      "en": "Write one opinion you have kept to yourself to avoid friction, with a reason to back it up.",
+      "zh_tw": "寫下一個為了避免衝突而沒說出口的意見，並附上理由。"
     }
   },
   {
@@ -3620,9 +3620,9 @@
     "reprint_reason": "",
     "published_date": "2003-11-19",
     "practice": {
-      "ja": "今日中に、歴史を「構造変化」として読む。",
-      "en": "Today, read history as \"structural change\". By focusing on how social institutions and consciousness have changed, rather than being caught up in victories or heroic tales, one can better understand the roots of contemporary politics and society.",
-      "zh_tw": "今天就將歷史視為「結構變化」來閱讀。不要被勝負或英雄故事所困擾，關注社會制度和意識的變化，從而理解現代政治和社會的根源。"
+      "ja": "歴史上の英雄を一人選び、敵の側からはどう語られているかを調べる。",
+      "en": "Choose one national hero and look up how the other side tells the story.",
+      "zh_tw": "選一位歷史英雄，查查敵方是怎麼描述他的。"
     }
   },
   {
@@ -3677,9 +3677,9 @@
     "reprint_reason": "",
     "published_date": "2017-12-10",
     "practice": {
-      "ja": "今日中に、健康を最優先の投資対象にする。健康は時間と信用の源泉であり、経済的成功の基盤である。",
-      "en": "Today, prioritize health as the primary investment. Health is the source of time and credit, and the foundation of economic success.",
-      "zh_tw": "今天就將健康視為最優先的投資對象。健康是時間與信用的源泉，也是經濟成功的基礎。"
+      "ja": "欲しい物を一つ選び、三つの候補を並べて比べてから、買うかどうかを決める。",
+      "en": "Before buying one thing you want, compare three options and then decide.",
+      "zh_tw": "選一樣想買的東西，列出三個選項比較後再決定買不買。"
     }
   },
   {
@@ -3737,9 +3737,9 @@
     "reprint_reason": "",
     "published_date": "2021-06-15",
     "practice": {
-      "ja": "今日中に、糖質摂取量を1日120g以下に抑える。この明確な基準により、過度な制限を避けつつ安定した体重維持が可能になる。",
-      "en": "Today, limit carbohydrate intake to below 120g per day. This clear guideline allows for stable weight maintenance while avoiding excessive restrictions.",
-      "zh_tw": "今天就將糖質攝取量控制在每天120克以下。這一明確標準能夠在避免過度限制的同時，實現穩定的體重維持。"
+      "ja": "今日飲む甘い飲み物を一杯、水か無糖のお茶に替える。",
+      "en": "Swap one sweet drink today for water or unsweetened tea.",
+      "zh_tw": "今天把一杯含糖飲料換成水或無糖茶。"
     }
   },
   {
@@ -3797,9 +3797,9 @@
     "reprint_reason": "",
     "published_date": "2024-02-06",
     "practice": {
-      "ja": "今日中に、「作る時間」を味わう。スープを見つめるように、料理の過程そのものを楽しむ。",
-      "en": "Today, savor the \"time to cook\". Enjoy the process of cooking itself, just as you would gaze at soup.",
-      "zh_tw": "今天就品味「製作的時間」。像凝視湯品一樣，享受烹飪過程本身。"
+      "ja": "麺を一杯食べ、湯気、音、店や台所の様子を味の前に三つ書く。",
+      "en": "Have a bowl of noodles and, before the taste, note three things such as steam, sounds, or the room.",
+      "zh_tw": "吃一碗麵，在寫味道之前，先記下熱氣、聲音、環境等三件事。"
     }
   },
   {
@@ -3856,9 +3856,9 @@
     "reprint_reason": "",
     "published_date": "2018-07-11",
     "practice": {
-      "ja": "今日中に、労働の裏側に目を向ける。",
-      "en": "Today, look behind labor. Being aware of the labor conditions behind products and services and making ethical choices as consumers is the first step towards changing exploitative structures.",
-      "zh_tw": "今天就關注勞動的背後。意識到產品或服務背後的勞動環境，作為消費者做出倫理選擇，將是改變剝削結構的第一步。"
+      "ja": "家にある家電か車を一つ選び、どこで誰が作っているのかを調べる。",
+      "en": "Pick one appliance or car you own and look up where it was made and who builds it.",
+      "zh_tw": "選家中一件家電或車，查查在哪裡、由誰製造。"
     }
   },
   {
@@ -3916,9 +3916,9 @@
     "reprint_reason": "",
     "published_date": "2021-03-18",
     "practice": {
-      "ja": "今日中に、家事を「思索の時間」に変える。掃除や皿洗いの時間を、思考や創造のための静かな時間として意識的に使う。",
-      "en": "Today, transform housework into \"time for contemplation\". Consciously use the time spent on cleaning or washing dishes as quiet time for thought and creativity, focusing on deepening contemplation rather than efficiency.",
-      "zh_tw": "今天就將家事轉變為「思考的時間」。有意識地將清掃或洗碗的時間用作思考和創造的靜謐時光。"
+      "ja": "皿洗いか掃除をしながら浮かんだ考えを、終わったあとに一つ書き留める。",
+      "en": "Notice what crosses your mind while washing dishes or cleaning, and write one thought down after.",
+      "zh_tw": "洗碗或打掃時留意浮現的念頭，結束後記下一個。"
     }
   },
   {
@@ -3975,9 +3975,9 @@
     "reprint_reason": "",
     "published_date": "2020-12-08",
     "practice": {
-      "ja": "今日中に、飲酒欲求のピークを「先送り」でやりすごす。欲求の波は30分〜1時間で収まるため、その間を別の活動で埋める。",
-      "en": "Today, postpone the peak of cravings. Cravings typically subside within 30 minutes to an hour, so fill that time with other activities.",
-      "zh_tw": "今天就將飲酒欲望的高峰「延後」。欲望的波動在30分鐘到1小時內會平息，因此可以用其他活動來填補這段時間。"
+      "ja": "今週飲んだ酒の日と量を書き出す。飲まない人は、よく口にする飲み物で試す。",
+      "en": "Write down which days you drank alcohol this week and how much, or do so for another drink.",
+      "zh_tw": "寫下這週喝酒的日子和份量；不喝酒的人改記常喝的飲料。"
     }
   },
   {
@@ -4036,9 +4036,9 @@
     "reprint_reason": "",
     "published_date": "2019-11-19",
     "practice": {
-      "ja": "今日中に、酒場を「人間関係の教室」として味わう。居酒屋でのやり取りを観察し、他者との距離感を学ぶ。",
-      "en": "Today, experience bars as \"classrooms for human relationships\". Observe interactions in izakayas to learn about distance and connection with others.",
-      "zh_tw": "今天就將酒場視為「人際關係的教室」。觀察居酒屋中的互動，學習與他人的距離感。"
+      "ja": "今日の一杯を、お茶でも酒でもゆっくり飲み、味の感想を三行で書く。",
+      "en": "Drink one cup of anything slowly, tea or sake, and describe the taste in three lines.",
+      "zh_tw": "慢慢喝一杯飲料，茶或酒都可以，用三行字寫下味道的感想。"
     }
   },
   {
@@ -4093,9 +4093,9 @@
     "reprint_reason": "",
     "published_date": "2021-01-21",
     "practice": {
-      "ja": "今日中に、変化を恐れず、構造改革を進める。旧来の体制に固執することは衰退を意味する。",
-      "en": "Today, embrace change and promote structural reform. Clinging to outdated systems signifies decline.",
-      "zh_tw": "今天就勇於變化，推進結構改革。固守舊有體制意味著衰退。"
+      "ja": "預金かローンの金利を一つ確かめ、一年でいくらになるか計算する。",
+      "en": "Check the interest rate on one savings account or loan and work out the amount for a year.",
+      "zh_tw": "確認一筆存款或貸款的利率，算出一年的利息金額。"
     }
   },
   {
@@ -4151,9 +4151,9 @@
     "reprint_reason": "",
     "published_date": "2019-03-20",
     "practice": {
-      "ja": "今日中に、文化理解のツールを活用する。",
-      "en": "Today, utilize tools for cultural understanding. Use frameworks like Hofstede's six-dimensional model to systematically understand the background of others' behaviors and decision-making.",
-      "zh_tw": "今天就利用文化理解工具。使用霍夫斯泰德的六維模型等工具，系統性理解對方行為和決策的背景，從而預防誤解和衝突。"
+      "ja": "外国の人には不思議に見えそうな自分の習慣を一つ選び、理由を説明する文を書く。",
+      "en": "Pick one habit of yours that might puzzle a foreigner and write a short explanation of it.",
+      "zh_tw": "選一個外國人可能覺得奇怪的習慣，寫一段話說明原因。"
     }
   },
   {
@@ -4209,9 +4209,9 @@
     "reprint_reason": "",
     "published_date": "2020-12-17",
     "practice": {
-      "ja": "今日中に、歴史を「問題解決の素材」として読む。",
-      "en": "Today, read history as \"material for problem-solving\". Instead of memorizing past events, analyze them as case studies applicable to modern challenges.",
-      "zh_tw": "今天就將歷史視為「問題解決的素材」來閱讀。不僅僅是記憶過去事件，而是將其分析為可應用於現代課題的案例研究。"
+      "ja": "今の悩みに似た歴史上の出来事を一つ探し、当時の人がどう対処したかを調べる。",
+      "en": "Find one event in history that resembles your problem and see how people dealt with it.",
+      "zh_tw": "找一件與自己煩惱相似的歷史事件，查查當時的人如何應對。"
     }
   },
   {
@@ -4269,9 +4269,9 @@
     "reprint_reason": "",
     "published_date": "2018-08-30",
     "practice": {
-      "ja": "今日中に、自分を変えることから始める。相手の態度を責める前に、自分の言動を見直す。",
-      "en": "Start by changing yourself. Before blaming your partner's attitude, reflect on your own words and actions.",
-      "zh_tw": "今天就從改變自己開始。在責備對方的態度之前，先反思自己的言行。"
+      "ja": "誰かが話し始めたら、解決策を言う前に「聞いてほしい？意見がほしい？」とたずねる。",
+      "en": "When someone shares a problem, ask first, \"Do you want me to listen or give advice?\"",
+      "zh_tw": "有人向你訴說時，先問「想要我聽，還是給意見？」"
     }
   },
   {
@@ -4330,9 +4330,9 @@
     "reprint_reason": "",
     "published_date": "2024-05-17",
     "practice": {
-      "ja": "今日中に、感情に支配されず、理性を保つ訓練をする。愛や憎しみに翻弄されると判断を誤る。",
-      "en": "Today, train to maintain reason and not be governed by emotions. Being swayed by love or hatred can lead to poor judgments.",
-      "zh_tw": "今天就訓練保持理性，不被情感支配。在愛與恨的漩渦中容易做出錯誤的判斷。"
+      "ja": "誰かに強く引かれたか腹を立てた場面を一つ選び、見落としていた事実を一つ書く。",
+      "en": "Recall a time you were strongly drawn to or angry at someone, and write one fact you missed.",
+      "zh_tw": "想起一次被某人強烈吸引或激怒的經驗，寫下當時忽略的一個事實。"
     }
   },
   {
@@ -4389,9 +4389,9 @@
     "reprint_reason": "",
     "published_date": "2021-02-05",
     "practice": {
-      "ja": "今日中に、誠実を戦略とする。短期的な利益よりも、信頼を築くことを優先する。",
-      "en": "Today, make integrity your strategy. Prioritize building trust over short-term profits.",
-      "zh_tw": "今天就將誠實作為策略。優先建立信任，而非短期利益。"
+      "ja": "自分の楽しみに使うつもりだった小さな額を、誰かを喜ばせるために使う。",
+      "en": "Spend a small sum you meant for yourself on making someone else happy.",
+      "zh_tw": "把原本打算花在自己身上的一小筆錢，用來讓別人開心。"
     }
   },
   {
@@ -4448,9 +4448,9 @@
     "reprint_reason": "desc:文庫化",
     "published_date": "2011-11-25",
     "practice": {
-      "ja": "今日中に、社会問題を「幸福・自由・美徳」の三軸で分析する。",
-      "en": "Today, analyze social issues through the three axes of \"happiness, freedom, and virtue.\" By consciously organizing which ideals are prioritized, deeper understanding and dialogue can be achieved without being swayed by emotional opinions.",
-      "zh_tw": "今天就從「幸福、自由、美德」三個軸心分析社會問題。不被情感的贊成或反對所左右，有意識地整理出優先考量的理念，能夠促進更深刻的理解與對話。"
+      "ja": "気になるニュースを一つ選び、「幸福」「自由」「美徳」のどれを重んじた話かを考えて書く。",
+      "en": "Take one news story and write whether it puts welfare, freedom, or virtue first.",
+      "zh_tw": "選一則新聞，想想它最重視「幸福」「自由」還是「美德」，並寫下來。"
     }
   },
   {
@@ -4507,9 +4507,9 @@
     "reprint_reason": "",
     "published_date": "2024-06-19",
     "practice": {
-      "ja": "今日中に、日常のニュースに「においテスト」を適用する。",
-      "en": "Today, apply \"smell tests\" to daily news. Develop the habit of instinctively questioning, \"is it really that big?\" when looking at numbers and graphs. This will enhance your ability to spot misinformation and misuse of statistics.",
-      "zh_tw": "今天就將「嗅覺測試」應用於日常新聞。當看到數字或圖表時，養成直觀地懷疑「真的那麼大嗎？」的習慣。"
+      "ja": "一年に飲むコーヒーかお茶の杯数を、調べずに計算で見積もる。",
+      "en": "Estimate how many cups of coffee or tea you drink in a year, using only arithmetic.",
+      "zh_tw": "不查資料，估算自己一年喝幾杯咖啡或茶。"
     }
   },
   {
@@ -4566,9 +4566,9 @@
     "reprint_reason": "",
     "published_date": "2026-06-05",
     "practice": {
-      "ja": "今日中に、他者を「道具」として扱わない。麻奈の言葉が示すように、社会の冷淡さは日常の無関心から生まれる。",
-      "en": "Today, do not treat others as \"tools\". As mana's words indicate, the coldness of society arises from everyday indifference.",
-      "zh_tw": "今天就不將他人視為「工具」。麻奈的話語表明，社會的冷漠源於日常的漠不關心。"
+      "ja": "近所で見かける外国語の看板を一つ選び、何と書いてあるかを調べる。",
+      "en": "Find one sign in a foreign language near you and look up what it says.",
+      "zh_tw": "找一個附近的外語招牌，查查上面寫的是什麼。"
     }
   },
   {
@@ -4625,9 +4625,9 @@
     "reprint_reason": "",
     "published_date": "2023-08-04",
     "practice": {
-      "ja": "今日中に、異文化の思想を積極的に取り入れる。",
-      "en": "Today, actively incorporate ideas from different cultures. Like Nobunaga and Varignano, the attitude of learning from and merging knowledge of different civilizations can be a source of creative inspiration.",
-      "zh_tw": "今天就積極吸收異文化思想。像信長和瓦里尼亞諾一樣，學習並融合不同文明的智慧，將成為創造性發想的源泉。"
+      "ja": "自分の部屋か机を見回し、自分らしさを表している物を一つ選んで、その理由を書く。",
+      "en": "Look around your room or desk, choose one object that represents you, and write down why.",
+      "zh_tw": "環顧房間或書桌，選一件最能代表自己的物品，寫下理由。"
     }
   },
   {
@@ -4686,9 +4686,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-06",
     "practice": {
-      "ja": "今日中に、感情の裏にある虚栄を見抜く。自尊心や体面が判断を歪めることがある。",
-      "en": "Today, discern the vanity behind emotions. Self-esteem and appearances can distort judgment.",
-      "zh_tw": "今天就洞察情感背後的虛榮。自尊心或面子有時會扭曲判斷。"
+      "ja": "見栄で続けていることを一つ書き、やめたら何が楽になるかを添える。",
+      "en": "Write down one thing you keep up for appearances and what would get easier if you stopped.",
+      "zh_tw": "寫下一件為了面子而持續的事，以及停止後會輕鬆些什麼。"
     }
   },
   {
@@ -4743,9 +4743,9 @@
     "reprint_reason": "",
     "published_date": "2021-02-10",
     "practice": {
-      "ja": "今日中に、「思っていないこと」を言わない。日常の小さな場面で、自分の感情と発言を一致させる練習をする。",
-      "en": "Today, don't say \"what you don't mean\". Practice aligning your emotions with your words in small daily situations.",
-      "zh_tw": "今天就不說「不想說的話」。在日常小場景中，練習讓自己的情感與言語一致。"
+      "ja": "今の不安を天気にたとえて一言で書き、消そうとせずそのままにする。",
+      "en": "Describe your worry as a kind of weather in a few words, and leave it as it is.",
+      "zh_tw": "把現在的不安比喻成天氣，用一句話寫下來，不必急著消除。"
     }
   },
   {
@@ -4802,9 +4802,9 @@
     "reprint_reason": "",
     "published_date": "2019-09-06",
     "practice": {
-      "ja": "今日中に、老いを「第二の現役」として捉える。",
-      "en": "Today, view aging as \"second active duty\". By considering retirement not as a final destination but as the beginning of new social participation, the richness of life can change significantly.",
-      "zh_tw": "今天就將老化視為「第二次現役」。將退休視為新社會參與的開始，而非終點，能大幅改變人生的充實度。"
+      "ja": "長く続けてきたことで身に付いた技を一つ、後輩に教えるつもりで三つの手順に書く。",
+      "en": "Choose one skill you built over many years and write it as three steps for a beginner.",
+      "zh_tw": "選一項多年累積的本領，像教後輩一樣寫成三個步驟。"
     }
   },
   {
@@ -4862,9 +4862,9 @@
     "reprint_reason": "",
     "published_date": "2019-07-01",
     "practice": {
-      "ja": "今日中に、夫婦間の義務を減らし、「依頼と感謝」で回す。義務感ではなく、具体的な依頼と感謝の循環を意識する。",
-      "en": "Today, reduce obligations between spouses and operate on \"requests and gratitude\". Focus on a cycle of specific requests and gratitude rather than a sense of obligation.",
-      "zh_tw": "今天就減少夫妻間的義務，透過「請求與感謝」運行。不以義務感為主，而是意識到具體的請求和感謝的循環。"
+      "ja": "家族か同居人に頼み事を一つ具体的に伝え、済んだらお礼を言う。",
+      "en": "Ask someone at home for one specific thing, and thank them when it is done.",
+      "zh_tw": "向家人或室友具體拜託一件事，完成後說聲謝謝。"
     }
   },
   {
@@ -4921,9 +4921,9 @@
     "reprint_reason": "",
     "published_date": "2019-04-05",
     "practice": {
-      "ja": "今日中に、奨学金か働き方の記事を一つ読み、気になった点をメモする。",
-      "en": "Today, read one article about scholarships or ways of working, and jot down what catches your attention.",
-      "zh_tw": "今天就讀一篇關於獎學金或工作型態的文章，並記下自己在意的地方。"
+      "ja": "「自己責任」と言われがちな困り事を一つ選び、使える支援制度を一つ調べる。",
+      "en": "Choose one hardship people call \"your own fault\" and look up one support program for it.",
+      "zh_tw": "選一個常被說成「自己活該」的困境，查一項可用的援助制度。"
     }
   },
   {
@@ -4980,9 +4980,9 @@
     "reprint_reason": "",
     "published_date": "2018-07-10",
     "practice": {
-      "ja": "今日中に、他者の視線から自由になる訓練を行う。",
-      "en": "Today, practice freeing oneself from the gaze of others. Measuring oneself by internal standards rather than relying on the gaze of others is the first step towards mental freedom.",
-      "zh_tw": "今天就進行從他者視線中解放的訓練。不將自我評價寄託於他人的目光上，而是以內在標準來衡量自我，這是精神自由的第一步。"
+      "ja": "人の目を気にしてやめたことを一つ書き、誰も見ていなければどうするかを添える。",
+      "en": "Write one thing you gave up because of how others saw you, and what you would do unseen.",
+      "zh_tw": "寫下一件因在意他人眼光而放棄的事，以及若沒人看會怎麼做。"
     }
   },
   {
@@ -5037,9 +5037,9 @@
     "reprint_reason": "",
     "published_date": "2022-10-17",
     "practice": {
-      "ja": "今日中に、地域社会とのつながりを再構築する。",
-      "en": "Today, rebuild connections with local communities. Engaging in dialogue and collaboration within neighborhoods and regions can cultivate publicness and mutual understanding, serving as the first step to healing divisions.",
-      "zh_tw": "今天就重建與地方社會的連結。通過鄰里和社區的對話與合作，培養公共性和相互理解，這是治癒分裂的第一步。"
+      "ja": "支持しない政党か候補者の主張を一つ、本人の発信元で読み、要点を一行で書く。",
+      "en": "Read one position of a party you do not support at its own source and sum it up in one line.",
+      "zh_tw": "到你不支持的政黨或候選人的官方管道讀一項主張，用一行字整理重點。"
     }
   },
   {
@@ -5096,9 +5096,9 @@
     "reprint_reason": "",
     "published_date": "2023-03-08",
     "practice": {
-      "ja": "今日中に、小さな不正を見逃さない。",
-      "en": "Today, don't overlook small injustices. Maintaining a sensitivity to rationalizations like \"it's customary\" or \"it can't be helped\" can help break the chain of ethical corruption.",
-      "zh_tw": "今天就不忽視小的不正當行為。對於「因為慣例」或「無可奈何」的合理化保持懷疑的敏感度，能夠切斷倫理腐敗的連鎖反應。"
+      "ja": "昨日の速報を一つ選び、最新の記事と見比べて、変わった点を一つ書く。",
+      "en": "Pick one breaking story from yesterday, compare it with the latest report, and note one change.",
+      "zh_tw": "選一則昨天的快訊，和最新報導比較，寫下一個改變之處。"
     }
   },
   {
@@ -5155,9 +5155,9 @@
     "reprint_reason": "",
     "published_date": "2019-06-19",
     "practice": {
-      "ja": "今日中に、高齢者が暮らしやすい都市構造を支援する。",
-      "en": "Today, support urban structures that are friendly to the elderly. Promote residential guidance to city centers and develop living spaces that can be completed within walking distance, fostering interest in rebuilding community ties.",
-      "zh_tw": "今天就支持高齡者友好的城市結構。引導居住於中心市區，整備步行範圍內的生活圈，關注地方社區的重建。"
+      "ja": "車を使えなくなったつもりで、家から店と病院まで歩く道を地図で確かめる。",
+      "en": "Imagine you can no longer drive, and check on a map how you would reach a shop and a doctor.",
+      "zh_tw": "假設不能再開車，用地圖確認從家裡到商店和診所的路線。"
     }
   },
   {
@@ -5215,9 +5215,9 @@
     "reprint_reason": "",
     "published_date": "2024-02-25",
     "practice": {
-      "ja": "今日中に、芸能文化を通じた社会意識の変化を追う。",
-      "en": "Today, trace changes in social consciousness through performing arts culture. Following the evolution of Yoshitsune's image in Noh, Kyougen, and Edo literature can help understand how the connection between beauty and sex permeated society.",
-      "zh_tw": "今天就追溯藝能文化中的社會意識變遷。通過追溯能劇、幸若舞及江戶文學中義經形象的變遷，理解美與性如何滲透社會。"
+      "ja": "好きな物語の主人公を一人選び、性別を入れ替えて筋書きを三行で書く。",
+      "en": "Take the hero of a story you like, change their gender, and retell the plot in three lines.",
+      "zh_tw": "選一個喜歡的故事主角，換成另一個性別，用三行字重寫情節。"
     }
   },
   {
@@ -5272,9 +5272,9 @@
     "reprint_reason": "",
     "published_date": "2019-03-29",
     "practice": {
-      "ja": "今日中に、社会的共通資本を守る行動をとる。",
-      "en": "Today, take action to protect social common capital. Recognize areas such as education, healthcare, and the environment as \"shared assets\" and strive to ensure that individual actions and corporate activities do not undermine them.",
-      "zh_tw": "今天就採取保護社會共同資本的行動。將教育、醫療、環境等領域視為「共享財產」，努力使個人行為和企業活動不損害這些資源。"
+      "ja": "なくなったら困る公共の施設を一つ選び、誰がどう支えているかを調べる。",
+      "en": "Choose one public facility you would miss and look up who runs it and how it is funded.",
+      "zh_tw": "選一個消失了會很困擾的公共設施，查查由誰、如何維持。"
     }
   },
   {
@@ -5333,9 +5333,9 @@
     "reprint_reason": "",
     "published_date": "2019-12-12",
     "practice": {
-      "ja": "今日中に、小さな努力を積み重ねる。日々の小さな挑戦や忍耐を大切にしよう。",
-      "en": "Today, accumulate small efforts. Value daily small challenges and patience.",
-      "zh_tw": "今天就積累小小的努力。重視日常的小挑戰與耐心。"
+      "ja": "家族か友人のために、頼まれていない用事を一つ片づける。",
+      "en": "Do one chore for family or a friend without being asked.",
+      "zh_tw": "主動替家人或朋友做好一件沒被拜託的事。"
     }
   },
   {
@@ -5394,9 +5394,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-06",
     "practice": {
-      "ja": "今日中に、責任を引き受ける決断を恐れない。未熟であっても自ら行動することが、真の成長を生む。",
-      "en": "Today, do not fear the decision to take responsibility. Acting independently, even in immaturity, fosters true growth.",
-      "zh_tw": "今天就不畏懼承擔責任的決定。即使不成熟，自行行動也能帶來真正的成長。"
+      "ja": "人に任せきりにしていることを一つ選び、自分で決めて一つ動かす。",
+      "en": "Choose one matter you leave to others, make the decision yourself, and act on it.",
+      "zh_tw": "選一件一直交給別人的事，自己做決定並付諸行動。"
     }
   },
   {
@@ -5453,9 +5453,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-19",
     "practice": {
-      "ja": "今日中に、財務省発の「借金大国」論を検証する。",
-      "en": "Today, examine the \"debt-ridden nation\" narrative from the Ministry of Finance. It is crucial to verify both the assets and liabilities of the government and not be swayed by manipulated numerical impressions.",
-      "zh_tw": "今天就檢驗財務省的「借錢大國」論。確認政府的資產與負債兩方面，避免被數字的印象操作所迷惑。"
+      "ja": "直近のレシートを一枚出し、払った消費税の額を確かめる。",
+      "en": "Take out a recent receipt and check how much sales tax you paid.",
+      "zh_tw": "拿出一張最近的收據，確認自己付了多少消費稅。"
     }
   },
   {
@@ -5512,9 +5512,9 @@
     "reprint_reason": "",
     "published_date": "2021-07-12",
     "practice": {
-      "ja": "今日中に、意識的な努力をやめ、身体の衝動に従う。目的や効率を優先せず、身体が自然に動き出す瞬間を信頼する。",
-      "en": "Today, stop conscious effort and follow bodily impulses. Trust the moments when your body moves naturally, without prioritizing purpose or efficiency.",
-      "zh_tw": "今天就停止有意識的努力，遵循身體的衝動。不優先考慮目的或效率，相信身體自然動作的瞬間。"
+      "ja": "予定を一つわざと空け、目的を決めずに20分ぶらぶら歩く。",
+      "en": "Leave one slot empty on purpose and wander for 20 minutes with no destination.",
+      "zh_tw": "刻意空出一段時間，沒有目的地閒晃20分鐘。"
     }
   },
   {
@@ -5570,9 +5570,9 @@
     "reprint_reason": "",
     "published_date": "2023-11-15",
     "practice": {
-      "ja": "今日中に、社員への投資を再開する。教育・スキル開発への投資を「コスト」ではなく「未来への資本」として捉え直す。",
-      "en": "Today, resume investment in employees. Reframe investments in education and skill development as \"capital for the future\" rather than \"costs.\" This will enhance employees' sense of self-efficacy and revive organizational creativity.",
-      "zh_tw": "今天就重新開始對員工的投資。將教育和技能開發的投資視為「未來的資本」，而非「成本」。"
+      "ja": "なくても困らなそうな作業を一つ選び、今日だけやめて何が起きるか見る。",
+      "en": "Choose one task that may not matter, skip it today, and see what happens.",
+      "zh_tw": "選一件似乎可有可無的工作，今天先不做，看看會發生什麼。"
     }
   },
   {
@@ -5686,9 +5686,9 @@
     "reprint_reason": "",
     "published_date": "2024-02-09",
     "practice": {
-      "ja": "今日中に、信念を言語化し、行動に落とし込む。",
-      "en": "Today, articulate your beliefs and translate them into action. Clearly expressing your values in words helps maintain your judgment axis even in difficult situations.",
-      "zh_tw": "今天就明確信念並付諸行動。清楚地用語言表達自己所信仰的價值，能在困難情況下保持判斷的軸心。"
+      "ja": "譲れない信念を一文で書き、今日それに沿って行動した場面を一つ記録する。",
+      "en": "Write one belief you will not give up and record one moment today when you acted on it.",
+      "zh_tw": "用一句話寫下不能退讓的信念，記錄今天依它行動的一個時刻。"
     }
   },
   {
@@ -5743,9 +5743,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-10",
     "practice": {
-      "ja": "今日中に、毎日「たね」を記録し、1日1ブロックを積み上げる。思考の断片を逃さず記録し、日々の積み重ねで体系化する。",
-      "en": "Today, record \"seeds\" daily and build one block each day. Capture fragments of thought without missing them, systematizing them through daily accumulation.",
-      "zh_tw": "今天就每天記錄「種子」，積累一個區塊。不放過思考的片段，通過日常的積累進行系統化。"
+      "ja": "書きかけか、書こうと思っている文章を開き、5分だけ書き進める。",
+      "en": "Open something you have been meaning to write and add to it for five minutes.",
+      "zh_tw": "打開一篇想寫或寫到一半的文章，先往下寫五分鐘。"
     }
   },
   {
@@ -5797,9 +5797,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-29",
     "practice": {
-      "ja": "今日中に、発達特性への理解を深める。家庭や職場で出会う多様な人々の背景を知る努力をする。",
-      "en": "Today, deepen understanding of developmental traits. Make an effort to learn about the backgrounds of diverse individuals encountered in family and workplace settings.",
-      "zh_tw": "今天就深化對發展特性的理解。努力了解在家庭或職場中遇到的多樣人群的背景。"
+      "ja": "身近な人と話すとき、言葉ではなく表情の変化を一つ見つけてメモする。",
+      "en": "While talking with someone close, notice one change in their expression and note it later.",
+      "zh_tw": "和身邊的人說話時，留意一個表情變化，事後記下來。"
     }
   },
   {
@@ -5855,9 +5855,9 @@
     "reprint_reason": "",
     "published_date": "2020-10-14",
     "practice": {
-      "ja": "今日中に、チケット管理と朝会・夕会を導入する。タスクを共有し、チーム全体で進捗を把握する仕組みを整える。",
-      "en": "Today, implement ticket management and daily stand-ups. Establish a system for sharing tasks and tracking progress as a team.",
-      "zh_tw": "今天就導入票證管理與晨會、夕會。整理共享任務的機制，讓整個團隊能夠掌握進度。"
+      "ja": "今日の用事を紙片に一つずつ書き、「これから」「進行中」「完了」に分けて並べる。",
+      "en": "Write each of today's tasks on its own slip of paper and sort them into To Do, Doing, and Done.",
+      "zh_tw": "把今天的事一件件寫在紙條上，分成「待辦」「進行中」「完成」排好。"
     }
   },
   {
@@ -5914,9 +5914,9 @@
     "reprint_reason": "",
     "published_date": "2021-10-07",
     "practice": {
-      "ja": "今日中に、地道な努力を軽視しない。効率や即時性を求める風潮の中で、誠実な積み重ねが信頼と真実を生む。",
-      "en": "Today, do not underestimate steady efforts. In a culture that seeks efficiency and immediacy, sincere accumulation fosters trust and truth.",
-      "zh_tw": "今天就不輕視踏實的努力。在追求效率與即時性的風潮中，誠實的積累能產生信任與真相。"
+      "ja": "投稿か送信の前に文を一度声に出して読み、本人に面と向かって言えるか確かめる。",
+      "en": "Before you post or send something, read it aloud and ask if you could say it face to face.",
+      "zh_tw": "發文或傳訊息前先唸出來，想想能不能當面對本人說。"
     }
   },
   {
@@ -6031,9 +6031,9 @@
     "reprint_reason": "",
     "published_date": "2018-03-13",
     "practice": {
-      "ja": "今日中に、毎日の会話を「１分で話す」訓練に変える。",
-      "en": "Today, transform daily conversations into \"one-minute speaking\" training. By making it a habit to summarize daily reports and casual chats in one minute, one naturally develops conclusion-first thinking.",
-      "zh_tw": "今天就將每日對話轉變為「１分鐘內表達」的訓練。養成在日常報告或閒聊中將內容壓縮到1分鐘的習慣，自然能培養結論優先的思維。"
+      "ja": "今日伝えたいことを一つ、「結論・理由・例」の順で1分にまとめて声に出す。",
+      "en": "Say one thing you need to tell someone in a minute: conclusion, reason, example.",
+      "zh_tw": "把今天想說的一件事，依「結論、理由、例子」在一分鐘內說出來。"
     }
   },
   {
@@ -6090,9 +6090,9 @@
     "reprint_reason": "",
     "published_date": "2019-09-25",
     "practice": {
-      "ja": "今日中に、「否定しない」ルールを導入する。",
-      "en": "Today, introduce a \"no denial\" rule. By sharing the principle of not denying others' opinions in meetings or study groups, psychological safety increases, leading to creative discussions.",
-      "zh_tw": "今天就引入「不否定」的規則。在會議或學習會中共享不否定他人意見的原則，能提高心理安全性，並產生創造性的討論。"
+      "ja": "最近読んだ本の好きな一文を、誰かに送って感想を聞く。",
+      "en": "Send someone one sentence you liked from a recent book and ask what they think.",
+      "zh_tw": "把最近讀過的書中喜歡的一句話傳給別人，問問感想。"
     }
   },
   {
@@ -6149,9 +6149,9 @@
     "reprint_reason": "",
     "published_date": "2025-03-05",
     "practice": {
-      "ja": "今日中に、一人の「理解者」を大切にする。多くの人に好かれるよりも、心を通わせられる一人を見つけることが重要だ。",
-      "en": "Today, take a moment to appreciate someone who truly understands you. Finding one person you can really connect with matters more than being liked by many.",
-      "zh_tw": "就在今天，好好珍惜一個懂你的人。比起讓很多人喜歡你，找到一個能和你交心的人更重要。"
+      "ja": "最近のピンチを一つ選び、笑い話のつもりで三行に書き直す。",
+      "en": "Take one recent setback and retell it in three lines as a funny story.",
+      "zh_tw": "選一次最近的窘境，當成笑話重寫成三行。"
     }
   },
   {
@@ -6208,9 +6208,9 @@
     "reprint_reason": "title:合本版",
     "published_date": "2019-07-12",
     "practice": {
-      "ja": "今日中に、「正しさ」より「優しさ」で関わる。他者を導くとき、理屈よりも思いやりを優先する。",
-      "en": "Today, engage with \"kindness\" over \"correctness\". When guiding others, prioritize compassion over reasoning.",
-      "zh_tw": "今天就以「溫柔」而非「正確性」來互動。在引導他人時，優先考慮同理心而非理論。"
+      "ja": "正しいけれどきつかった自分の言葉を一つ思い出し、やさしい言い方に書き直す。",
+      "en": "Recall one thing you said that was right but harsh, and rewrite it kindly.",
+      "zh_tw": "想起一句自己說過、正確卻太嚴厲的話，改寫成溫和的說法。"
     }
   },
   {
@@ -6265,9 +6265,9 @@
     "reprint_reason": "",
     "published_date": "2026-02-13",
     "practice": {
-      "ja": "今日中に、CLAUDE.mdを整備し、チームの規約をAIと共有する。",
-      "en": "Today, organize CLAUDE.md and share team regulations with AI. By articulating the team's design philosophy and judgment criteria for AI to understand, consistency and quality of output can be ensured.",
-      "zh_tw": "今天就整備CLAUDE.md，與團隊共享規範。將團隊的設計思想和判斷標準明文化，讓AI理解，以確保輸出的一致性和質量。"
+      "ja": "AIにいつも説明し直している前提を三行にまとめ、使い回せる形で保存する。",
+      "en": "Write the background you keep re-explaining to AI in three lines and save it for reuse.",
+      "zh_tw": "把每次都要向AI重複說明的前提整理成三行，存起來重複使用。"
     }
   },
   {
@@ -6323,9 +6323,9 @@
     "reprint_reason": "",
     "published_date": "2023-07-27",
     "practice": {
-      "ja": "今日中に、期待役割を定期的に言語化する。年度初やプロジェクト開始時に、チーム内で互いの期待役割を明確にする。",
-      "en": "Today, regularly articulate expected roles. At the beginning of the year or project, clarify each other's expected roles within the team.",
-      "zh_tw": "今天就定期明確期待角色。在年度初或專案開始時，團隊內部明確彼此的期待角色。"
+      "ja": "一緒に何かをしている相手に、自分へ期待していることを一つたずねる。",
+      "en": "Ask someone you work or live with for one thing they expect from you.",
+      "zh_tw": "問問一起共事或生活的人，對你有什麼期待。"
     }
   },
   {
@@ -6382,9 +6382,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-15",
     "practice": {
-      "ja": "今日中に、「完璧な親」を目指さず、自分の不完全さを受け入れる。",
-      "en": "Today, accept your imperfections instead of striving for \"perfect parenting\". Recognizing your current self without fear of failure is the first step to deepening trust with your child.",
-      "zh_tw": "今天就不追求「完美的父母」，接受自己的不完美。不要害怕失敗，認可當前的自己是與孩子建立信任關係的第一步。"
+      "ja": "家族の予定とは関係のない、自分だけの楽しみを一つ今週の予定に入れる。",
+      "en": "Put one thing on this week's calendar that is just for you, not for your family.",
+      "zh_tw": "在本週行程中排入一件只屬於自己、與家人無關的樂事。"
     }
   },
   {
@@ -6442,9 +6442,9 @@
     "reprint_reason": "",
     "published_date": "2024-01-26",
     "practice": {
-      "ja": "今日中に、「根拠のない自信」で動いてみる。理屈よりも「やりたい」という気持ちを信じて行動する。",
-      "en": "Today, act with \"groundless confidence\". Believe in the desire to do something rather than in logic.",
-      "zh_tw": "今天就以「沒有根據的自信」行動。相信「想做」的感覺，而非理論。"
+      "ja": "やりたいと思いながら先延ばしにしていることを一つ選び、10分だけやってみる。",
+      "en": "Pick one thing you want to do but keep putting off, and try it for just ten minutes.",
+      "zh_tw": "選一件想做卻一直拖延的事，先試做十分鐘。"
     }
   },
   {
@@ -6501,9 +6501,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-26",
     "practice": {
-      "ja": "今日中に、地域や企業の物語を発信する。数字ではなく、人々の思いや背景を伝えることで、共感と信頼を築くことができる。",
-      "en": "Today, share the stories of communities and businesses. By conveying the thoughts and backgrounds of people rather than just numbers, empathy and trust can be built.",
-      "zh_tw": "今天就發信地域和企業的故事。透過傳達人們的情感和背景，而非數字，來建立共感和信任。"
+      "ja": "被災した地域で作られた品を一つ調べ、作り手の話を読む。",
+      "en": "Find one product from a disaster-hit region and read its maker's story.",
+      "zh_tw": "查一項受災地區的產品，讀讀製造者的故事。"
     }
   },
   {
@@ -6558,9 +6558,9 @@
     "reprint_reason": "",
     "published_date": "2019-01-22",
     "practice": {
-      "ja": "今日中に、テクノロジーの影響を批判的に観察する。",
-      "en": "Today, take a critical look at the impact of technology.",
-      "zh_tw": "今天之內，以批判的眼光觀察科技帶來的影響。"
+      "ja": "最近欲しくなった物を一つ書き、誰か、または何の影響で欲しくなったかを添える。",
+      "en": "Write down one thing you recently wanted and who or what made you want it.",
+      "zh_tw": "寫下一樣最近想買的東西，以及是受誰或什麼影響。"
     }
   },
   {
@@ -6615,9 +6615,9 @@
     "reprint_reason": "",
     "published_date": "2018-11-14",
     "practice": {
-      "ja": "今日中に、眠る資産を再生させる。空き家や古い建物をリノベーションし、地域の歴史を生かした新しい価値を創出する。",
-      "en": "Today, revitalize dormant assets. Renovate vacant houses and old buildings to create new value that leverages local history.",
-      "zh_tw": "今天就重生沉睡的資產。通過翻新空置房屋或舊建築，創造出利用地方歷史的新價值。"
+      "ja": "地元の店か古い建物を一つ選び、「自分ならこう使う」という案を一つ書く。",
+      "en": "Pick one local shop or old building and write one idea for how you would use it.",
+      "zh_tw": "選一間在地店家或老建築，寫下一個「如果是我會這樣運用」的點子。"
     }
   },
   {
@@ -6676,9 +6676,9 @@
     "reprint_reason": "",
     "published_date": "2024-05-17",
     "practice": {
-      "ja": "今日中に、信頼できる仲間を選ぶ。銃士たちのように、肩書きではなく信頼で結ばれる関係を築くことが重要である。",
-      "en": "Choose trustworthy companions. Like the musketeers, it is crucial to build relationships based on trust rather than titles.",
-      "zh_tw": "今天就選擇可信賴的夥伴。如同銃士們，建立基於信任而非頭銜的關係至關重要。"
+      "ja": "困ったときに駆けつけたい友人を一人選び、「何かあれば言って」と伝える。",
+      "en": "Choose one friend you would rush to help and tell them, \"Call me if you need anything.\"",
+      "zh_tw": "選一位你願意趕去幫忙的朋友，告訴對方「有事就說」。"
     }
   },
   {
@@ -6734,9 +6734,9 @@
     "reprint_reason": "",
     "published_date": "2024-08-30",
     "practice": {
-      "ja": "今日中に、自分の仕事で誰に何を頼んでいるかを一行で書き出す。",
-      "en": "Today, write one line listing whom you’re asking to do what at work.",
-      "zh_tw": "今天就用一行字寫下自己在工作上請了誰幫忙、請對方做什麼。"
+      "ja": "今の仕事か役割について、自分だけができる作業と学び直したい技術を一つずつ書く。",
+      "en": "For your job or role, write one thing only you can do and one skill you want to relearn.",
+      "zh_tw": "針對目前的工作或角色，各寫一件只有你能做的事和一項想重新學習的技能。"
     }
   },
   {
@@ -6793,9 +6793,9 @@
     "reprint_reason": "",
     "published_date": "2025-06-25",
     "practice": {
-      "ja": "今日中に、環境と地域文化を守る選択をする。開発や投資の是非を考える際には、地域の自然や文化を守る視点を持つこと。",
-      "en": "Today, make choices to protect the environment and local culture. When considering the merits of development and investment, one should hold a perspective that values the preservation of local nature and culture.",
-      "zh_tw": "今天就做出保護環境與地方文化的選擇。在考慮開發或投資的可行性時，應持有保護地方自然和文化的視角。"
+      "ja": "地域活性化の事業を一つ調べ、費用と、その出どころをメモする。",
+      "en": "Look up one local revitalization project and note what it costs and who pays for it.",
+      "zh_tw": "查一項地方振興計畫，記下花費多少、經費從哪裡來。"
     }
   },
   {
@@ -6852,9 +6852,9 @@
     "reprint_reason": "",
     "published_date": "2023-10-16",
     "practice": {
-      "ja": "今日中に、撮る前に「なぜ撮るのか」を自問する。",
-      "en": "Today, ask yourself \"why do I take photos?\" before shooting. By articulating your shooting intentions in front of the subject, the direction of your photography becomes clearer.",
-      "zh_tw": "今天就拍攝前自問「為何拍攝」。在面對被攝體的瞬間，將拍攝意圖用言語表達出來，讓照片的方向性變得明確。"
+      "ja": "写真を一枚撮り、なぜそれを撮りたかったのかを一行添える。",
+      "en": "Take one photo and add one line on why you wanted to take it.",
+      "zh_tw": "拍一張照片，附上一行文字說明為什麼想拍它。"
     }
   },
   {
@@ -6911,9 +6911,9 @@
     "reprint_reason": "",
     "published_date": "2026-04-22",
     "practice": {
-      "ja": "今日中に、まず手を動かすことから始める。完璧な構想を練る前に、線を引き、形にすることが創作の第一歩である。",
-      "en": "Start by moving your hands. Before devising a perfect concept, drawing lines and shaping ideas is the first step in creation.",
-      "zh_tw": "今天就從動手開始。在構思完美之前，先畫出線條，將其具體化，這是創作的第一步。"
+      "ja": "四角を四つ描き、今日あったことを四コマ漫画にする。",
+      "en": "Draw four boxes and turn something that happened today into a four-panel comic.",
+      "zh_tw": "畫四個方格，把今天發生的事畫成四格漫畫。"
     }
   },
   {
@@ -6970,9 +6970,9 @@
     "reprint_reason": "",
     "published_date": "2026-04-27",
     "practice": {
-      "ja": "今日中に、サービスジャーニーを可視化する。顧客がどこで不満や手間を感じているかを明確にし、改善の優先順位を設定する。",
-      "en": "Today, visualize the service journey. Clearly identify where customers feel dissatisfaction or effort, and prioritize improvements.",
-      "zh_tw": "今天就可視化服務旅程。明確顧客在哪些地方感到不滿或麻煩，並設定改善的優先順序。"
+      "ja": "最近、手続きや問い合わせで手間取ったことを一つ選び、どこで止まったかを書く。",
+      "en": "Recall one recent form or inquiry that was a hassle and write down the exact point where you got stuck.",
+      "zh_tw": "回想最近一次麻煩的手續或客服經驗，寫下卡在哪一步。"
     }
   },
   {
@@ -7027,9 +7027,9 @@
     "reprint_reason": "",
     "published_date": "2026-02-10",
     "practice": {
-      "ja": "今日中に、能動的に読む時間を確保する。短文や要約に頼らず、一冊の本を通読する時間を意識的に設けること。",
-      "en": "Today, allocate time for active reading. Intentionally set aside time to read a complete book, rather than relying on short texts or summaries.",
-      "zh_tw": "今天就主動確保閱讀時間。不依賴短文或摘要，意識性地安排時間通讀一本書。"
+      "ja": "要約で済ませた記事か本を一つ選び、元の文章を最初の5ページ分読む。",
+      "en": "Choose something you only know from a summary and read the first five pages of the original.",
+      "zh_tw": "選一篇只看過摘要的文章或書，讀原文的前五頁。"
     }
   },
   {
@@ -7086,9 +7086,9 @@
     "reprint_reason": "",
     "published_date": "2021-04-20",
     "practice": {
-      "ja": "今日中に、感情を整理してから言葉にする。怒りや悲しみをそのままぶつけず、紙に書き出して整理してから伝える練習をする。",
-      "en": "Today, organize emotions before expressing them. Practice writing down feelings of anger or sadness before communicating them.",
-      "zh_tw": "今天就整理情緒再表達。不要直接將憤怒或悲傷發洩出來，而是先寫下來整理，再進行傳達的練習。"
+      "ja": "誰かに相談されたつもりで、自分の悩みに三行の返事を書く。",
+      "en": "Write a three-line reply to your own worry, as if someone else had asked you for advice.",
+      "zh_tw": "把自己的煩惱當成別人的來信，寫三行回覆。"
     }
   },
   {
@@ -7147,9 +7147,9 @@
     "reprint_reason": "",
     "published_date": "2019-01-24",
     "practice": {
-      "ja": "今日中に、顧客理解をデータと現場の両輪で進める。",
-      "en": "Today, advance customer understanding through data and field observation. Ant's success is supported by a \"customer-first\" approach that combines data analysis with field observations. Capturing customer behavior and emotions qualitatively can serve as a starting point for service innovation.",
-      "zh_tw": "今天就透過數據與現場雙管齊下理解顧客。螞蟻的成功不僅依賴數據分析，還需透過現場觀察來支撐「顧客第一主義」。"
+      "ja": "今日使うお金を一回だけ現金で払い、キャッシュレスとの感じ方の違いを書く。",
+      "en": "Pay in cash once today and write down how it feels different from paying by phone or card.",
+      "zh_tw": "今天用現金付一次錢，寫下和電子支付感覺有什麼不同。"
     }
   },
   {
@@ -7207,9 +7207,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-21",
     "practice": {
-      "ja": "今日中に、経済を倫理の視点で再考する。",
-      "en": "Today, reconsider the economy from an ethical perspective. Place the ethical principle that \"happiness cannot be bought with money\" at the center of economic activities, rather than focusing solely on profit and efficiency. This can restore human-centered values in economic policies and corporate management.",
-      "zh_tw": "今天就從倫理的視角重新思考經濟。不僅僅關注利潤和效率，而是將「幸福是無法用金錢購買的」這一倫理原則置於經濟活動的中心。"
+      "ja": "お金では買えないと思うものを三つ書き、今日そのうち一つに時間を使う。",
+      "en": "List three things money cannot buy and give some time to one of them today.",
+      "zh_tw": "寫下三樣金錢買不到的東西，今天花點時間在其中一樣上。"
     }
   },
   {
@@ -7265,9 +7265,9 @@
     "reprint_reason": "",
     "published_date": "2018-11-20",
     "practice": {
-      "ja": "今日中に、「詰め込みすぎない」育成計画を立てる。過剰な練習やタスクは意欲を削ぐ。",
-      "en": "Today, create a development plan that doesn't overload. Excessive practice or tasks can diminish motivation.",
-      "zh_tw": "今天就制定「不過度填充」的培養計劃。過多的練習或任務會削弱意願。"
+      "ja": "誰かに任せたことを一つ、今日は口を出さずに見守る。",
+      "en": "Pick one thing you have handed to someone and do not step in today.",
+      "zh_tw": "選一件已交給別人的事，今天不插手，只在一旁守望。"
     }
   },
   {
@@ -7324,9 +7324,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-17",
     "practice": {
-      "ja": "今日中に、過去の痛みを他者への優しさに変える。",
-      "en": "Today, transform past pain into kindness for others. By empathizing with those who share similar struggles based on one's own experiences, healing oneself can also occur.",
-      "zh_tw": "今天就將過去的痛苦轉化為對他人的溫柔。根據自己的經歷，陪伴那些承受相同痛苦的人，這也有助於自我的療癒。"
+      "ja": "今日までの自分をほめる言葉を一文書き、声に出して読む。",
+      "en": "Write one sentence praising the life you have lived so far, and read it aloud.",
+      "zh_tw": "寫一句稱讚自己走到今天的話，並唸出聲來。"
     }
   },
   {
@@ -7381,9 +7381,9 @@
     "reprint_reason": "",
     "published_date": "2021-03-17",
     "practice": {
-      "ja": "今日中に、完成原稿で勝負する。プロット段階での迎合を避け、完成した作品を提示する。",
-      "en": "Today, compete with completed manuscripts. Avoid compromising during the plotting stage and present finished works.",
-      "zh_tw": "今天就以完成原稿為勝負。避免在情節階段迎合，展示完成的作品。"
+      "ja": "紙に書かず、登場人物を一人だけ頭の中で10分間動かしてみる。",
+      "en": "Without writing anything, let one made-up character live in your head for ten minutes.",
+      "zh_tw": "不動筆，讓一個虛構人物在腦海中活動十分鐘。"
     }
   },
   {
@@ -7438,9 +7438,9 @@
     "reprint_reason": "",
     "published_date": "2019-05-24",
     "practice": {
-      "ja": "今日中に、自己紹介を「未来→過去→現在」で構築する。",
-      "en": "Today, construct self-introduction in the order of \"future → past → present\". Start by sharing your vision, then provide the background, and conclude with current actions.",
-      "zh_tw": "今天就將自我介紹構建為「未來→過去→現在」。首先講述自己的願景，然後分享背景，最後以當前的行動作結。"
+      "ja": "名詞の肩書きを使わず、「〜する人」という動詞の形で自己紹介を一文書く。",
+      "en": "Write a one-sentence self-introduction using a verb instead of a job title.",
+      "zh_tw": "不用頭銜，以「我是做……的人」的動詞形式寫一句自我介紹。"
     }
   },
   {
@@ -7496,9 +7496,9 @@
     "reprint_reason": "",
     "published_date": "2022-05-19",
     "practice": {
-      "ja": "今日中に、暗黙知を尊重し、形式知と融合させる。経験に根ざした知恵を軽視せず、必要に応じて言語化・共有する。",
-      "en": "Today, respect tacit knowledge and integrate it with explicit knowledge. Do not underestimate wisdom rooted in experience; instead, verbalize and share it as needed.",
-      "zh_tw": "今天就尊重隱性知識，並與顯性知識融合。不輕視基於經驗的智慧，必要時進行語言化和共享。"
+      "ja": "歴史の有名な話を一つ選び、移動距離か日数を計算して、実現できたか考える。",
+      "en": "Choose one famous event in history, work out the distance or days involved, and judge if it was feasible.",
+      "zh_tw": "選一個著名的歷史故事，計算移動距離或天數，想想是否可能做到。"
     }
   },
   {
@@ -7555,9 +7555,9 @@
     "reprint_reason": "",
     "published_date": "2016-10-28",
     "practice": {
-      "ja": "今日中に、社会的費用を意識した選択を行う。",
-      "en": "Today, make choices conscious of social costs. Consider the social costs behind automobile use and energy consumption, striving for environmentally friendly choices.",
-      "zh_tw": "今天就進行考慮社會成本的選擇。考慮汽車使用和能源消耗背後的社會成本，努力做出環境負擔較小的選擇。"
+      "ja": "公園や図書館など、みんなで使う場所を一つ訪れ、ごみを一つ拾うか整える。",
+      "en": "Visit one shared place, such as a park or library, and pick up or tidy one thing.",
+      "zh_tw": "去一個大家共用的地方，例如公園或圖書館，撿一件垃圾或整理一處。"
     }
   },
   {
@@ -7614,9 +7614,9 @@
     "reprint_reason": "",
     "published_date": "2025-09-08",
     "practice": {
-      "ja": "今日中に、偶然の出会いを意識的に増やす。",
-      "en": "Today, consciously increase serendipitous encounters. Move away from algorithmic choices and intentionally create opportunities to meet unknown books and people, broadening your thinking.",
-      "zh_tw": "今天就有意識地增加偶然相遇。脫離算法選擇，主動創造與未知書籍或人的相遇機會，擴展思維的廣度。"
+      "ja": "お気に入りの一冊を選び、書店の手書きカードのつもりで30字の紹介文を書く。",
+      "en": "Choose a favorite book and write a one-line pitch for it, like a bookstore's handwritten card.",
+      "zh_tw": "選一本喜愛的書，像書店手寫卡一樣寫一句30字的推薦。"
     }
   },
   {
@@ -7674,9 +7674,9 @@
     "reprint_reason": "",
     "published_date": "2023-04-26",
     "practice": {
-      "ja": "今日中に、「感謝の日記」をつける。毎日、感謝できる出来事を記録することで、幸福感と健康の両立が促される。",
-      "en": "Today, keep a \"gratitude journal\". By recording daily events you are grateful for, you can promote both happiness and health.",
-      "zh_tw": "今天就撰寫「感恩日記」。每天記錄感恩的事件，促進幸福感和健康的平衡。"
+      "ja": "今感じているストレスを一つ選び、体のどこにどう出ているかを書く。",
+      "en": "Choose one stress you feel now and write where and how it shows up in your body.",
+      "zh_tw": "選一個現在的壓力，寫下它出現在身體哪裡、是什麼感覺。"
     }
   },
   {
@@ -7734,9 +7734,9 @@
     "reprint_reason": "",
     "published_date": "2025-04-16",
     "practice": {
-      "ja": "今日中に、過去の場所を再訪する。かつて通った駅や街を歩くことで、時間の経過と自分の変化を実感できる。",
-      "en": "Today, revisit past places. Walking through stations or streets you used to frequent can help you feel the passage of time and your own changes.",
-      "zh_tw": "今天就重新造訪過去的地方。走訪曾經的車站或街道，能夠實感時間的流逝與自我的變化。"
+      "ja": "昔、理不尽だと感じた出来事を一つ、今の自分の目で三行に書き直す。",
+      "en": "Retell one old incident that felt unfair, in three lines, as you see it now.",
+      "zh_tw": "把一件以前覺得不合理的事，用現在的眼光重寫成三行。"
     }
   },
   {
@@ -7793,9 +7793,9 @@
     "reprint_reason": "",
     "published_date": "2019-08-21",
     "practice": {
-      "ja": "今日中に、「頭出しの結論」を即座に出す練習をする。完璧な答えを待たず、現時点での仮説を言語化する。",
-      "en": "Today, practice quickly coming up with a \"preliminary conclusion\". Instead of waiting for the perfect answer, verbalize your current hypothesis.",
-      "zh_tw": "今天就練習立即提出「頭出來的結論」。不要等待完美的答案，將當前的假設語言化。"
+      "ja": "迷っていることを一つ選び、1分以内に仮の結論を一文で書く。",
+      "en": "Pick one open question and write a provisional answer in one sentence within a minute.",
+      "zh_tw": "選一件猶豫的事，在一分鐘內用一句話寫下暫時的結論。"
     }
   },
   {
@@ -7852,9 +7852,9 @@
     "reprint_reason": "",
     "published_date": "2024-06-25",
     "practice": {
-      "ja": "今日中に、日常の中の「珠玉」を見つける。",
-      "en": "Today, find the \"jewels\" in everyday life. By consciously recognizing the small kindnesses and sincerity among ordinary people, one can regain trust in society.",
-      "zh_tw": "今天就在日常中尋找「珠玉」。有意識地發現平凡人身上的小善良與誠實，重建對社會的信任。"
+      "ja": "今日見かけた名前も知らない人の親切を一つ、二行で書き留める。",
+      "en": "Write two lines about a kindness you saw a stranger do.",
+      "zh_tw": "用兩行字記下今天看到陌生人的一個善舉。"
     }
   },
   {
@@ -7911,9 +7911,9 @@
     "reprint_reason": "",
     "published_date": "2022-07-15",
     "practice": {
-      "ja": "今日中に、優しさに境界を設ける。無制限の優しさは、相手を依存させる危険を孕む。",
-      "en": "Today, set boundaries for kindness. Unlimited kindness carries the risk of fostering dependency.",
-      "zh_tw": "今天就為善良設立界限。無限制的善良可能使對方依賴，為了對他人著想，有時需要勇氣保持距離。"
+      "ja": "一人になれる場所を一つ決め、今日そこで10分過ごす。",
+      "en": "Choose one place where you can be alone and spend ten minutes there today.",
+      "zh_tw": "選定一個能獨處的地方，今天在那裡待十分鐘。"
     }
   },
   {
@@ -7970,9 +7970,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-07",
     "practice": {
-      "ja": "今日中に、他者の幸福を自分の尺度に取り入れる。",
-      "en": "Today, incorporate others' happiness into your own scale. By considering the happiness of those around you as part of your own happiness, you can free yourself from selfish judgments.",
-      "zh_tw": "今天就將他人的幸福納入自己的尺度。將周圍人的快樂視為自己幸福的一部分，從而擺脫自私的判斷。"
+      "ja": "今日うれしそうだった人を一人思い出し、何がその人を喜ばせたかを書く。",
+      "en": "Recall one person who looked happy today and write down what made them so.",
+      "zh_tw": "想起今天看起來開心的一個人，寫下是什麼讓對方高興。"
     }
   },
   {
@@ -8029,9 +8029,9 @@
     "reprint_reason": "",
     "published_date": "2020-07-30",
     "practice": {
-      "ja": "今日中に、「ネタ帳」をつくる。日常の気づきや感情をメモする習慣を持つことで、書く素材が自然に蓄積される。",
-      "en": "Today, create a \"notebook of ideas\". By cultivating the habit of jotting down daily observations and emotions, writing material will accumulate naturally.",
-      "zh_tw": "今天就建立「素材本」。養成記錄日常覺察和情感的習慣，自然會積累寫作素材。"
+      "ja": "書けずにいる文章を一つ選び、話しかけるつもりで3分間音声入力する。",
+      "en": "Take something you are struggling to write and dictate it for three minutes as if to a friend.",
+      "zh_tw": "選一篇寫不出來的文章，像對朋友說話一樣語音輸入三分鐘。"
     }
   },
   {
@@ -8088,9 +8088,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-25",
     "practice": {
-      "ja": "今日中に、家事を「自分の責任」として引き受ける。",
-      "en": "Today, take on housework as \"your responsibility\". By considering housework as \"a part of life\" rather than \"helping,\" empathy for others naturally develops. Organizing your own life becomes the first step in organizing relationships with others.",
-      "zh_tw": "今天就將家事視為「自己的責任」。將家事視為「生活的一部分」，而非「幫忙」，能自然培養對他人的關懷。"
+      "ja": "いつも人に任せている家事を一つ、準備から片づけまで全部やる。",
+      "en": "Do one chore you usually leave to others, from setup to cleanup.",
+      "zh_tw": "選一件平常交給別人的家事，從準備到收拾全部自己做。"
     }
   },
   {
@@ -8145,9 +8145,9 @@
     "reprint_reason": "",
     "published_date": "2022-08-19",
     "practice": {
-      "ja": "今日中に、毎日20〜30分の有酸素運動を行う。",
-      "en": "Today, engage in 20-30 minutes of aerobic exercise daily. Incorporating walking or light running into your routine enhances neuroplasticity and improves stress resilience and concentration.",
-      "zh_tw": "今天就每天進行20到30分鐘的有氧運動。將步行或輕鬆跑步納入日常，能提高神經可塑性，增強抗壓能力和專注力。"
+      "ja": "20分間、少し息が弾むくらいの速さで歩く。",
+      "en": "Walk for 20 minutes at a pace that makes you slightly breathless.",
+      "zh_tw": "以稍微喘的速度走路20分鐘。"
     }
   },
   {
@@ -8202,9 +8202,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-07",
     "practice": {
-      "ja": "今日中に、情報公開を求める市民活動を支援する。",
-      "en": "Today, support citizen movements demanding transparency. Take an interest in movements that seek to disclose national incidents and public documents, amplifying voices that advocate for transparency, which contributes to the health of democracy.",
-      "zh_tw": "今天就支持要求信息公開的市民活動。關注要求國家事件或公共資料公開的運動，擴大提高透明度的聲音，這將促進民主的健康發展。"
+      "ja": "大きな事件を一つ選び、その後どうなったかを伝える記事を探して読む。",
+      "en": "Choose one major news event from the past and find an article on what happened afterward.",
+      "zh_tw": "選一件過去的重大事件，找一篇報導後續發展的文章來讀。"
     }
   },
   {
@@ -8261,9 +8261,9 @@
     "reprint_reason": "",
     "published_date": "2023-03-16",
     "practice": {
-      "ja": "今日中に、異論を歓迎する討議文化を育む。意見の衝突を恐れず、他者と議論する場を意識的に設ける。",
-      "en": "Today, cultivate a culture of discussion that welcomes dissent. Intentionally create spaces for debate with others, unafraid of conflicting opinions.",
-      "zh_tw": "今天就培養歡迎異議的討論文化。不畏懼意見衝突，主動設立與他人討論的場合。"
+      "ja": "カタカナ語を一つ選び、意味を調べて自分の言葉で訳し直す。",
+      "en": "Pick one borrowed foreign word you use, look up its meaning, and retranslate it in your own words.",
+      "zh_tw": "選一個常用的外來語，查清意思後用自己的話重新翻譯。"
     }
   },
   {
@@ -8320,9 +8320,9 @@
     "reprint_reason": "",
     "published_date": "2018-02-26",
     "practice": {
-      "ja": "今日中に、「酒のない時間」を設計する。我慢ではなく、代わりに没頭できる行動を見つけることが重要である。",
-      "en": "Today, design \"alcohol-free time\". It is crucial to find activities that can be engrossing instead of merely enduring.",
-      "zh_tw": "今天就設計「無酒的時間」。重要的是找到可以全心投入的行為，而不是單純忍耐。"
+      "ja": "つい手が伸びる物を一つ選び、そのときの時刻と気分を一度書き留める。",
+      "en": "Notice one thing you reach for without thinking and note the time and your mood.",
+      "zh_tw": "選一樣會不自覺伸手去拿的東西，記下一次當時的時間和心情。"
     }
   },
   {
@@ -8440,9 +8440,9 @@
     "reprint_reason": "title:文庫",
     "published_date": "2021-06-24",
     "practice": {
-      "ja": "今日中に、教育や子育てに「多様性」を組み込む。",
-      "en": "Today, integrate \"diversity\" into education and parenting. Consciously create opportunities for children to encounter different cultures and values, nurturing their social skills and flexibility.",
-      "zh_tw": "今天就在教育和育兒中融入「多樣性」。有意識地創造接觸不同文化和價值觀的機會，以培養孩子的社會性和靈活性。"
+      "ja": "意見の合わない人を一人思い浮かべ、その人の立場から三行で書く。",
+      "en": "Think of someone you disagree with and write three lines from their point of view.",
+      "zh_tw": "想一位意見不合的人，站在對方的立場寫三行字。"
     }
   },
   {
@@ -8495,9 +8495,9 @@
     ],
     "asin": "B0CLKZLWMK",
     "practice": {
-      "ja": "今日中に、仕事の価値を「誇り」で測る。",
-      "en": "Today, measure the value of work by \"pride\". By using whether one can hold their head high as a standard rather than profit or scale, work transforms into a way of life.",
-      "zh_tw": "今天就以「自豪感」衡量工作的價值。不是以收益或規模，而是以自己是否能夠驕傲為標準，工作便會轉變為生活方式。"
+      "ja": "冷蔵庫にある物で汁物か煮物を一品作り、名前を付ける。",
+      "en": "Make one soup or stew from what is in your fridge and give it a name.",
+      "zh_tw": "用冰箱裡現有的食材做一道湯或燉菜，並為它取名。"
     }
   },
   {
@@ -8556,9 +8556,9 @@
     "reprint_reason": "",
     "published_date": "2016-02-25",
     "practice": {
-      "ja": "今日中に、自分の「故郷」を見直す旅をする。旅は外の世界を知るだけでなく、自分の原点を照らし出す行為である。",
-      "en": "Today, take a journey to reevaluate your \"hometown\". Travel not only reveals the outside world but also illuminates your origins.",
-      "zh_tw": "今天就重新檢視自己的「故鄉」之旅。旅行不僅是了解外部世界的行為，也是照亮自我根源的過程。"
+      "ja": "空を通る飛行機か雲を一つ見つけ、行き先を想像して一文で書く。",
+      "en": "Spot one plane or cloud in the sky and write a sentence imagining where it is headed.",
+      "zh_tw": "找一架飛機或一朵雲，想像它要去哪裡並寫成一句話。"
     }
   },
   {
@@ -8616,9 +8616,9 @@
     "reprint_reason": "",
     "published_date": "2022-06-07",
     "practice": {
-      "ja": "今日中に、読書を「現実を超える行為」として再定義する。",
-      "en": "Today, redefine reading as an act that transcends reality. Just as Mia expands her world through books, reading stories from different classes and cultures is one of the most accessible practices to broaden one's thinking.",
-      "zh_tw": "今天就重新定義閱讀為「超越現實的行為」。就像米亞透過書籍擴展世界一樣，閱讀不同階層和文化的故事是擴展思考的最直接實踐。"
+      "ja": "今の気持ちを、リズムのある四行の言葉にして声に出して読む。",
+      "en": "Put how you feel right now into four rhythmic lines and read them aloud.",
+      "zh_tw": "把此刻的心情寫成四行有節奏的文字，並唸出聲來。"
     }
   },
   {
@@ -8675,9 +8675,9 @@
     "reprint_reason": "",
     "published_date": "2020-03-12",
     "practice": {
-      "ja": "今日中に、感情を軽蔑せず表現する。感情を「弱さ」とみなす風潮に抗い、怒りや悲しみを正直に語ること。",
-      "en": "Today, express emotions without contempt. Resist the trend of viewing emotions as \"weakness\" and speak honestly about anger and sadness. Reclaiming empathy is key to overcoming division.",
-      "zh_tw": "今天就不輕視情感，勇於表達。抗拒將情感視為「弱點」的風潮，誠實地表達憤怒與悲傷。"
+      "ja": "周りに合わせて黙った場面を一つ思い出し、言いたかったことを一文で書く。",
+      "en": "Recall one time you stayed quiet to fit in, and write the sentence you wanted to say.",
+      "zh_tw": "想起一次為了配合氣氛而沉默的場合，用一句話寫下當時想說的。"
     }
   },
   {
@@ -8789,9 +8789,9 @@
     ],
     "asin": "B0CRKKYMQ7",
     "practice": {
-      "ja": "今日中に、大切な人と対話を重ねる。完璧な理解を求めずとも、言葉を交わす努力が関係を変える。",
-      "en": "Today, engage in dialogue with loved ones. Even without seeking perfect understanding, the effort to communicate can transform relationships.",
-      "zh_tw": "今天就與重要的人進行對話。不必追求完美的理解，但努力交流的過程能改變關係。"
+      "ja": "家族か身近な人に、仕事や昔のことを一つたずね、答えをそのまま聞く。",
+      "en": "Ask a relative or someone close one question about their work or past, and simply listen.",
+      "zh_tw": "問家人或身邊的人一件關於工作或往事的事，靜靜聽對方說。"
     }
   },
   {
@@ -8848,9 +8848,9 @@
     "reprint_reason": "desc:を改題",
     "published_date": "2022-12-01",
     "practice": {
-      "ja": "今日中に、まず動く。やる気を待たずに行動を起こす。",
-      "en": "Start moving first. Take action without waiting for motivation.",
-      "zh_tw": "今天就先行動。不要等待動力，立即開始行動。"
+      "ja": "胸を張って口角を上げ、そのまま1分間過ごしてから、気分の変化を書く。",
+      "en": "Stand tall and smile for one minute, then note any change in how you feel.",
+      "zh_tw": "挺胸、揚起嘴角維持一分鐘，再寫下心情有什麼變化。"
     }
   },
   {
@@ -8907,9 +8907,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-20",
     "practice": {
-      "ja": "今日中に、空き家を「練習台」として購入する。安価な空き家を通じて、不動産の基礎知識と実践経験を積む。",
-      "en": "Today, purchase vacant houses as \"practice grounds\". Gain foundational real estate knowledge and practical experience through inexpensive vacant houses.",
-      "zh_tw": "今天就將空屋作為「練習平台」購買。透過低價空屋積累不動產的基礎知識與實踐經驗。"
+      "ja": "自分の家か実家にまつわる思い出を、次に住む人へ伝えるつもりで三行書く。",
+      "en": "Write three lines about your home or childhood home, as if telling its next owner.",
+      "zh_tw": "想像要告訴下一任屋主，用三行字寫下自家或老家的回憶。"
     }
   },
   {
@@ -8967,9 +8967,9 @@
     "reprint_reason": "",
     "published_date": "2017-12-26",
     "practice": {
-      "ja": "今日中に、キャリアを「掛け算」で設計する。異なる分野のスキルや経験を意識的に組み合わせ、自分だけの専門領域を築く。",
-      "en": "Today, design your career with \"multiplication\". Consciously combine skills and experiences from different fields to build your unique area of expertise.",
-      "zh_tw": "今天就以「乘法」設計職業。有意識地結合不同領域的技能和經驗，建立屬於自己的專業領域。"
+      "ja": "自分の得意なことを二つ選び、掛け合わせてできることを一つ書く。",
+      "en": "Choose two things you are good at and write one thing you could do by combining them.",
+      "zh_tw": "選兩項自己的專長，寫下一件把它們結合後能做的事。"
     }
   },
   {
@@ -9030,9 +9030,9 @@
     "reprint_reason": "",
     "published_date": "2020-02-14",
     "practice": {
-      "ja": "今日中に、業務標準化を統合プロジェクトの前提とする。業務統合が不十分なままシステムを統合すると、矛盾が増幅する。",
-      "en": "Today, make business standardization a prerequisite for integration projects. Integrating systems without sufficient business integration amplifies contradictions.",
-      "zh_tw": "今天就將業務標準化作為整合項目的前提。在業務整合不充分的情況下進行系統整合，會放大矛盾。"
+      "ja": "大事なデータを一つ選び、バックアップから実際に開けるかを試す。",
+      "en": "Pick one important file and test whether you can really open it from a backup.",
+      "zh_tw": "選一份重要資料，實際測試能否從備份中打開。"
     }
   },
   {
@@ -9091,9 +9091,9 @@
     "reprint_reason": "",
     "published_date": "2014-08-18",
     "practice": {
-      "ja": "今日中に、「4つの仕事」を可視化する。",
-      "en": "Today, visualize the \"four types of work\". Classify your organization's tasks into \"business projects,\" \"internal projects,\" \"program changes,\" and \"unplanned work\" to clarify how time is being spent. This will reveal areas for improvement.",
-      "zh_tw": "今天就可視化「四個工作」。將自組織的業務分類為「商業項目」「內部項目」「程式變更」「意外工作」，明確時間的使用方式。"
+      "ja": "途中になっている用事を全部書き出し、一つを終わらせるまで新しい用事を始めない。",
+      "en": "List everything you have half finished, and complete one before starting anything new.",
+      "zh_tw": "列出所有做到一半的事，完成其中一件之前不開始新的事。"
     }
   },
   {
@@ -9207,9 +9207,9 @@
     "reprint_reason": "",
     "published_date": "2023-08-04",
     "practice": {
-      "ja": "今日中に、ターゲット層に合わせた物件改修を行う。高額なリフォームよりも、清潔で修繕しやすい素材を選ぶことが重要である。",
-      "en": "Today, renovate properties according to the target demographic. Choosing clean and easy-to-repair materials is more important than expensive renovations.",
-      "zh_tw": "今天就根據目標群體進行物件改建。選擇清潔且易於維修的材料比高額裝修更為重要。"
+      "ja": "自分が住まいを借りるときに助けになる人や窓口を、一つ調べて書き留める。",
+      "en": "Look up one person or office that could help if you had trouble renting a home, and write it down.",
+      "zh_tw": "查一個在租屋遇到困難時能提供協助的人或單位，記下來。"
     }
   },
   {
@@ -9266,9 +9266,9 @@
     "reprint_reason": "",
     "published_date": "2022-09-01",
     "practice": {
-      "ja": "今日中に、「のに」を手放し、今を肯定する。過去の不満や後悔を手放し、「今の自分」を受け入れる姿勢を意識する。",
-      "en": "Today, let go of \"but\" and affirm the present. Consciously release past grievances and regrets, and adopt a mindset that accepts \"the current me.\" Eliminating the \"but\" in your mind will lead to positive thinking and mental stability.",
-      "zh_tw": "今天就放下『雖然』，肯定當下。放下對過去的不滿和遺憾，意識到接受「現在的自己」。"
+      "ja": "「〜したのに」と思っていることを一つ書き、「のに」を消して書き直す。",
+      "en": "Write down one \"I did this, and yet...\" complaint, then rewrite it without the \"and yet.\"",
+      "zh_tw": "寫下一句「我明明……卻……」的抱怨，再拿掉「明明」和「卻」重寫一次。"
     }
   },
   {
@@ -9325,9 +9325,9 @@
     "reprint_reason": "",
     "published_date": "2015-09-01",
     "practice": {
-      "ja": "今日中に、文化と政治の混同を警戒する。宗教的象徴や伝統文化が政治目的に利用されていないかを常に監視する姿勢を持つ。",
-      "en": "Today, be vigilant against the confusion of culture and politics. Maintain a constant watch to ensure that religious symbols and traditional cultures are not being utilized for political purposes.",
-      "zh_tw": "今天就警惕文化與政治的混淆。隨時監視宗教象徵或傳統文化是否被用於政治目的，這是民主的防波堤。"
+      "ja": "「伝統」と呼ばれるものを一つ選び、いつ始まったかを調べる。",
+      "en": "Choose one thing people call a tradition and look up when it really began.",
+      "zh_tw": "選一件被稱為「傳統」的事，查查它究竟何時開始。"
     }
   },
   {
@@ -9386,9 +9386,9 @@
     "reprint_reason": "",
     "published_date": "2024-11-28",
     "practice": {
-      "ja": "今日中に、働く意味を再定義する。労働を義務ではなく、自分の存在を確かめる行為と捉える。",
-      "en": "Today, redefine the meaning of work. View labor not as an obligation but as an act of affirming your existence.",
-      "zh_tw": "今天就重新定義工作的意義。將勞動視為確認自我存在的行為，而非義務。"
+      "ja": "人生の分かれ道を一つ選び、別の道を進んだ自分の一日を五行で書く。",
+      "en": "Pick one fork in your life and write five lines about a day on the path you did not take.",
+      "zh_tw": "選一個人生的岔路，用五行字寫下走上另一條路的自己的一天。"
     }
   },
   {
@@ -9445,9 +9445,9 @@
     "reprint_reason": "",
     "published_date": "2024-08-21",
     "practice": {
-      "ja": "今日中に、理念を明確にし、全員で共有する。組織の自律性は理念の共有から生まれる。",
-      "en": "Today, clarify and share ideals with everyone. The autonomy of an organization arises from the sharing of ideals.",
-      "zh_tw": "今天就明確理念，並全員共享。組織的自律性源於理念的共享。"
+      "ja": "組織の看板がなくてもやりたいことを一つ、一文で書く。",
+      "en": "Write one sentence on what you would want to do even without your company's name behind you.",
+      "zh_tw": "用一句話寫下即使沒有公司招牌也想做的事。"
     }
   },
   {
@@ -9504,9 +9504,9 @@
     "reprint_reason": "",
     "published_date": "2011-03-10",
     "practice": {
-      "ja": "今日中に、完璧を目指さず誠実に向き合う。上司や同僚に対し、完璧さではなく誠実さで接すること。",
-      "en": "Today, engage honestly without striving for perfection. Approach superiors and colleagues with sincerity rather than perfection.",
-      "zh_tw": "今天就不追求完美，誠實面對。對上司和同事，不以完美為標準，而以誠實相待。"
+      "ja": "自分にとって「仕事とは何か」を、辞書の項目のように一文で書く。",
+      "en": "Define what \"work\" means to you in one sentence, as if writing a dictionary entry.",
+      "zh_tw": "像寫辭典條目一樣，用一句話定義「工作對我是什麼」。"
     }
   },
   {
@@ -9562,9 +9562,9 @@
     "reprint_reason": "",
     "published_date": "2017-11-17",
     "practice": {
-      "ja": "今日中に、初期段階で「システム化方針ドキュメント」を作成する。",
-      "en": "Today, create a \"systemization policy document\" in the initial stages. Clearly articulate the purpose, scope, and expected outcomes, and share it with management to prevent later discrepancies in understanding.",
-      "zh_tw": "今天就在初期階段製作「系統化方針文件」。明確目的、範圍和預期成果，並與經營層分享，以防止後期的認知偏差。"
+      "ja": "困り事を一つ書き、「なぜ？」を三回くり返して原因をたどる。",
+      "en": "Write down one problem and ask \"why?\" three times to trace its cause.",
+      "zh_tw": "寫下一個困擾，連問三次「為什麼」，追溯原因。"
     }
   },
   {
@@ -9620,9 +9620,9 @@
     "reprint_reason": "",
     "published_date": "2022-02-15",
     "practice": {
-      "ja": "今日中に、成果の出やすい領域からDXを始める。",
-      "en": "Start DX in areas where results are easily achievable. It is important to accumulate success experiences through immediate measures, such as refreshing PC environments or groupware.",
-      "zh_tw": "今天就從容易見效的領域開始DX。首先應該從PC環境或群組軟體的更新等即時見效的措施著手，積累成功經驗。"
+      "ja": "勘で決めていることを一つ選び、数字を三日分だけさかのぼって書き出す。",
+      "en": "Pick one thing you decide by instinct and write down the actual numbers for the last three days.",
+      "zh_tw": "選一件憑感覺決定的事，回頭寫下最近三天的實際數字。"
     }
   },
   {
@@ -9737,9 +9737,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-16",
     "practice": {
-      "ja": "今日中に、日常業務に「失敗マップ」を導入する。作業の規模と頻度を軸に失敗をプロットし、傾向を可視化する。",
-      "en": "Today, start using a “failure map” in day-to-day work. Plot failures by the scale of the task and how often it’s performed to see what patterns emerge.",
-      "zh_tw": "今天之內，我要在日常工作中導入「失敗地圖」。以作業規模和頻率為座標軸，將每次失敗標在圖上，讓趨勢一目了然。"
+      "ja": "最近の失敗を一つ、作業の大きさと、どのくらい繰り返す作業かの二つで書き表す。",
+      "en": "Describe one recent mistake by two things: how big the task was and how often you do it.",
+      "zh_tw": "用「工作規模」和「重複頻率」這兩點，描述最近的一次失誤。"
     }
   },
   {
@@ -9849,9 +9849,9 @@
     "reprint_reason": "",
     "published_date": "2021-01-13",
     "practice": {
-      "ja": "今日中に、毎日１行だけ書く習慣を始める。長文を書く必要はない。",
-      "en": "Today, start a daily writing habit: just one line a day. There’s no need to write anything long.",
-      "zh_tw": "今天就開始養成每天只寫一行的習慣。不必寫長篇大論。"
+      "ja": "今日やったことを1行書き、続けて「そうか！」と気づいたことを1行足す。",
+      "en": "Write one line on what you did today, then one line on what it made you realize.",
+      "zh_tw": "用一行寫下今天做的事，再加一行由此領悟到的事。"
     }
   },
   {
@@ -9905,9 +9905,9 @@
     "reprint_reason": "",
     "published_date": "2022-04-12",
     "practice": {
-      "ja": "今日中に、データを「考える材料」として使う。数値を鵜呑みにせず、そこから仮説を立てて現場で検証する姿勢を持つ。",
-      "en": "Today, use data as a starting point for thinking. Rather than taking the numbers at face value, use them to form hypotheses and test those hypotheses in practice.",
-      "zh_tw": "今天就把資料當成「思考的素材」。不要照單全收，而是根據數據提出假設，再到現場驗證。"
+      "ja": "一度の結果だけで評価していたことを一つ選び、過去三回分を並べて見直す。",
+      "en": "Take one thing you judged by a single result and look at the last three together.",
+      "zh_tw": "選一件只憑一次結果評斷的事，把最近三次放在一起重新看。"
     }
   },
   {
@@ -9962,9 +9962,9 @@
     "reprint_reason": "",
     "published_date": "2021-06-25",
     "practice": {
-      "ja": "今日中に、現実を受け入れるのではなく、再設計する。",
-      "en": "Today, redesign reality instead of accepting it.",
-      "zh_tw": "就在今天，不再接受現狀，而是重新設計它。"
+      "ja": "スマホの読み上げか音声入力など、補助機能を一つ試す。",
+      "en": "Try one accessibility feature on your phone, such as screen reading or voice input.",
+      "zh_tw": "試用手機的一項輔助功能，例如朗讀或語音輸入。"
     }
   },
   {
@@ -10017,9 +10017,9 @@
     "reprint_reason": "",
     "published_date": "2023-10-26",
     "practice": {
-      "ja": "今日中に、報われない仕事を語り、可視化する。無視されがちな労働の現場を言葉にすることが、社会変革の第一歩である。",
-      "en": "Today, speak up about unrewarded work and make it visible. Putting into words what happens in workplaces that too often go overlooked is the first step toward social change.",
-      "zh_tw": "就在今天，說出那些未獲應有回報的工作，讓它們被看見。用文字記下那些經常遭到忽視的勞動現場，是推動社會變革的第一步。"
+      "ja": "報われなかった仕事の経験を一つ、かかった時間と受け取った額を入れて三行で書く。",
+      "en": "Write three lines about one thankless job, including the hours it took and what you were paid.",
+      "zh_tw": "用三行寫下一次吃力不討好的工作經驗，包括花費時間和所得報酬。"
     }
   },
   {
@@ -10075,9 +10075,9 @@
     "reprint_reason": "",
     "published_date": "2021-04-24",
     "practice": {
-      "ja": "今日中に、日常を「稗史」として記録する。どんなに些細な体験も、時代の断片である。",
-      "en": "Today, record everyday life as a kind of unofficial history. No matter how small, every experience is a fragment of its time.",
-      "zh_tw": "趁今天還沒結束，把日常記成一部「稗史」。再微不足道的經歷，也是時代的片段。"
+      "ja": "ニュースには載らない今日の自分の出来事を、日付と場所を付けて三行残す。",
+      "en": "Record three lines about your day that no news would cover, with the date and place.",
+      "zh_tw": "寫下三行不會上新聞的今日小事，並註明日期和地點。"
     }
   },
   {
@@ -10132,9 +10132,9 @@
     "reprint_reason": "",
     "published_date": "2024-05-22",
     "practice": {
-      "ja": "今日中に、AIに「ざっくり」質問してから前提を追加する。",
-      "en": "Today, ask AI a rough question first, then fill in the context.",
-      "zh_tw": "今天之內，先「大致問一下」AI，再補充前提條件。"
+      "ja": "気になっていることをAIに一行でざっくり聞き、答えを見てから条件を一つ足す。",
+      "en": "Ask an AI a rough one-line question, then add one condition after you see the answer.",
+      "zh_tw": "用一行字向AI粗略提問，看過答案後再補充一個條件。"
     }
   },
   {
@@ -10191,9 +10191,9 @@
     "reprint_reason": "",
     "published_date": "2023-11-07",
     "practice": {
-      "ja": "今日中に、「退屈しない時間」を意識的に作る。小さな読書や散歩、料理など、日常の中に「小さな発見」を組み込む。",
-      "en": "Today, consciously create \"non-boring time\". Incorporate \"small discoveries\" into your daily routine through activities like reading, walking, or cooking. Avoiding boredom is the most practical way to prevent lethargy and self-denial.",
-      "zh_tw": "今天就有意識地創造「不無聊的時間」。將小小的閱讀、散步、烹飪等日常活動中融入「小發現」。"
+      "ja": "今の悩みを一つ、「調べれば分かること」と「悩んでも変わらないこと」に分ける。",
+      "en": "Split one worry into what you can find out and what worrying will not change.",
+      "zh_tw": "把一個煩惱分成「查了就知道的」和「再煩也不會改變的」。"
     }
   },
   {
@@ -10250,9 +10250,9 @@
     "reprint_reason": "",
     "published_date": "2022-12-15",
     "practice": {
-      "ja": "今日中に、縮小を前提とした経営戦略を策定する。",
-      "en": "Today, develop management strategies based on contraction. It is necessary to abandon the mindset of market expansion and build models that ensure sustainable profits through efficiency, high value-added, and concentrated investment.",
-      "zh_tw": "今天就制定以縮小為前提的經營戰略。需要拋棄以市場擴大為前提的思維，構建通過效率化、高附加價值化和集中投資來確保持續利益的模型。"
+      "ja": "自分の市区町村の20年後の推計人口を調べ、今の人口と並べて書く。",
+      "en": "Look up the projected population of your town in 20 years and write it next to today's figure.",
+      "zh_tw": "查出居住地區20年後的推估人口，和現在的人口並列寫下。"
     }
   },
   {
@@ -10309,9 +10309,9 @@
     "reprint_reason": "",
     "published_date": "2019-07-12",
     "practice": {
-      "ja": "今日中に、勤勉と節制を生活の軸に据える。",
-      "en": "Today, center diligence and moderation in daily life. Viewing daily work as a \"calling\" and self-actualizing it fosters spiritual fulfillment and social trust.",
-      "zh_tw": "今天就將勤勉與節制作為生活的核心。將日常工作視為「天職」，使其自我目的化，將帶來精神上的充實與社會信任。"
+      "ja": "今の仕事か役割を「天職」と呼べる点と呼べない点を、一つずつ書く。",
+      "en": "Write one way your work feels like a calling and one way it does not.",
+      "zh_tw": "針對目前的工作或角色，各寫一點「像天職」和「不像天職」之處。"
     }
   },
   {
@@ -10369,9 +10369,9 @@
     "reprint_reason": "",
     "published_date": "2022-12-16",
     "practice": {
-      "ja": "今日中に、共感を意識的に拡張する。",
-      "en": "Today, consciously expand empathy. Natural empathy tends to be biased towards those close to us, so training to imagine \"distant others\" through education, reading, and cross-cultural exchanges is necessary. This can broaden the reach of empathy.",
-      "zh_tw": "今天就有意識地擴展共感。自然的共感往往偏向身邊的人，因此需要通過教育、閱讀和異文化交流來訓練想像「遙遠的他者」。"
+      "ja": "会ったことのない人の役に立つことを一つ、寄付でも情報提供でもしてみる。",
+      "en": "Do one thing that helps someone you have never met, such as donating or sharing information.",
+      "zh_tw": "為素未謀面的人做一件有幫助的事，捐款或提供資訊都可以。"
     }
   },
   {
@@ -10426,9 +10426,9 @@
     "reprint_reason": "",
     "published_date": "2019-05-22",
     "practice": {
-      "ja": "今日中に、「日本」と「大日本帝国」を明確に区別する。歴史を語る際には、戦前と戦後の国家体制を混同しない視点を持つ。",
-      "en": "Today, clearly distinguish between \"Japan\" and \"Empire of Japan\". When discussing history, maintain a perspective that does not confuse pre-war and post-war state systems.",
-      "zh_tw": "今天就明確區分「日本」與「大日本帝國」。在講述歷史時，應持有不混淆戰前與戰後國家體制的視角。"
+      "ja": "歴史についての断定的な投稿を一つ選び、根拠の資料が示されているか確かめる。",
+      "en": "Pick one confident claim about history online and check whether it cites any source.",
+      "zh_tw": "選一則對歷史下定論的貼文，確認是否附有資料依據。"
     }
   },
   {
@@ -10485,9 +10485,9 @@
     "reprint_reason": "desc:文庫化",
     "published_date": "2019-09-11",
     "practice": {
-      "ja": "今日中に、理念より行動を選ぶ。理想を掲げるだけでなく、目の前の人を助ける行動を取ること。",
-      "en": "Choose action over ideals. Rather than merely advocating for ideals, take actions to help those around you.",
-      "zh_tw": "今天就選擇行動而非理念。不僅僅是高舉理想，還要採取行動幫助眼前的人。"
+      "ja": "手当ての方法を一つ調べ、家にある物で実際に練習してみる。",
+      "en": "Look up one first-aid technique and practice it with things you have at home.",
+      "zh_tw": "查一種急救方法，用家裡現有的物品實際練習一次。"
     }
   },
   {
@@ -10544,9 +10544,9 @@
     "reprint_reason": "",
     "published_date": "2022-07-21",
     "practice": {
-      "ja": "今日中に、学びを止めない。日常の中で小さな学びを積み重ねることが、人生の選択肢を広げる。",
-      "en": "Today, never stop learning. Accumulating small learnings in daily life broadens life's options.",
-      "zh_tw": "今天就持續學習。在日常生活中積累小的學習，能夠擴展人生的選擇。"
+      "ja": "迷って止まっていることを一つ選び、今日できる最初の動作を一つする。",
+      "en": "Pick one thing you have been hesitating over and take the first physical step today.",
+      "zh_tw": "選一件猶豫不前的事，今天就做出第一個動作。"
     }
   },
   {
@@ -10601,9 +10601,9 @@
     "reprint_reason": "",
     "published_date": "2015-10-17",
     "practice": {
-      "ja": "今日中に、読書ノートを作り、重要箇所を5〜9点に絞る。",
-      "en": "Today, create a reading notebook and focus on 5 to 9 key points. Instead of trying to record everything, extract and digitize only the core insights.",
-      "zh_tw": "今天就製作閱讀筆記，將重要內容精簡至5至9點。不必試圖記錄所有內容，而是提取核心洞察並數位化。"
+      "ja": "最近読んだ本を一冊選び、仕事か暮らしに使える点を五つまで書き出す。",
+      "en": "Take one book you read recently and list up to five points you can use in work or life.",
+      "zh_tw": "選一本最近讀過的書，列出最多五個能用在工作或生活上的重點。"
     }
   },
   {
@@ -10660,9 +10660,9 @@
     "reprint_reason": "",
     "published_date": "2020-01-20",
     "practice": {
-      "ja": "今日中に、貨幣を贈与として使う。余剰を貯め込まず、必要とする人に回すことで経済の循環を生む。",
-      "en": "Today, use money as a gift. Instead of hoarding surplus, circulate it to those in need, creating economic flow.",
-      "zh_tw": "今天就將貨幣用作贈與。不要囤積剩餘，將其回饋給需要的人，以促進經濟的循環。"
+      "ja": "自分が得意なことを一つ、身近な人に無料で手伝うと申し出る。",
+      "en": "Offer to help someone near you, for free, with something you are good at.",
+      "zh_tw": "用自己擅長的一件事，主動提出免費幫身邊的人。"
     }
   },
   {
@@ -10717,9 +10717,9 @@
     "reprint_reason": "",
     "published_date": "2019-08-06",
     "practice": {
-      "ja": "今日中に、生産性を高めるスキル投資を怠らない。構造的な停滞の中でも、個人のスキルや知識が付加価値を左右する。",
-      "en": "Today, do not neglect skill investment to enhance productivity. Even amid structural stagnation, individual skills and knowledge can influence added value.",
-      "zh_tw": "今天就不忽視提升生產力的技能投資。即使在結構性停滯中，個人的技能和知識仍然影響附加價值。"
+      "ja": "初対面の人を肩書きで判断した場面を一つ思い出し、ほかに知っていることを三つ書く。",
+      "en": "Recall one person you judged by their title and write three other things you know about them.",
+      "zh_tw": "想起一位你曾以頭銜判斷的人，寫下三件你對他的其他了解。"
     }
   },
   {
@@ -10777,9 +10777,9 @@
     "reprint_reason": "",
     "published_date": "2022-11-01",
     "practice": {
-      "ja": "今日中に、構造的問題を個人責任に還元しない。不幸や不満を「自己改善の不足」として処理せず、社会的・制度的な背景を考える。",
-      "en": "Today, do not reduce structural problems to individual responsibility. Consider the social and institutional contexts behind unhappiness or dissatisfaction instead of treating them as \"failures of self-improvement.\" Sharing problems through solidarity and collaboration is the first step toward true happiness.",
-      "zh_tw": "今天就不將結構性問題還原為個人責任。不要將不幸或不滿視為「自我改善的不足」，而要考慮社會和制度背景。"
+      "ja": "「前向きに」と励まされて苦しかったことを一つ書き、本当に必要だった助けを添える。",
+      "en": "Write about one time \"stay positive\" did not help, and add what help you really needed.",
+      "zh_tw": "寫下一次被勸「要正面思考」卻更難受的經驗，以及當時真正需要的幫助。"
     }
   },
   {
@@ -10834,9 +10834,9 @@
     "reprint_reason": "",
     "published_date": "2023-11-06",
     "practice": {
-      "ja": "今日中に、AIを使いこなしつつ、自分の頭で考える力を鍛える。AIに依存するほど思考力は退化する。",
-      "en": "Today, master AI while honing your own thinking skills. Over-reliance on AI can lead to a decline in critical thinking.",
-      "zh_tw": "今天就善用AI，同時鍛鍊自己的思考能力。過度依賴AI會導致思考能力退化。"
+      "ja": "AIに聞く前に自分の答えを三行で書き、そのあとAIの答えと比べる。",
+      "en": "Before asking an AI, write your own answer in three lines, then compare the two.",
+      "zh_tw": "問AI之前，先用三行寫下自己的答案，再和AI的回答比較。"
     }
   },
   {
@@ -10897,9 +10897,9 @@
     "reprint_reason": "",
     "published_date": "2023-04-26",
     "practice": {
-      "ja": "今日中に、更年期を「自分事」として学ぶ。パートナーや同僚の身体変化を理解することで、支え合う関係が築ける。",
-      "en": "Today, learn about menopause as \"your own issue\". Understanding the bodily changes of partners and colleagues can foster supportive relationships.",
-      "zh_tw": "今天就將更年期視為「自我事務」來學習。理解伴侶或同事的身體變化，能夠建立互相支持的關係。"
+      "ja": "体の変化で気になることを一つ書き、信頼できる情報源を一つ調べる。",
+      "en": "Write down one change in your body that concerns you and look it up in one trusted source.",
+      "zh_tw": "寫下一個在意的身體變化，並查閱一個可信賴的資料來源。"
     }
   },
   {
@@ -11011,9 +11011,9 @@
     "reprint_reason": "",
     "published_date": "2020-12-26",
     "practice": {
-      "ja": "今日中に、日本語教育を早期かつ体系的に提供する。",
-      "en": "Today, provide early and systematic Japanese language education. Delays in language acquisition impact overall learning, making support for Japanese language education from early childhood essential.",
-      "zh_tw": "今天就早期且系統性地提供日語教育。語言習得的延遲會影響整體學習，因此幼年期的日語教育支援至關重要。"
+      "ja": "近くにある日本語教室か、外国から来た人を支える団体を一つ調べる。",
+      "en": "Find one language class or support group near you for people who have come from abroad.",
+      "zh_tw": "查一個你住家附近為外國人開設的語言班或支援團體。"
     }
   },
   {
@@ -11126,9 +11126,9 @@
     "reprint_reason": "",
     "published_date": "2017-09-21",
     "practice": {
-      "ja": "今日中に、主食を減らし、おかず中心の食事に切り替える。ごはんやパンを減らし、肉・魚・豆腐・野菜を中心に構成する。",
-      "en": "Today, reduce staple foods and switch to a side-dish-centered diet. Decrease rice and bread, focusing on meat, fish, tofu, and vegetables.",
-      "zh_tw": "今天就減少主食，轉向以配菜為主的飲食。減少米飯和麵包的攝取，以肉類、魚類、豆腐和蔬菜為主。"
+      "ja": "今日の一食で、最初の五口を一口30回ずつ噛んで食べる。",
+      "en": "At one meal, chew each of your first five bites 30 times.",
+      "zh_tw": "今天選一餐，前五口每口嚼30下。"
     }
   },
   {
@@ -11184,9 +11184,9 @@
     "reprint_reason": "",
     "published_date": "2020-09-11",
     "practice": {
-      "ja": "今日中に、歴史を多視点で捉える。西洋・東洋という二項対立を超え、中央ユーラシアの視点から世界史を再考する。",
-      "en": "Today, approach history from multiple perspectives. Rethink world history from the viewpoint of central Eurasia, transcending the binary opposition of west and east.",
-      "zh_tw": "今天就從多視角理解歷史。超越西方與東方的二元對立，從中央歐亞的視角重新思考世界史。"
+      "ja": "地図でユーラシア大陸の中央を開き、知らない都市を一つ選んで調べる。",
+      "en": "Open a map of Central Asia, choose one city you do not know, and read about it.",
+      "zh_tw": "打開中亞地圖，選一個不認識的城市來查。"
     }
   },
   {
@@ -11241,9 +11241,9 @@
     "reprint_reason": "",
     "published_date": "2022-08-01",
     "practice": {
-      "ja": "今日中に、消費者としての選択を再考する。利便性だけでなく、企業の倫理や社会的責任を考慮して購買行動を選ぶこと。",
-      "en": "Today, reconsider choices as consumers. Choose purchasing behaviors that consider not only convenience but also corporate ethics and social responsibility.",
-      "zh_tw": "今天就重新思考作為消費者的選擇。不僅考慮便利性，還要考慮企業的倫理和社會責任，選擇購買行為。"
+      "ja": "通販で買おうとしている物を一つ選び、地元の店で買えるかを調べる。",
+      "en": "Choose one thing you were going to order online and check if a local shop sells it.",
+      "zh_tw": "選一件原本想網購的東西，查查在地商店有沒有賣。"
     }
   },
   {
@@ -11300,9 +11300,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-13",
     "practice": {
-      "ja": "今日中に、自分の風景を記録する。",
-      "en": "Today, record your own landscape. Document everyday landscapes through photos or writing and share them with family and friends, allowing personal memories to remain in the souls of others.",
-      "zh_tw": "今天就記錄自己的風景。透過照片或文字記錄日常風景，並與家人朋友分享，讓個人記憶留存在他人的靈魂中。"
+      "ja": "家族か友人と一緒に見た風景を一つ思い出し、その人に話すか、書いて送る。",
+      "en": "Recall one view you once shared with family or a friend, and tell them about it.",
+      "zh_tw": "回想一處曾和家人或朋友一起看過的風景，說給對方聽或寫給對方。"
     }
   },
   {
@@ -11360,9 +11360,9 @@
     "reprint_reason": "",
     "published_date": "2021-03-26",
     "practice": {
-      "ja": "今日中に、口頭指示を「消えない情報」に変える。",
-      "en": "Today, transform verbal instructions into \"permanent information\". Sharing information in a visual format, such as notes or chats, can compensate for weaknesses in working memory and prevent misunderstandings.",
-      "zh_tw": "今天就將口頭指示轉化為「不會消失的信息」。透過備忘錄或聊天等視覺化的方式共享信息，以補償工作記憶的不足，避免誤解。"
+      "ja": "口頭で伝えている用件を一つ、メモかメッセージに書いて渡す。",
+      "en": "Take one thing you usually say aloud and give it to the person in writing.",
+      "zh_tw": "把一件平常用口頭交代的事，寫成便條或訊息給對方。"
     }
   },
   {
@@ -11419,9 +11419,9 @@
     "reprint_reason": "",
     "published_date": "2019-03-13",
     "practice": {
-      "ja": "今日中に、「支え」を再構築する社会的連帯の回復。",
-      "en": "Today, reconstruct social solidarity as a form of \"support\". Position foreign support as part of creating a \"society where we live together,\" and encourage collaboration among local communities, businesses, and government to rebuild social support.",
-      "zh_tw": "今天就重建「支撐」的社會連帶。將外國人支援視為「共生社會」建設的一部分，要求地方、企業和政府協同重建社會支撐。"
+      "ja": "自分の市区町村が出している、外国語ややさしい日本語の案内を一つ読む。",
+      "en": "Find and read one notice your town publishes for residents who speak other languages.",
+      "zh_tw": "找一份所在地區為外籍居民製作的多語資訊來讀。"
     }
   },
   {
@@ -11479,9 +11479,9 @@
     "reprint_reason": "",
     "published_date": "2021-04-20",
     "practice": {
-      "ja": "今日中に、グローバルな視点で歴史を再構築する。",
-      "en": "Today, reconstruct history from a global perspective. It is crucial to view world history not as \"Eurocentric,\" but as a \"history of interconnectedness.\" By being aware of inter-regional connections, insights relevant to modern international issues can be gained.",
-      "zh_tw": "今天就以全球視角重構歷史。將世界史視為「相互連結的歷史」，而非「歐洲中心」，是非常重要的。"
+      "ja": "台所にある食べ物を一つ選び、原産地と日本や自分の国へ伝わった道筋を調べる。",
+      "en": "Pick one food in your kitchen and look up where it originated and how it reached your country.",
+      "zh_tw": "從廚房選一樣食材，查查它的原產地，以及如何傳到你的國家。"
     }
   },
   {
@@ -11536,9 +11536,9 @@
     "reprint_reason": "",
     "published_date": "2024-01-19",
     "practice": {
-      "ja": "今日中に、AIの仕組みを理解する。",
-      "en": "Today, understand the mechanisms of AI. By learning the basics of transformers and attention mechanisms, you can critically evaluate AI outputs.",
-      "zh_tw": "今天就理解AI的運作原理。學習變壓器和注意力機制的基本知識，以便能夠批判性地評估AI的輸出。"
+      "ja": "自分がよく知っていることをAIに質問し、答えの間違いか不足を一つ見つける。",
+      "en": "Ask an AI about something you know well and find one error or gap in its answer.",
+      "zh_tw": "問AI一個自己很熟悉的主題，找出答案中的一個錯誤或不足。"
     }
   },
   {
@@ -11710,9 +11710,9 @@
     "reprint_reason": "",
     "published_date": "2023-01-06",
     "practice": {
-      "ja": "今日中に、消費の裏側を見つめる。安価な商品やサービスの背景にある労働構造を意識すること。",
-      "en": "Today, examine the realities behind consumption. Be aware of the labor structures behind cheap products and services.",
-      "zh_tw": "今天就關注消費背後的真相。意識到廉價商品和服務背後的勞動結構。"
+      "ja": "今着ている服のタグを見て、作られた国と、そこの縫製の仕事について調べる。",
+      "en": "Check the tag on your clothes and look up the country where they were made and its garment work.",
+      "zh_tw": "看看身上衣服的標籤，查查生產國和當地的縫製工作。"
     }
   },
   {
@@ -11770,9 +11770,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-06",
     "practice": {
-      "ja": "今日中に、ラベル化から自由になる。「○○系」といった分類を自分に当てはめず、変化する自分を肯定する。",
-      "en": "Today, free yourself from labeling. Avoid fitting yourself into categories like \"○○ type\" and affirm your evolving self. Choosing a way of living based on your own feelings rather than social categories is the first step towards alleviating suffocation.",
-      "zh_tw": "今天就擺脫標籤化。不要將自己歸類為「○○系」，而是肯定不斷變化的自己。"
+      "ja": "自分に貼られた「〇〇系」というラベルを一つ書き、当てはまらない点を三つ挙げる。",
+      "en": "Write one label people put on you and list three ways it does not fit.",
+      "zh_tw": "寫下別人貼在你身上的一個標籤，列出三個不符合的地方。"
     }
   },
   {
@@ -11829,9 +11829,9 @@
     "reprint_reason": "",
     "published_date": "2020-11-11",
     "practice": {
-      "ja": "今日中に、「希望」を語る前に、相手の現実を理解する。励ましの言葉が時に重荷になる。",
-      "en": "Today, understand the other person's reality before speaking of \"hope\". Words of encouragement can sometimes become a burden.",
-      "zh_tw": "今天就在談論「希望」之前，理解對方的現實。鼓勵的話語有時會成為負擔。"
+      "ja": "励ましたい相手に「頑張って」ではなく、「何があると助かる？」とたずねる。",
+      "en": "Instead of saying \"hang in there,\" ask someone, \"What would help you right now?\"",
+      "zh_tw": "對想鼓勵的人，不說「加油」，改問「有什麼能幫上你的？」"
     }
   },
   {
@@ -11945,9 +11945,9 @@
     "reprint_reason": "",
     "published_date": "2024-08-09",
     "practice": {
-      "ja": "今日中に、「タテ・ヨコ・算数」で日常を分析する。",
-      "en": "Today, analyze daily life using \"vertical, horizontal, and mathematics\". Develop a habit of considering news and events through the three axes of historical background, international perspectives, and data support.",
-      "zh_tw": "今天就以「縱・橫・數學」分析日常。養成從歷史背景、國際視角和數據支持三個軸心來思考新聞和事件的習慣。"
+      "ja": "気になる話題を一つ選び、昔はどうか、他国はどうか、数字はどうかを一つずつ調べる。",
+      "en": "For one topic, look up how it was in the past, how it is in another country, and one number.",
+      "zh_tw": "選一個話題，各查一項：過去如何、其他國家如何、數據如何。"
     }
   },
   {
@@ -12005,9 +12005,9 @@
     "reprint_reason": "",
     "published_date": "2020-06-18",
     "practice": {
-      "ja": "今日中に、小さな幸福を意識的に味わう。日常の中にある静かな喜びを見逃さないこと。",
-      "en": "Today, consciously savor small happiness. Do not overlook the quiet joys in daily life.",
-      "zh_tw": "今天就有意識地品味小幸福。不要忽視日常中的靜謐喜悅。"
+      "ja": "温かい飲み物を一杯いれ、ほかのことをせずに最後まで味わう。",
+      "en": "Make one hot drink and enjoy it to the end without doing anything else.",
+      "zh_tw": "泡一杯熱飲，不做別的事，專心喝完。"
     }
   },
   {
@@ -12064,9 +12064,9 @@
     "reprint_reason": "",
     "published_date": "2024-04-26",
     "practice": {
-      "ja": "今日中に、仕事をおもしろくする工夫を取り入れる。退屈を感じた瞬間こそ創造のチャンス。",
-      "en": "Today, incorporate ways to make work interesting. The moment you feel bored is a chance for creativity.",
-      "zh_tw": "今天就融入讓工作有趣的創意。當感到無聊的瞬間正是創造的機會。"
+      "ja": "退屈な作業を一つ選び、時間を計るなど遊びの要素を一つ足してやる。",
+      "en": "Take one boring task and add a game to it, such as racing the clock.",
+      "zh_tw": "選一件無聊的工作，加入一個遊戲元素，例如計時挑戰。"
     }
   },
   {
@@ -12123,9 +12123,9 @@
     "reprint_reason": "",
     "published_date": "2023-08-07",
     "practice": {
-      "ja": "今日中に、沈黙をやめ、自分の声を取り戻す。不条理に対して黙ることは支配の再生産である。",
-      "en": "Today, stop the silence and reclaim your voice. Remaining silent in the face of absurdity reproduces domination.",
-      "zh_tw": "今天就停止沉默，找回自己的聲音。對不合理的沉默是支配的再生產。"
+      "ja": "使っていない物を一つ、必要としている人に譲る連絡をする。",
+      "en": "Contact someone who could use it and offer them one thing you no longer need.",
+      "zh_tw": "把一件用不到的東西，聯絡並讓給需要的人。"
     }
   },
   {
@@ -12183,9 +12183,9 @@
     "reprint_reason": "",
     "published_date": "2020-10-24",
     "practice": {
-      "ja": "今日中に、継続的ビルドと自動テストを導入する。",
-      "en": "Today, implement continuous builds and automated testing. Establish a foundation that allows changes to be reflected safely and quickly, thereby balancing development speed and quality.",
-      "zh_tw": "今天就導入持續建置和自動化測試。透過建立安全且快速反映變更的基礎，實現開發速度和品質的平衡。"
+      "ja": "後回しにしてきた小さな不具合を一つ選び、今日のうちに片づける。",
+      "en": "Pick one small fault you have been living with and fix it.",
+      "zh_tw": "選一個一直放著不管的小毛病，今天就把它解決。"
     }
   },
   {
@@ -12240,9 +12240,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-15",
     "practice": {
-      "ja": "今日中に、誤読を恐れず、創造的に受け入れる。",
-      "en": "Today, embrace misunderstandings and accept them creatively. Rather than denying misunderstandings between cultures, adopt an attitude that utilizes them as sources for new expressions and ideas.",
-      "zh_tw": "今天就不畏誤讀，創造性地接受。不否定異文化間的誤解，並將其作為新表達或新想法的源泉。"
+      "ja": "海外で変わった日本料理を一つ調べ、元の料理との違いを書く。",
+      "en": "Look up one Japanese dish that changed abroad and note how it differs from the original.",
+      "zh_tw": "查一道在海外變了樣的日本料理，寫下與原版的差異。"
     }
   },
   {
@@ -12297,9 +12297,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-22",
     "practice": {
-      "ja": "今日中に、1日10分の筋トレを習慣化する。タイマーをセットし、短時間でも限界まで追い込む。",
-      "en": "Today, make 10 minutes of strength training a habit. Set a timer and push yourself to your limits, even for a short time.",
-      "zh_tw": "今天就將每天10分鐘的健身習慣化。設定計時器，即使時間短也要全力以赴。"
+      "ja": "タイマーを10分に合わせ、無理のない範囲でスクワットか腕立て伏せをする。",
+      "en": "Set a timer for ten minutes and do squats or push-ups at a pace that is safe for you.",
+      "zh_tw": "計時十分鐘，在不勉強的範圍內做深蹲或伏地挺身。"
     }
   },
   {
@@ -12354,9 +12354,9 @@
     "reprint_reason": "",
     "published_date": "2018-10-06",
     "practice": {
-      "ja": "今日中に、読んだ記事の出典を一つ開いて確認する。",
-      "en": "Today, open one of the sources cited in an article you read and check it.",
-      "zh_tw": "今天就打開一個讀過的文章所引用的來源，親自查證。"
+      "ja": "最近読んだ記事の出典を一つ開き、書かれている内容が本当に載っているか確かめる。",
+      "en": "Open one source cited in an article you read and check that it really says what was claimed.",
+      "zh_tw": "打開最近讀過的文章的一個出處，確認內容是否真的有寫。"
     }
   },
   {
@@ -12411,9 +12411,9 @@
     "reprint_reason": "",
     "published_date": "2022-08-18",
     "practice": {
-      "ja": "今日中に、他者との関係を恐れず築く。",
-      "en": "Today, build relationships without fear. As shown by examples of being saved by the warmth of others in difficult times, seeking help and not isolating oneself is the first step toward regeneration.",
-      "zh_tw": "今天就勇於建立與他人的關係。正如在困境中受到他人溫暖的案例所示，不孤立自己，勇於尋求幫助是重生的第一步。"
+      "ja": "五年前の自分が悩んでいたことを一つ書き、その後どうなったかを添える。",
+      "en": "Write down one thing you worried about five years ago and how it turned out.",
+      "zh_tw": "寫下五年前煩惱的一件事，以及後來的結果。"
     }
   },
   {
@@ -12468,9 +12468,9 @@
     "reprint_reason": "",
     "published_date": "2021-01-30",
     "practice": {
-      "ja": "今日中に、まず自分に投資する。現金1000万円以下の段階では、金融商品よりもスキルや知識への投資が最も効率的である。",
-      "en": "Today, invest in yourself first. At a stage where cash is below 10 million yen, investing in skills and knowledge is more efficient than financial products.",
-      "zh_tw": "今天就首先投資於自己。在現金少於1000萬日圓的階段，投資於技能與知識比金融商品更有效率。"
+      "ja": "持っている物とお金、借りているお金を紙の左右に分けて書き出す。",
+      "en": "On one sheet, list what you own on the left and what you owe on the right.",
+      "zh_tw": "在一張紙的左右兩邊，分別寫下自己擁有的和欠下的。"
     }
   },
   {
@@ -12526,9 +12526,9 @@
     "reprint_reason": "",
     "published_date": "2022-02-16",
     "practice": {
-      "ja": "今日中に、企画段階での要求・要件を徹底的に明確化する。",
-      "en": "Today, thoroughly clarify requirements and needs in the planning phase. To prevent the inflation of correction costs, utilize 5w2H and review meetings to eliminate ambiguity.",
-      "zh_tw": "今天就徹底明確企劃階段的需求與要件。為了防止修正成本的膨脹，利用5W2H和審查會議來消除模糊性。"
+      "ja": "これから頼む用事を一つ選び、目的、期限、完成の条件を一行ずつ書く。",
+      "en": "Choose one thing you will ask someone to do and write its purpose, deadline, and what \"done\" means.",
+      "zh_tw": "選一件準備請人做的事，各用一行寫下目的、期限和完成標準。"
     }
   },
   {
@@ -12585,9 +12585,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-17",
     "practice": {
-      "ja": "今日中に、「ＭＭＫ」を日常に導入する。",
-      "en": "Today, introduce \"MMK\" into daily life. By consciously working without waste, without strain, and with a good mood, stress resilience and productivity will improve.",
-      "zh_tw": "今天就將「ＭＭＫ」導入日常生活。只需意識到省去無駄、不勉強、愉快地工作，就能提高抗壓能力和生產力。"
+      "ja": "今日の作業を一つ、65点の出来で終わりにする。",
+      "en": "Finish one task today at 65 percent and call it done.",
+      "zh_tw": "今天選一件工作，做到65分就收工。"
     }
   },
   {
@@ -12642,9 +12642,9 @@
     "reprint_reason": "",
     "published_date": "2019-10-04",
     "practice": {
-      "ja": "今日中に、理想と現実のバランスを取る。理念に溺れず、現実の制約を見据えることが、持続的な成功の鍵である。",
-      "en": "Today, balance idealism and reality. Avoid drowning in ideals; recognizing the constraints of reality is key to sustainable success.",
-      "zh_tw": "今天就平衡理想與現實。不沉溺於理念，應該直視現實的制約，這是持續成功的關鍵。"
+      "ja": "自分に都合よく考えていることを一つ書き、信頼する人なら何と言うかを添える。",
+      "en": "Write one thing you may be fooling yourself about, and what a trusted friend would say.",
+      "zh_tw": "寫下一件可能在自欺的事，以及信任的人會怎麼說。"
     }
   },
   {
@@ -12701,9 +12701,9 @@
     "reprint_reason": "",
     "published_date": "2020-07-04",
     "practice": {
-      "ja": "今日中に、1日15分、思考を文字化する時間を設ける。",
-      "en": "Today, set aside 15 minutes a day to write down your thoughts. Even a short daily practice of jotting down your thoughts and feelings in a notebook can help organize your thinking and clarify actions.",
-      "zh_tw": "今天就每天花15分鐘將思考文字化。即使是短時間，每天將自己的想法和情感寫在筆記本上，可以促進思考的整理和行動的明確化。"
+      "ja": "今週かなえたいことを一つ、期限と数字を入れて「〜した」と書く。",
+      "en": "Write one goal for this week with a deadline and a number, as if it were already done.",
+      "zh_tw": "寫下本週想達成的一件事，加上期限和數字，並用「已經完成」的語氣。"
     }
   },
   {
@@ -12760,9 +12760,9 @@
     "reprint_reason": "",
     "published_date": "2020-09-08",
     "practice": {
-      "ja": "今日中に、人と直接会うことを恐れない。オンライン全盛の時代でも、信頼と情報の核心はリアルな対話から生まれる。",
-      "en": "Today, do not fear meeting people face-to-face. Even in an online-dominated era, the core of trust and information arises from real dialogue.",
-      "zh_tw": "今天就不怕與人直接會面。在網絡盛行的時代，信任與資訊的核心仍然源於真實的對話。"
+      "ja": "過去の失敗を一つ選び、「反省すること」と「感謝すること」を一行ずつ書く。",
+      "en": "Choose one past failure and write one line of regret and one line of thanks.",
+      "zh_tw": "選一次過去的失敗，各寫一行「要反省的」和「要感謝的」。"
     }
   },
   {
@@ -12817,9 +12817,9 @@
     "reprint_reason": "",
     "published_date": "2021-09-28",
     "practice": {
-      "ja": "今日中に、お金のむこうにいる人を想像する。",
-      "en": "Today, imagine the people behind the money. Every time you consume or invest, think about \"who is working\" and \"who will benefit from this\" to reframe the economy as a human endeavor.",
-      "zh_tw": "今天就想像金錢背後的人。在每次消費或投資時，思考「誰在工作」「誰會因此受益」，這樣可以重新理解經濟作為人類活動的本質。"
+      "ja": "今日買った物を一つ選び、手元に届くまでに働いた人を五人想像して書く。",
+      "en": "Take one thing you bought and list five people whose work brought it to you.",
+      "zh_tw": "選一件今天買的東西，想像並寫下讓它送到你手中的五種工作者。"
     }
   },
   {
@@ -12876,9 +12876,9 @@
     "reprint_reason": "",
     "published_date": "2023-02-15",
     "practice": {
-      "ja": "今日中に、友を「理解しよう」としすぎない。",
-      "en": "Today, don’t try too hard to \"understand\" your friends. Accept others as they are without reconstructing them in your imagination; this is the true starting point of friendship.",
-      "zh_tw": "今天就不要過度「理解」朋友。接受他人作為其本身，而不是用自己的想像重新構建，這才是真正友情的起點。"
+      "ja": "友人を一人思い浮かべ、自分と違うところで好きな点を一つ書く。",
+      "en": "Think of a friend and write one way they differ from you that you like.",
+      "zh_tw": "想一位朋友，寫下一個他和你不同、而你很欣賞的地方。"
     }
   },
   {
@@ -12935,9 +12935,9 @@
     "reprint_reason": "",
     "published_date": "2020-03-11",
     "practice": {
-      "ja": "今日中に、自分が受け取った贈与を振り返る。過去の出来事の中に、他者からの思いや支援を見出す時間を持つ。",
-      "en": "Today, reflect on the gifts you have received. Take time to find the thoughts and support from others in past events.",
-      "zh_tw": "今天就反思自己所接受的贈與。花時間在過去的事件中，發現來自他人的關懷與支持。"
+      "ja": "気づかないうちに受け取っていた親切を一つ思い出し、誰からだったかを書く。",
+      "en": "Recall one kindness you failed to notice at the time and write down who it came from.",
+      "zh_tw": "想起一份當時沒察覺的善意，寫下是誰給的。"
     }
   },
   {
@@ -12992,9 +12992,9 @@
     "reprint_reason": "desc:文庫化",
     "published_date": "2026-01-19",
     "practice": {
-      "ja": "今日中に、「構想ノート」を作る。",
-      "en": "Today, create a \"planning notebook\". By clarifying the \"core\" of your work and organizing characters, settings, and structure in a notebook, you can avoid losing sight of the story's direction.",
-      "zh_tw": "今天就製作「構思筆記」。明確作品的「核心」，整理角色、舞台和結構的筆記，以便不迷失故事的方向。"
+      "ja": "今いる場所の様子を、「きれい」「楽しい」などの感想を使わずに三行で描写する。",
+      "en": "Describe where you are in three lines without words of judgment such as \"nice\" or \"fun.\"",
+      "zh_tw": "用三行字描寫現在所在的地方，不用「漂亮」「開心」等感想詞。"
     }
   },
   {
@@ -13167,9 +13167,9 @@
     "reprint_reason": "",
     "published_date": "2023-06-23",
     "practice": {
-      "ja": "今日中に、絶望の中でも希望を紡ぐ。どんな状況でも「生を紡ぐ」意志を失わないことが重要である。",
-      "en": "Today, weave hope even in despair. It is crucial to never lose the will to \"weave life\" regardless of the situation. Accumulating small actions shapes hope for the future.",
-      "zh_tw": "今天就在絕望中編織希望。無論情況如何，重要的是不失去「編織生命」的意志。"
+      "ja": "許せずにいる出来事を一つ、誰にも見せないつもりで書き、紙を折って閉じる。",
+      "en": "Write about one thing you have not forgiven, for your eyes only, then fold the paper shut.",
+      "zh_tw": "把一件無法釋懷的事寫下來，不給任何人看，然後把紙摺起來。"
     }
   },
   {
@@ -13226,9 +13226,9 @@
     "reprint_reason": "",
     "published_date": "2023-11-15",
     "practice": {
-      "ja": "今日中に、構造的視点から世代間対話を始める。",
-      "en": "Today, initiate intergenerational dialogue from a structural perspective. Understanding the biases in social security systems and employment structures, rather than engaging in emotional \"youth criticism\" or \"old-age blame,\" is the first step in building a common foundation.",
-      "zh_tw": "今天就從結構性視角開始世代對話。以情感化的「年輕人批判」或「老害論」為起點，理解社會保障制度和就業結構的偏差，將是建立共同基礎的第一步。"
+      "ja": "自分の失敗談を一つ、年下の人に話すつもりで短く書く。",
+      "en": "Write a short account of one of your failures, as if telling someone younger.",
+      "zh_tw": "把自己的一次失敗，像說給年輕人聽那樣簡短寫下。"
     }
   },
   {
@@ -13284,9 +13284,9 @@
     "reprint_reason": "",
     "published_date": "2022-05-09",
     "practice": {
-      "ja": "今日中に、定例業務を仕組み化・外部化して「考える時間」を確保する。",
-      "en": "Today, systematize and externalize routine tasks to secure \"thinking time\". Automate and outsource daily operations to create time for improvement and strategy formulation.",
-      "zh_tw": "今天就將例行業務制度化和外部化，以確保「思考時間」。自動化和外包日常業務，創造可用於改善和策略規劃的時間。"
+      "ja": "最近起きた困り事を一つ選び、「とりあえずの対処」と「二度と起きない対処」を書く。",
+      "en": "Choose one recent problem and write both a quick fix and a fix that stops it from returning.",
+      "zh_tw": "選一個最近的麻煩，寫下「暫時處理」和「根本解決」兩種做法。"
     }
   },
   {
@@ -13401,9 +13401,9 @@
     "reprint_reason": "",
     "published_date": "2023-09-21",
     "practice": {
-      "ja": "今日中に、自分の思考をモデルとして可視化する。",
-      "en": "Today, visualize your thinking as a model. By being aware of which elements you prioritize and what you discard, you can enhance the transparency and reproducibility of your thought processes.",
-      "zh_tw": "今天就將自己的思考可視化為模型。意識到重視哪些要素，捨棄了什麼，可以提高思考的透明性和可重現性。"
+      "ja": "悩みを一つ選び、関係する要素を書き出して、大事な三つだけを残す。",
+      "en": "Take one problem, list everything involved, and cross out all but the three that matter most.",
+      "zh_tw": "選一個煩惱，列出相關因素，只留下最重要的三個。"
     }
   },
   {
@@ -13460,9 +13460,9 @@
     "reprint_reason": "",
     "published_date": "2025-04-10",
     "practice": {
-      "ja": "今日中に、「べき」ではなく「選択」で生きる。",
-      "en": "Today, live by \"choice,\" not \"should\". Choosing actions based on one's beliefs rather than conforming to societal expectations brings about mental freedom.",
-      "zh_tw": "今天就以「選擇」而非「應該」生活。不必遵循社會期望，而是根據自己的信念選擇行動，這將帶來精神上的自由。"
+      "ja": "誰かとの食い違いを一つ選び、自分の見方と相手の見方を二段に分けて書く。",
+      "en": "Choose one disagreement and write your version and the other person's in two columns.",
+      "zh_tw": "選一次和別人的分歧，把自己和對方的看法分成兩欄寫下。"
     }
   },
   {
@@ -13519,9 +13519,9 @@
     "reprint_reason": "",
     "published_date": "2020-12-21",
     "practice": {
-      "ja": "今日中に、「真にやりたいこと」に取り組む。",
-      "en": "Today, engage in what you truly want to do. Acting according to your inner impulses rather than the expectations of others or society is the starting point for a consumatory way of life.",
-      "zh_tw": "今天就投入「真正想做的事情」。不要依賴他人或社會的期待，而是遵循內心的衝動行動，這是消費主義生活方式的起點。"
+      "ja": "応援したい店か作り手を一つ選び、買うか、感想を送る。",
+      "en": "Choose one shop or maker you want to support and buy something or send them a kind note.",
+      "zh_tw": "選一家想支持的店或創作者，買點東西或寄上感想。"
     }
   },
   {
@@ -13636,9 +13636,9 @@
     "reprint_reason": "",
     "published_date": "2021-07-27",
     "practice": {
-      "ja": "今日中に、「いいこと日記」を始める。毎日一つ、良かったことを記録する。",
-      "en": "Start a \"gratitude journal\". Record one positive thing each day.",
-      "zh_tw": "今天就開始「好事日記」。每天記錄一件好事，能將大腦的焦點轉向正面，培養感恩和幸福感。"
+      "ja": "今日使った「でも」「だって」を一回見つけ、別の言い方に直して書く。",
+      "en": "Catch yourself saying \"but\" or \"because\" as an excuse once today and rewrite the sentence.",
+      "zh_tw": "找出今天說過的一次「可是」或「因為」，改寫成另一種說法。"
     }
   },
   {
@@ -13695,9 +13695,9 @@
     "reprint_reason": "",
     "published_date": "2020-09-02",
     "practice": {
-      "ja": "今日中に、今そばにいる人を大切にする。過去や未来にとらわれず、今目の前にいる人と丁寧に関わることが、幸福の基礎となる。",
-      "en": "Today, cherish the people who are here now. Engaging meaningfully with those in front of you, without being bound by the past or future, forms the foundation of happiness.",
-      "zh_tw": "今天就珍惜身邊的人。不被過去或未來所束縛，與眼前的人建立細膩的關係，這是幸福的基礎。"
+      "ja": "自分が人から受け取ってうれしかったことを一つ、別の人に同じようにする。",
+      "en": "Think of one kind thing someone did for you and do the same for another person.",
+      "zh_tw": "想一件別人為你做過、讓你開心的事，對另一個人也這樣做。"
     }
   },
   {
@@ -13756,9 +13756,9 @@
     "reprint_reason": "",
     "published_date": "2017-10-15",
     "practice": {
-      "ja": "今日中に、教師の専門性と自律性を尊重する。",
-      "en": "Today, respect the professionalism and autonomy of teachers. Rather than surveillance and reporting, a system design that trusts teachers and guarantees their discretion as professionals is required.",
-      "zh_tw": "今天就尊重教師的專業性和自主性。需要設計制度以信任教師，保障其專業職業的裁量權，而非監視和報告。"
+      "ja": "自分が受けた教育で今も役立っていることを一つ、その理由とともに書く。",
+      "en": "Write down one thing from your schooling that still helps you, and why.",
+      "zh_tw": "寫下自己受過的教育中至今仍有用的一件事，以及原因。"
     }
   },
   {
@@ -13815,9 +13815,9 @@
     "reprint_reason": "",
     "published_date": "2018-10-09",
     "practice": {
-      "ja": "今日中に、現場に足を運び、関係を築く。製造や開発の現場を直接見ることで、品質・コスト・信頼の三要素を同時に理解できる。",
-      "en": "Today, visit the site and build relationships. By directly observing manufacturing and development sites, you can simultaneously understand the three elements of quality, cost, and trust.",
-      "zh_tw": "今天就親自到現場，建立關係。直接觀察製造或開發現場，可以同時理解品質、成本和信任三要素。"
+      "ja": "使わなくなった物を一つ、電源を抜いた安全な状態で観察し、作りを絵に描く。",
+      "en": "Look closely at one old, unplugged object and sketch how it is put together.",
+      "zh_tw": "找一件不再使用、已拔掉電源的物品，觀察並畫出它的構造。"
     }
   },
   {
@@ -13874,9 +13874,9 @@
     "reprint_reason": "",
     "published_date": "2021-12-20",
     "practice": {
-      "ja": "今日中に、読書内容を「紙１枚」にまとめる。「What」「Why」「How」で構成し、要点を一枚に凝縮する。",
-      "en": "Today, summarize reading content on \"one sheet of paper\". Structure it with \"what,\" \"why,\" and \"how,\" condensing key points onto one page. The constraints clarify the focus of thought and aid memory retention.",
-      "zh_tw": "今天就將閱讀內容總結為「一張紙」。以「What」「Why」「How」構成，將要點濃縮於一張紙上。"
+      "ja": "紙を一枚用意し、読んだ本の「何を・なぜ・どう使う」を一行ずつ書く。",
+      "en": "On one sheet, write one line each on a book's what, why, and how you will use it.",
+      "zh_tw": "用一張紙，各以一行寫下一本書的「什麼、為何、如何運用」。"
     }
   },
   {
@@ -13932,9 +13932,9 @@
     "reprint_reason": "",
     "published_date": "2023-01-10",
     "practice": {
-      "ja": "今日中に、〈コモン〉を守り、再生する行動を取る。",
-      "en": "Today, take action to protect and regenerate the commons. Safeguarding shared assets like public libraries, parks, and water resources from commodification is the first step toward societal regeneration.",
-      "zh_tw": "今天就採取行動保護和再生〈共同體〉。保護公共圖書館、公園、水資源等共享財產，將是社會再生的第一步。"
+      "ja": "傷んだ服か道具を一つ選び、買い替えずに直せるかを試す。",
+      "en": "Pick one worn item of clothing or tool and try to mend it instead of replacing it.",
+      "zh_tw": "選一件破損的衣服或工具，試著修補而不是換新的。"
     }
   },
   {
@@ -13992,9 +13992,9 @@
     "reprint_reason": "",
     "published_date": "2019-09-25",
     "practice": {
-      "ja": "今日中に、学問を社会実装の視点で捉える。",
-      "en": "Today, approach scholarship from a social implementation perspective. By adopting a stance like Michizane's, which connects knowledge to real-world problem-solving, we can reaffirm the public value of scholarship.",
-      "zh_tw": "今天就從社會實施的角度看待學問。像道真一樣，將知識與現實問題解決相結合，重新確認學問的公共價值。"
+      "ja": "よく知られた歴史上の人物を一人選び、伝説と史実の違いを一つ調べる。",
+      "en": "Choose one well-known historical figure and look up one difference between legend and record.",
+      "zh_tw": "選一位有名的歷史人物，查出一個傳說與史實的差異。"
     }
   },
   {
@@ -14051,9 +14051,9 @@
     "reprint_reason": "",
     "published_date": "2021-01-10",
     "practice": {
-      "ja": "今日中に、仕事を「人生の3割」として位置づける。",
-      "en": "Today, position work as \"30% of life\". By not seeking excessive meaning in work and being aware of the balance in overall life, one can prevent burnout and overwork.",
-      "zh_tw": "今天就將工作定位為「人生的30%」。不對工作賦予過多意義，意識到生活整體的平衡，以防止倦怠和過勞。"
+      "ja": "できないのに手放せずにいることを一つ選び、きっぱりあきらめると決める。",
+      "en": "Choose one thing you cannot do but have not let go of, and decide to give it up.",
+      "zh_tw": "選一件做不到卻放不下的事，決定乾脆放棄。"
     }
   },
   {
@@ -14171,9 +14171,9 @@
     "reprint_reason": "",
     "published_date": "2021-06-11",
     "practice": {
-      "ja": "今日中に、ネタ帳を日常的に更新する。思いついたアイデアを即座に記録することで、継続的な発信の基盤を作る。",
-      "en": "Today, regularly update a notebook of ideas. By immediately recording ideas as they come, you create a foundation for continuous output.",
-      "zh_tw": "今天就日常更新靈感筆記。即時記錄想到的點子，為持續發信打下基礎。"
+      "ja": "自分が書いた文章を一つ選び、なくても通じる言葉を五つ削る。",
+      "en": "Take something you wrote and cut five words it does not need.",
+      "zh_tw": "選一段自己寫的文字，刪掉五個不影響意思的詞。"
     }
   },
   {
@@ -14229,9 +14229,9 @@
     "reprint_reason": "",
     "published_date": "2022-03-11",
     "practice": {
-      "ja": "今日中に、リスク許容度を「３分の１ルール」で設計する。",
-      "en": "Today, design your risk tolerance using the \"one-third rule\". Determine your investment amount based on whether you can tolerate losing one-third of it after one year.",
-      "zh_tw": "今天就以「三分之一法則」設計風險承受度。根據一年後是否能承受投資額的三分之一損失來決定投資額。"
+      "ja": "使っている金融サービスを一つ選び、払っている手数料がいくらかを確かめる。",
+      "en": "Pick one financial service you use and check how much you pay in fees.",
+      "zh_tw": "選一項正在使用的金融服務，確認自己付了多少手續費。"
     }
   },
   {
@@ -14295,9 +14295,9 @@
     "reprint_reason": "",
     "published_date": "2020-07-20",
     "practice": {
-      "ja": "今日中に、失敗を恐れず学びの文化を育てる。",
-      "en": "Today, cultivate a culture of learning without fear of failure. To transform crises into opportunities, both individuals and organizations need to institutionalize the attitude of \"learning from failure.\" A culture that values trial and error will enhance societal flexibility.",
-      "zh_tw": "今天就不懼失敗，培養學習文化。為了將危機轉化為養分，個人與組織都需制度化「從失敗中學習」的姿態。"
+      "ja": "学び直したい分野を一つ選び、無料の講座か動画を15分だけ見る。",
+      "en": "Choose one subject you want to relearn and watch 15 minutes of a free class or video.",
+      "zh_tw": "選一個想重新學習的領域，看15分鐘免費課程或影片。"
     }
   },
   {
@@ -14352,9 +14352,9 @@
     "reprint_reason": "",
     "published_date": "2021-06-19",
     "practice": {
-      "ja": "今日中に、分散型IDの理解と導入を検討する。",
-      "en": "Today, consider understanding and implementing decentralized IDs. Decentralized IDs utilizing blockchain allow individuals to manage their own data.",
-      "zh_tw": "今天就考慮理解與導入分散型ID。利用區塊鏈的分散型ID，讓個人能夠管理自己的數據。"
+      "ja": "よく使うサービスを一つ選び、二段階認証が有効かどうかを確かめる。",
+      "en": "Pick one online service you use and check whether two-step verification is on.",
+      "zh_tw": "選一個常用的網路服務，確認是否已開啟兩步驟驗證。"
     }
   },
   {
@@ -14410,9 +14410,9 @@
     "reprint_reason": "",
     "published_date": "2019-09-20",
     "practice": {
-      "ja": "今日中に、先入観を手放して聞く。異なる意見を持つ人の話を遮らずに聞くこと。",
-      "en": "Today, let go of preconceptions and listen. Listen to people with differing opinions without interrupting.",
-      "zh_tw": "今天就放下先入為主的觀念，傾聽。不打斷持有不同意見的人的話，首先要有「聆聽」的姿態，這是超越分裂的第一步。"
+      "ja": "自分が普段見ない新聞かサイトを一つ開き、記事を一本最後まで読む。",
+      "en": "Open a news outlet you never use and read one article to the end.",
+      "zh_tw": "打開一個平常不看的報紙或網站，讀完一篇報導。"
     }
   },
   {
@@ -14469,9 +14469,9 @@
     "reprint_reason": "",
     "published_date": "2023-04-13",
     "practice": {
-      "ja": "今日中に、時間の流れを意識的に感じ取る。焦燥や停滞を感じるときこそ、ゆっくりと進む時間の中に意味を見出すことが重要だ。",
-      "en": "Today, consciously feel the flow of time. When feeling anxious or stagnant, it is crucial to find meaning in the slow passage of time.",
-      "zh_tw": "今天就有意識地感受時間的流逝。當感到焦慮或停滯時，重要的是在緩慢流逝的時間中尋找意義。"
+      "ja": "昨夜の夢か、ふと浮かんだ光景を、意味を考えずに三行で書く。",
+      "en": "Write three lines about last night's dream or a stray image, without trying to explain it.",
+      "zh_tw": "用三行字寫下昨晚的夢或突然浮現的畫面，不去解釋意義。"
     }
   },
   {
@@ -14705,9 +14705,9 @@
     "reprint_reason": "",
     "published_date": "2021-07-26",
     "practice": {
-      "ja": "今日中に、まず一行、「今日からノートを使いはじめた」と書く。完璧な始まりを求めず、書くことで思考が動き出す。",
-      "en": "Write a line: \"I started using a notebook today.\" Without seeking a perfect beginning, writing will set thoughts in motion.",
-      "zh_tw": "今天就首先寫下「今天開始使用筆記本」。不必追求完美的開始，書寫能夠啟動思考。"
+      "ja": "手近な紙に「今日からノートを使いはじめた」と書き、続けて思ったことを一つ書く。",
+      "en": "Write \"I started a notebook today\" on any paper and add one thought below it.",
+      "zh_tw": "在手邊的紙上寫「今天開始用筆記本」，接著寫下一個想法。"
     }
   },
   {
@@ -14763,9 +14763,9 @@
     "reprint_reason": "",
     "published_date": "2021-11-05",
     "practice": {
-      "ja": "今日中に、自己観察を習慣化する。日々の瞑想や内省を通じて、自分の思考や感情のパターンを観察する。",
-      "en": "Today, make self-observation a habit. Through daily meditation and introspection, observe your thought and emotional patterns.",
-      "zh_tw": "今天就養成自我觀察的習慣。通過每日的冥想和內省，觀察自己的思考和情感模式。"
+      "ja": "目を閉じて5分間、息の出入りだけに注意を向ける。",
+      "en": "Close your eyes and pay attention only to your breath for five minutes.",
+      "zh_tw": "閉上眼睛五分鐘，只專注在呼吸的進出。"
     }
   },
   {
@@ -14830,9 +14830,9 @@
     "reprint_reason": "",
     "published_date": "2023-10-26",
     "practice": {
-      "ja": "今日中に、教育への長期的投資を行う。幼少期から生涯にわたる教育投資を拡充し、格差を縮小する。",
-      "en": "Today, invest long-term in education. Expand investments in education from early childhood through lifelong learning to reduce inequality.",
-      "zh_tw": "今天就進行教育的長期投資。擴大從幼年到終身的教育投資，以縮小貧富差距。"
+      "ja": "30年後の人に残したいものを一つ選び、そのために今日できることを一つする。",
+      "en": "Choose one thing you want to leave to people 30 years from now, and do one small thing for it.",
+      "zh_tw": "選一樣想留給三十年後的人的東西，今天為它做一件小事。"
     }
   },
   {
@@ -14887,9 +14887,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-16",
     "practice": {
-      "ja": "今日中に、遺言書作成時に「意思能力の診断書」を取得する。",
-      "en": "Today, obtain a \"capacity assessment certificate\" when creating a will. Attaching a doctor's certification ensures the validity of the will and prevents later claims of invalidity.",
-      "zh_tw": "今天就在撰寫遺囑時取得「意識能力診斷書」。附上醫師的證明可以確保遺囑的有效性，防止後續的無效主張。"
+      "ja": "自分の銀行口座を全部書き出し、家族が見つけられる保管場所を決める。",
+      "en": "List all your bank accounts and choose a safe place where your family could find the list.",
+      "zh_tw": "列出自己所有的銀行帳戶，決定一個家人找得到的安全存放處。"
     }
   },
   {
@@ -14946,9 +14946,9 @@
     "reprint_reason": "",
     "published_date": "2022-08-10",
     "practice": {
-      "ja": "今日中に、「傾聴」と「ケアのコミュニケーション」を日常に取り入れる。相手の話を遮らず、評価や結論を急がずに耳を傾ける。",
-      "en": "Today, incorporate \"active listening\" and \"care communication\" into daily life. Listen without interrupting, and avoid rushing to judgments or conclusions.",
-      "zh_tw": "今天就將「傾聽」與「關懷的溝通」融入日常。不打斷對方的話，不急於評價或下結論，專心傾聽。"
+      "ja": "愚痴を一つ、信頼できる人に「聞くだけでいい」と断ってから話す。",
+      "en": "Tell someone you trust one complaint, after saying, \"You only need to listen.\"",
+      "zh_tw": "先說「聽我說就好」，再向信任的人吐一次苦水。"
     }
   },
   {
@@ -15003,9 +15003,9 @@
     "reprint_reason": "",
     "published_date": "2021-05-17",
     "practice": {
-      "ja": "今日中に、孤独を恐れず、思考の時間を確保する。",
-      "en": "Today, embrace solitude and allocate time for thought. It is important to consciously set aside time to cultivate one's thoughts in solitude, away from social media and digital noise.",
-      "zh_tw": "今天就不懼孤獨，確保思考的時間。重要的是有意識地遠離SNS與數位噪音，在孤獨中培養自己的思考。"
+      "ja": "10年前の今ごろの写真か記録を一つ探し、忘れていたことを一つ書く。",
+      "en": "Find a photo or note from about ten years ago and write down one thing you had forgotten.",
+      "zh_tw": "找一張大約十年前的照片或紀錄，寫下一件已經忘記的事。"
     }
   },
   {
@@ -15062,9 +15062,9 @@
     "reprint_reason": "",
     "published_date": "2018-07-11",
     "practice": {
-      "ja": "今日中に、労働者を「コスト」ではなく「人」として扱う。",
-      "en": "Today, treat workers as \"people\" rather than \"costs\". Companies should prioritize designing systems that protect the safety and dignity of workers over short-term profits.",
-      "zh_tw": "今天就將勞工視為「人」而非「成本」。企業應優先考慮勞工的安全與尊嚴，而非短期利益。"
+      "ja": "驚くほど安い商品を一つ選び、なぜその値段で売れるのかを調べる。",
+      "en": "Choose one surprisingly cheap product and look up how it can be sold at that price.",
+      "zh_tw": "選一件便宜得驚人的商品，查查為什麼能賣這個價格。"
     }
   },
   {
@@ -15119,9 +15119,9 @@
     "reprint_reason": "",
     "published_date": "2022-10-11",
     "practice": {
-      "ja": "今日中に、沈黙を恐れず、5秒待つ。すぐに相づちを打たず、相手の言葉が空気に溶けるのを待つ。",
-      "en": "Today, do not fear silence; wait for 5 seconds. Instead of immediately responding, wait for the other person's words to settle into the air.",
-      "zh_tw": "今天就不懼沉默，等待5秒。不要立即應和，而是等待對方的話語在空氣中沉澱。"
+      "ja": "会話で相手が話し終えたら、心の中で5秒数えてから返事をする。",
+      "en": "In one conversation, count silently to five after the other person stops, then reply.",
+      "zh_tw": "和人談話時，等對方說完，在心裡數五秒再回應。"
     }
   },
   {
@@ -15178,9 +15178,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-29",
     "practice": {
-      "ja": "今日中に、理解できない他者と共にいる。理解不能な他者を排除せず、共に存在することを受け入れる練習をする。",
-      "en": "Today, be with the uncomprehendable other. Practice accepting the presence of those you cannot understand without excluding them.",
-      "zh_tw": "今天就與無法理解的他者共處。練習不排除無法理解的他者，接受與其共同存在的事實。"
+      "ja": "「普通は」と言ったり思ったりした場面を一つ書き、その「普通」から外れる人を一人想像する。",
+      "en": "Note one time you said or thought \"normally,\" and imagine one person that leaves out.",
+      "zh_tw": "記下一次你說出或想到「一般來說」的場合，想像一個被排除在外的人。"
     }
   },
   {
@@ -15237,9 +15237,9 @@
     "reprint_reason": "",
     "published_date": "2023-05-31",
     "practice": {
-      "ja": "今日中に、名著を現代の課題と接続して読む。",
-      "en": "Today, read great works in connection with contemporary issues. Approach classics not as \"past knowledge\" but as mirrors for interpreting modern societal problems. This transforms reading into a practice that connects thought and action.",
-      "zh_tw": "今天就將名著與當代課題連結閱讀。將古典視為解讀現代社會問題的鏡子，而非「過去的知識」。"
+      "ja": "本棚から分野の違う二冊を選んで隣に並べ、共通点を一つ書く。",
+      "en": "Put two books from different fields side by side and write one thing they share.",
+      "zh_tw": "從書架挑兩本不同領域的書並排，寫下一個共通點。"
     }
   },
   {
@@ -15294,9 +15294,9 @@
     "reprint_reason": "",
     "published_date": "2020-07-25",
     "practice": {
-      "ja": "今日中に、ブランドの「意味的価値」を高める。",
-      "en": "Today, enhancing the \"meaningful value\" of brands. By conveying the stories of localities and the philosophies of artisans, brands can develop cultural depth beyond mere taste and price.",
-      "zh_tw": "今天就提升品牌的「意義價值」。不僅僅是味道或價格，而是傳達地域的故事和工匠的哲學，形成品牌的文化厚度。"
+      "ja": "家か店にある酒か飲み物のラベルを一つ読み、産地と原料を書き留める。",
+      "en": "Read the label of one drink at home or in a shop and note where it is from and what it is made of.",
+      "zh_tw": "讀一瓶酒或飲料的標籤，記下產地和原料。"
     }
   },
   {
@@ -15410,9 +15410,9 @@
     "reprint_reason": "desc:文庫化",
     "published_date": "2025-09-03",
     "practice": {
-      "ja": "今日中に、小さな約束を心の灯として持ち続ける。約束は時間を超えて人をつなぐ。",
-      "en": "Today, keep small promises as beacons in your heart. Promises connect people across time.",
-      "zh_tw": "今天就持續心中懷有小小的約定之光。約定超越時間連結人心。"
+      "ja": "昔、誰かと交わした約束を一つ思い出し、今ならどう果たせるかを一行書く。",
+      "en": "Recall a promise you once made with someone and write one line on how you could keep it now.",
+      "zh_tw": "想起曾和某人許下的一個約定，用一行字寫下現在可以怎麼實現。"
     }
   },
   {
@@ -15468,9 +15468,9 @@
     "reprint_reason": "title:全集",
     "published_date": "2022-12-16",
     "practice": {
-      "ja": "今日中に、子どもの「正しい勇気」を育む。信念に基づいて行動する力を支援する。",
-      "en": "Today, cultivating children's \"true courage\". Support the ability to act based on beliefs.",
-      "zh_tw": "今天就培養孩子的「正確勇氣」。支持基於信念的行動能力。"
+      "ja": "子どもの頃に、自分を大切にしてくれた人との場面を一つ、五行で書く。",
+      "en": "Write five lines about one moment with someone who cared for you as a child.",
+      "zh_tw": "用五行字寫下童年時一位疼愛你的人和你相處的一幕。"
     }
   },
   {
@@ -15527,9 +15527,9 @@
     "reprint_reason": "",
     "published_date": "2020-02-14",
     "practice": {
-      "ja": "今日中に、情報の前提を問い直す。",
-      "en": "Today, reexamine the premises of information. By cultivating the habit of considering the premises on which information is created, rather than just its truthfulness, one can develop the ability to discern reality without being misled by fiction.",
-      "zh_tw": "今天就重新審視資訊的前提。培養思考資訊真偽的習慣，關注其製作的前提，以此增強辨識現實的能力，避免被虛構所迷惑。"
+      "ja": "立場が違う人でも認める「明らかな事実」を一つ選び、一文で書く。",
+      "en": "Write one sentence stating a plain fact that people on opposite sides would both accept.",
+      "zh_tw": "用一句話寫下一個立場不同的人也都會承認的明確事實。"
     }
   },
   {
@@ -15586,9 +15586,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-27",
     "practice": {
-      "ja": "今日中に、他者の「大切にしているもの」を探る。",
-      "en": "Today, explore what others cherish. Listening carefully to the values behind others' words and actions is the beginning of true care.",
-      "zh_tw": "今天就探索他人「珍視的事物」。細心聆聽對方言語與行為背後的價值，是真正關懷的開始。"
+      "ja": "身近な人が大切にしているものを一つ思い浮かべ、合っているか本人に聞いてみる。",
+      "en": "Guess one thing that matters deeply to someone close, then ask them if you are right.",
+      "zh_tw": "猜猜身邊的人最珍惜的一樣東西，再問本人是否猜對。"
     }
   },
   {
@@ -15645,9 +15645,9 @@
     "reprint_reason": "",
     "published_date": "2020-12-11",
     "practice": {
-      "ja": "今日中に、常套句・流行語を封印する。安易な言葉を使わず、自分の感性で世界を描く。",
-      "en": "Today, seal off clichés and buzzwords. Avoid using easy words and depict the world through your own sensibility.",
-      "zh_tw": "今天就封印陳腔濫調與流行語。避免使用簡單的詞彙，透過自己的感性描繪世界。"
+      "ja": "今日の出来事を一つ、最初の一文で驚かせるつもりで三行に書く。",
+      "en": "Write about one thing from today in three lines, with a first line meant to surprise.",
+      "zh_tw": "把今天的一件事寫成三行，第一句要讓人驚訝。"
     }
   },
   {
@@ -15704,9 +15704,9 @@
     "reprint_reason": "",
     "published_date": "2023-12-15",
     "practice": {
-      "ja": "今日中に、AIを恐れず、積極的に使いこなす。AIに支配されるのではなく、AIを使いこなす側に回ることが生存戦略である。",
-      "en": "Today, embrace AI and learn to use it proactively. Rather than being dominated by AI, becoming adept at using it is a survival strategy.",
-      "zh_tw": "今天就不懼怕AI，積極駕馭。不應被AI支配，而是應成為駕馭AI的一方，這是生存策略。"
+      "ja": "形だけになっている書類か報告を一つ選び、誰が何に使っているかを確かめる。",
+      "en": "Pick one report or form that feels pointless and find out who uses it and for what.",
+      "zh_tw": "選一份流於形式的文件或報告，確認是誰在用、用來做什麼。"
     }
   },
   {
@@ -15763,9 +15763,9 @@
     "reprint_reason": "",
     "published_date": "2012-04-02",
     "practice": {
-      "ja": "今日中に、小さな実験を重ねる。",
-      "en": "Today, conduct small experiments. Instead of implementing policies or support on a large scale all at once, progress should be made through small-scale experiments like RCTs to verify effectiveness.",
-      "zh_tw": "今天就重複小型實驗。不要一次性大規模導入政策或支援，而是通過類似RCT的小型實驗來驗證效果，進行改進。"
+      "ja": "先延ばしにしがちなことを一つ選び、道具を目につく場所に出しておく。",
+      "en": "Choose one thing you tend to put off and place what you need for it in plain sight.",
+      "zh_tw": "選一件容易拖延的事，把需要的工具放在看得見的地方。"
     }
   },
   {
@@ -15880,9 +15880,9 @@
     "reprint_reason": "",
     "published_date": "2019-10-10",
     "practice": {
-      "ja": "今日中に、やった家事や手伝いを一つ書き出す。",
-      "en": "Today, write down one chore you did or one way you helped out.",
-      "zh_tw": "今天就寫下一件做過的家事，或一件幫忙做的事。"
+      "ja": "毎月決まった額を無条件でもらえたら何を変えるか、三つ書き出す。",
+      "en": "List three things you would change if you received a fixed sum every month, no strings attached.",
+      "zh_tw": "如果每月無條件領到一筆固定的錢，寫下你會改變的三件事。"
     }
   },
   {
@@ -15937,9 +15937,9 @@
     "reprint_reason": "",
     "published_date": "2024-04-17",
     "practice": {
-      "ja": "今日中に、「ノイズ」を受け入れる読書をする。",
-      "en": "Today, embrace \"noise\" in reading. Instead of efficient information gathering, intentionally read books unrelated to your immediate concerns to regain serendipitous encounters and imagination.",
-      "zh_tw": "今天就接受「噪音」的閱讀。不以有效的信息收集為目的，故意閱讀與自己無關的書籍，以恢復偶然的相遇與想像力。"
+      "ja": "仕事に関係のない本を開き、10分だけ読む。",
+      "en": "Open a book that has nothing to do with work and read for ten minutes.",
+      "zh_tw": "打開一本與工作無關的書，讀十分鐘。"
     }
   },
   {
@@ -15996,9 +15996,9 @@
     "reprint_reason": "",
     "published_date": "2023-03-02",
     "practice": {
-      "ja": "今日中に、働くことを自己表現と捉える。労働は生きるための手段ではなく、自分の価値を確認する行為である。",
-      "en": "Today, view work as self-expression. Labor is not just a means to live; it is an act of affirming one's value.",
-      "zh_tw": "今天就將工作視為自我表達。勞動不僅是生存的手段，更是確認自我價值的行為。"
+      "ja": "一人で抱えている用事を一つ選び、誰かに「手伝ってほしい」と頼む。",
+      "en": "Pick one thing you are carrying alone and ask someone for help with it.",
+      "zh_tw": "選一件自己獨自承擔的事，開口請別人幫忙。"
     }
   },
   {
@@ -16055,9 +16055,9 @@
     "reprint_reason": "",
     "published_date": "2020-10-21",
     "practice": {
-      "ja": "今日中に、公共的議論への積極的参加。",
-      "en": "Today, actively participate in public discussions. Engaging in discussions through social media or local activities can directly contribute to the revival of democracy.",
-      "zh_tw": "今天就積極參與公共討論。通過社交媒體或社區活動等身邊的討論，恢復對政治的關心，這將直接促進民主主義的再生。"
+      "ja": "自分の市区町村で次にある選挙か議会の日程を一つ調べ、カレンダーに入れる。",
+      "en": "Look up the next election or council meeting where you live and put it on your calendar.",
+      "zh_tw": "查出所在地區下一次選舉或議會的日期，記到行事曆上。"
     }
   },
   {
@@ -16171,9 +16171,9 @@
     "reprint_reason": "title:合本版",
     "published_date": "2019-12-06",
     "practice": {
-      "ja": "今日中に、自分のネットワーク構造を可視化する。",
-      "en": "Today, visualize your network structure. By diagramming your relationships and information pathways, you can understand which nodes hold influence, enabling more strategic communication.",
-      "zh_tw": "今天就可視化自己的網絡結構。將人際關係和信息路徑圖示化，了解哪些節點具有影響力，從而實現更具戰略性的溝通。"
+      "ja": "よく連絡を取る人を丸で描いて線で結び、しばらく話していない分野の人を一人足す。",
+      "en": "Draw the people you contact most as linked circles, then add one person from another field.",
+      "zh_tw": "把常聯絡的人畫成圓圈並連線，再加上一位其他領域的人。"
     }
   },
   {
@@ -16231,9 +16231,9 @@
     "reprint_reason": "",
     "published_date": "2020-06-30",
     "practice": {
-      "ja": "今日中に、「他者を完全に理解できる」という幻想を手放す。",
-      "en": "Today, let go of the illusion of \"fully understanding others\". Stop viewing expressions and attitudes as true indicators and approach people with the premise that misunderstandings can occur.",
-      "zh_tw": "今天就放下「能完全理解他者」的幻想。停止將表情和態度視為真實的指標，並以可能產生誤解的前提來面對他人。"
+      "ja": "人の気持ちを表情で決めつけず、「どう感じている？」と一度たずねる。",
+      "en": "Instead of guessing from someone's face, ask them once, \"How do you feel about it?\"",
+      "zh_tw": "不要只憑表情猜測別人的心情，直接問一次「你覺得怎麼樣？」"
     }
   },
   {
@@ -16288,9 +16288,9 @@
     "reprint_reason": "",
     "published_date": "2019-11-27",
     "practice": {
-      "ja": "今日中に、身近な人の話を最後まで聞いてから返事する。",
-      "en": "Today, listen to someone close to you and let them finish before you respond.",
-      "zh_tw": "今天就找一位身邊的人，等對方把話說完再回應。"
+      "ja": "若い人を支える地域の団体を一つ調べ、何に困っているかを読む。",
+      "en": "Look up one local group that supports young people and read about what it needs.",
+      "zh_tw": "查一個在地支持年輕人的團體，讀讀他們需要什麼。"
     }
   },
   {
@@ -16349,9 +16349,9 @@
     "reprint_reason": "",
     "published_date": "2019-11-25",
     "practice": {
-      "ja": "今日中に、ニュースを読むときに「中心ではなく媒介者」に注目する。",
-      "en": "Today, when reading the news, focus on the intermediaries, not just the centers. Instead of fixating on great powers, leaders, or military might, pay attention to port cities, trade routes, middle states, minority groups, and diasporas.",
-      "zh_tw": "今天就閱讀新聞時，關注「媒介者」而非「中心」。不僅要看大國領袖與軍事力量，也應注意港口城市、資源運輸路線、中間國家、少數民族與離散族群的角色。"
+      "ja": "大きなニュースを一つ選び、間をつなぐ国や都市、人を一つ見つけて書く。",
+      "en": "In one big news story, find a country, city, or person acting as the go-between and write it down.",
+      "zh_tw": "選一則重大新聞，找出居中串連的一個國家、城市或人物並寫下來。"
     }
   },
   {
@@ -16407,9 +16407,9 @@
     "reprint_reason": "",
     "published_date": "2019-11-13",
     "practice": {
-      "ja": "今日中に、家族以外のつながりを意識的に増やす。",
-      "en": "Today, consciously build connections beyond family. Having friends, hobby groups, learning communities, or neighbors you can rely on is important not only for singles but also for married people.",
-      "zh_tw": "今天就有意識地增加家庭以外的連結。無論是朋友、興趣夥伴、學習社群或鄰里關係，建立可依靠的多重連結對未婚者與已婚者都同樣重要。"
+      "ja": "行きたかった場所か店を一つ選び、一人で行く日を予定に入れる。",
+      "en": "Choose one place you have wanted to go and put a solo visit on your calendar.",
+      "zh_tw": "選一個一直想去的地方或餐廳，把一個人去的日子排進行程。"
     }
   },
   {
@@ -16466,9 +16466,9 @@
     "reprint_reason": "",
     "published_date": "2020-06-25",
     "practice": {
-      "ja": "今日中に、家事を「全部必要」とみなさず、まず棚卸しする。",
-      "en": "Today, take inventory and ask whether each chore is really necessary. Don’t assume all housework must continue out of habit.",
-      "zh_tw": "今天就不要把所有家務都視為「必要」，先進行盤點。與其機械地延續每日家務，不如逐一檢視：「真的需要嗎？」「能否降低頻率？」「不做會怎樣？」本書提醒我們，減輕家務負擔的第一步，不在於努力或效率，而在於減少作業本身。"
+      "ja": "家事をすべて書き出し、なくしてよいものか回数を減らせるものを一つ選ぶ。",
+      "en": "List all your housework and pick one thing to drop or do less often.",
+      "zh_tw": "列出所有家事，選一項可以取消或減少次數的。"
     }
   },
   {
@@ -16524,9 +16524,9 @@
     "reprint_reason": "",
     "published_date": "2021-05-06",
     "practice": {
-      "ja": "今日中に、子どもや学習者には、数を身体的・視覚的に学ばせる。",
-      "en": "Today, let children and learners experience numbers physically and visually. The book strongly supports the idea that numbers are easier to grasp when linked to fingers, blocks, arrangements, or number lines rather than taught as abstract symbols.",
-      "zh_tw": "今天就讓孩子與學習者以身體與視覺方式學習數字。本書強調，比起抽象符號，透過手指、積木、排列、數線等具體方式學習，更能幫助理解。"
+      "ja": "時計を見ずに好きなことを一つし、何分たったかを当ててから確かめる。",
+      "en": "Do something you enjoy without looking at a clock, then guess the minutes before you check.",
+      "zh_tw": "不看時鐘做一件喜歡的事，先猜過了幾分鐘，再確認。"
     }
   },
   {
@@ -16583,9 +16583,9 @@
     "reprint_reason": "",
     "published_date": "2019-12-19",
     "practice": {
-      "ja": "今日中に、「進歩」の語りを見たら、その背後の時間差を確かめる。",
-      "en": "Today, when you encounter a narrative of “progress,” check the time gaps behind it. The first step is not to take convenience, institutionalization, or scale as automatic signs of progress.",
-      "zh_tw": "今天就當聽到「進步」的敘事時，檢視其背後的時間差。當某事變得更便利、制度化或規模化時，第一步是不要直接視為進步。"
+      "ja": "一つしか手段がない暮らしの備えを一つ見つけ、代わりの手段を書く。",
+      "en": "Find one part of your life that depends on a single source and write down a backup.",
+      "zh_tw": "找出生活中只依賴單一來源的一項，寫下替代方案。"
     }
   },
   {
@@ -16642,9 +16642,9 @@
     "reprint_reason": "",
     "published_date": "2022-10-28",
     "practice": {
-      "ja": "今日中に、身近な人の不調に対して、すぐに説明や解決を与えようとしない。",
-      "en": "Today, don’t rush to explain or fix a loved one’s distress. The novel teaches that labeling suffering with a diagnosis or common sense can deepen the person’s loneliness.",
-      "zh_tw": "今天就面對身邊人的不適，不急著給出解釋或解方。本作提醒我們，當以病名或常識去整理痛苦時，反而可能加深當事者的孤獨。"
+      "ja": "好きな服を一着選んで身に着け、なぜ好きなのかを一行で書く。",
+      "en": "Put on one piece of clothing you love and write one line on why you love it.",
+      "zh_tw": "挑一件喜歡的衣服穿上，用一行字寫下喜歡的理由。"
     }
   },
   {
@@ -16702,9 +16702,9 @@
     "reprint_reason": "",
     "published_date": "2019-12-20",
     "practice": {
-      "ja": "今日中に、経済ニュースを「生活水準の改善」という基準で読み直す。",
-      "en": "Today, reinterpret economic news through the lens of living standards. Don’t judge the economy solely by GDP growth, stock prices, or corporate profits.",
-      "zh_tw": "今天就以「生活水準改善」為基準重新閱讀經濟新聞。不僅看GDP成長率、股價、企業獲利，也要關注薪資成長、就業品質、教育與醫療可及性、地區差距等。"
+      "ja": "よく使うネットのサービスを一つ選び、乗り換えられる先があるかを調べる。",
+      "en": "Pick one online service you rely on and check whether you have a real alternative.",
+      "zh_tw": "選一項常用的網路服務，查查有沒有可以替換的選擇。"
     }
   },
   {
@@ -16762,9 +16762,9 @@
     "reprint_reason": "",
     "published_date": "2020-03-02",
     "practice": {
-      "ja": "今日中に、AIシステムを見るときは、まず“何を最適化しているか”を確認する。",
-      "en": "Today, when evaluating an AI system, first ask what it’s optimizing. When you encounter an impressive AI, ask what objective function it was trained on.",
-      "zh_tw": "今天就觀察 AI 系統時，先確認「它在最佳化什麼」。面對看似便利的 AI，應主動思考「它是以什麼目標函數訓練的？」「它學習的正確答案是什麼？」。"
+      "ja": "おすすめに出てきた動画か商品を一つ選び、なぜ自分に表示されたのかを推測して書く。",
+      "en": "Pick one recommended video or product and write your guess at why it was shown to you.",
+      "zh_tw": "選一個系統推薦的影片或商品，寫下你猜測它出現的原因。"
     }
   },
   {
@@ -16885,9 +16885,9 @@
     "reprint_reason": "",
     "published_date": "2020-07-31",
     "practice": {
-      "ja": "今日中に、まず手を動かして試すことから始める。完璧な計画よりも、まず小さなプロトタイプを作ることが重要。",
-      "en": "Start by making something. Instead of waiting for the perfect plan, begin with a small prototype.",
-      "zh_tw": "今天就從動手試作開始。與其追求完美計畫，不如先做出小型原型。"
+      "ja": "頭の中にある案を一つ、紙や空き箱を使って20分で形にする。",
+      "en": "Take one idea in your head and build it from paper or an empty box in 20 minutes.",
+      "zh_tw": "把腦中的一個點子，用紙或空盒在20分鐘內做出雛形。"
     }
   },
   {
@@ -16944,9 +16944,9 @@
     "reprint_reason": "",
     "published_date": "2019-04-22",
     "practice": {
-      "ja": "今日中に、歴史を「再構成の連続」として学ぶ。",
-      "en": "Today, study history as a continuous process of reconstruction. View the past not as a mere accumulation of events, but as a process of reuse and reinvention.",
-      "zh_tw": "今天就將歷史視為「重構的連續體」來學習。不把過去當作事件的堆疊，而是作為再利用與再創造的過程，能更深入理解現代制度與價值觀的背景。"
+      "ja": "身近な習慣を一つ選び、どの国や宗教から来たものかを調べる。",
+      "en": "Choose one everyday custom and look up which country or religion it came from.",
+      "zh_tw": "選一個日常習慣，查查它源自哪個國家或宗教。"
     }
   },
   {
@@ -17001,9 +17001,9 @@
     "reprint_reason": "",
     "published_date": "2020-09-22",
     "practice": {
-      "ja": "今日中に、〈コモン〉を支える活動に参加する。",
-      "en": "Today, engage in activities supporting the *commons*. Participating in community-based initiatives that share and manage education, healthcare, and energy can help build a new social foundation beyond capitalist ownership.",
-      "zh_tw": "今天就參與支持〈共用〉的行動。投入教育、醫療、能源等領域的社區共享與管理實踐，能夠建立超越資本主義所有關係的新社會基礎。"
+      "ja": "買おうとしている物を一つ選び、借りるか分け合う方法がないか調べる。",
+      "en": "Choose one thing you plan to buy and check whether you could borrow or share it instead.",
+      "zh_tw": "選一樣打算買的東西，查查能不能改用借的或共享的。"
     }
   },
   {
@@ -17061,9 +17061,9 @@
     "reprint_reason": "title:文庫",
     "published_date": "2015-11-01",
     "practice": {
-      "ja": "今日中に、判断を急がず観察を深める。日常の中で即断を避け、事象を丁寧に観察することで、より多層的な理解が得られる。",
-      "en": "Today, deepen observation before making judgments. Avoid snap decisions in daily life; by observing carefully, you gain a more layered understanding.",
-      "zh_tw": "今天就避免急於判斷，深化觀察。在日常中避免即時下結論，細緻觀察事物，能獲得更多層次的理解。"
+      "ja": "身近な物を一つ3分間観察し、良し悪しを書かずに見えたことだけを三つ書く。",
+      "en": "Watch one everyday thing for three minutes and write three things you saw, with no judgments.",
+      "zh_tw": "觀察身邊一樣東西三分鐘，只寫下看到的三件事，不加評價。"
     }
   },
   {
@@ -17118,9 +17118,9 @@
     "reprint_reason": "",
     "published_date": "2023-03-07",
     "practice": {
-      "ja": "今日中に、優先順位を明確にし、非本質的な選択を自動化する。重要でない決定を減らすことで、時間と意志力を節約できる。",
-      "en": "Today, clarify priorities and automate non-essential choices. Reducing trivial decisions saves time and willpower, allowing you to focus on what truly matters.",
-      "zh_tw": "今天就明確優先順序，將非核心選擇自動化。減少不重要的決策能節省時間與意志力，讓你專注於真正有價值的行動。"
+      "ja": "毎日迷っている小さな選択を一つ選び、明日から一週間の答えを先に決める。",
+      "en": "Pick one small choice you face daily and decide the answer now for the next week.",
+      "zh_tw": "選一個每天都要猶豫的小選擇，先決定好接下來一週的答案。"
     }
   },
   {
@@ -17179,9 +17179,9 @@
     "reprint_reason": "",
     "published_date": "2023-10-06",
     "practice": {
-      "ja": "今日中に、「時間記録エクササイズ」で現状を見える化する。",
-      "en": "Today, visualize your current time use with a “time-tracking exercise”. Record how you spend your time and how each activity makes you feel.",
-      "zh_tw": "今天就透過「時間記錄練習」讓現況可視化。記錄自己如何使用時間、當下的情緒與感受，能讓無意識的浪費變得明顯，這是重新檢視「時間投資方向」的第一步。"
+      "ja": "昨日の過ごし方を一時間ごとに書き、いちばん楽しかった時間に丸を付ける。",
+      "en": "Write out yesterday hour by hour and circle the time you enjoyed most.",
+      "zh_tw": "把昨天每小時的活動寫下來，圈出最開心的時段。"
     }
   },
   {
@@ -17356,9 +17356,9 @@
     "reprint_reason": "",
     "published_date": "2022-08-16",
     "practice": {
-      "ja": "今日中に、民主主義の「精神」を学び直す。",
-      "en": "Today, relearn the “spirit” of democracy. Beyond understanding electoral systems and institutional mechanisms, reaffirming values such as “equality,” “freedom,” and “acceptance of uncertainty” is the first step toward democratic renewal.",
-      "zh_tw": "今天就重新學習民主主義的「精神」。不僅要理解選舉與制度的運作，更要重新確認「平等」「自由」「接納不確定性」等核心價值，這是民主再生的第一步。"
+      "ja": "自分の意見が通らなかったことを一つ選び、決まった案の良い点を一つ書く。",
+      "en": "Recall one decision that went against you and write one good point of the option chosen.",
+      "zh_tw": "選一次自己意見沒被採納的事，寫下最終方案的一個優點。"
     }
   },
   {
@@ -17413,9 +17413,9 @@
     "reprint_reason": "",
     "published_date": "2025-12-19",
     "practice": {
-      "ja": "今日中に、外部からの影響を柔軟に取り入れる。",
-      "en": "Today, embrace external influences with flexibility. Just as Japanese history evolved through cultural exchange, individuals and organizations can grow by actively absorbing knowledge from other cultures and disciplines.",
-      "zh_tw": "今天就靈活吸收外部影響。正如日本史因外來文化交流而發展，主動吸收異文化與跨領域知識，能促進個人與組織的成長。"
+      "ja": "自分の住む土地の地名を一つ選び、その由来を調べる。",
+      "en": "Pick one place name where you live and look up where it came from.",
+      "zh_tw": "選一個居住地的地名，查查它的由來。"
     }
   },
   {
@@ -17472,9 +17472,9 @@
     "reprint_reason": "",
     "published_date": "2026-02-18",
     "practice": {
-      "ja": "今日中に、日常の行為を「修行」として捉える。",
-      "en": "Today, view everyday actions as “discipline”. By treating work or hobbies not merely as tasks but as opportunities for self-cultivation, one can bring greater depth to daily life.",
-      "zh_tw": "今天就將日常行為視為「修行」。將工作或興趣視為鍛鍊心志的場域，而非單純的作業，能讓日常行動更具深度。"
+      "ja": "家事か手仕事を一つ、音も画面も消して10分間それだけに集中する。",
+      "en": "Do one chore or craft for ten minutes with no sound or screens, giving it your full attention.",
+      "zh_tw": "選一件家事或手工，關掉聲音和螢幕，專心做十分鐘。"
     }
   },
   {
@@ -17533,9 +17533,9 @@
     "reprint_reason": "",
     "published_date": "2026-02-16",
     "practice": {
-      "ja": "今日中に、自分の責任で動く。他人任せにせず、自分の判断で完結させる習慣を持つ。",
-      "en": "Today, take responsibility for your actions. Develop the habit of completing tasks on your own judgment rather than relying on others.",
-      "zh_tw": "今天就主動行動、負起責任。不依賴他人，以自己的判斷完成任務。"
+      "ja": "量をこなしている努力を一つ選び、やり方を一か所だけ変えて試す。",
+      "en": "Pick one thing you keep working hard at and change just one part of how you do it.",
+      "zh_tw": "選一件一直努力在做的事，只改變其中一個做法試試看。"
     }
   },
   {
@@ -17592,9 +17592,9 @@
     "reprint_reason": "",
     "published_date": "2025-07-30",
     "practice": {
-      "ja": "今日中に、信義を行動原理に据える。短期的な利益よりも信頼を重んじる姿勢を貫くことが、長期的な安定をもたらす。",
-      "en": "Today, make integrity your guiding principle. Prioritizing trust over short-term gain leads to long-term stability.",
-      "zh_tw": "今天就以信義為行動原則。比起短期利益，更應重視信任。"
+      "ja": "守れていない小さな約束を一つ思い出し、今日果たすか、相手に連絡する。",
+      "en": "Recall one small promise you have not kept, and either keep it today or contact the person.",
+      "zh_tw": "想起一個還沒兌現的小約定，今天就做到，或聯絡對方說明。"
     }
   },
   {
@@ -17651,9 +17651,9 @@
     "reprint_reason": "title:文庫",
     "published_date": "2022-11-28",
     "practice": {
-      "ja": "今日中に、信頼を基盤に人と向き合う。成果よりも人を信じる姿勢を持つことで、長期的な関係性が築かれる。",
-      "en": "Today, face people with trust as your foundation. By prioritizing trust over results, one can build lasting relationships.",
-      "zh_tw": "今天就以信任為基礎面對他人。與其追求成果，不如以信任為出發點，才能建立長久關係。"
+      "ja": "仕事か趣味で受け継いだ教えを一つ書き、次に伝えたい人の名前を添える。",
+      "en": "Write down one lesson handed to you and the name of the person you want to pass it on to.",
+      "zh_tw": "寫下一個從前輩那裡學到的道理，以及想傳給誰。"
     }
   },
   {
@@ -17710,9 +17710,9 @@
     "reprint_reason": "",
     "published_date": "2024-03-21",
     "practice": {
-      "ja": "今日中に、贈与の裏にある心理を見つめる。善意の行為が相手にどう受け取られるかを考える。",
-      "en": "Today, look beneath the surface of generosity. Consider how your acts of kindness might be received.",
-      "zh_tw": "今天就洞察贈與背後的心理。思考善意行為在對方眼中的感受。"
+      "ja": "今日食べた物の感想を、「おいしい」を使わずに一文で書く。",
+      "en": "Describe something you ate today in one sentence without the word \"delicious.\"",
+      "zh_tw": "用一句話寫下今天吃的東西的感想，不要用「好吃」。"
     }
   },
   {
@@ -17768,9 +17768,9 @@
     "reprint_reason": "",
     "published_date": "2026-01-09",
     "practice": {
-      "ja": "今日中に、AIを「部下」にできるボス力を鍛える。AIを使うのではなく、AIに指示を出し、判断を下す側に立つ訓練が必要だ。",
-      "en": "Today, develop the “boss power” to make AI your subordinate. Rather than simply using AI, one must learn to direct it and make decisions based on its output.",
-      "zh_tw": "今天就鍛鍊能讓AI成為「部屬」的老闆力。不只是使用AI，而是要能指揮AI、做出判斷。"
+      "ja": "AIに部下へ頼むつもりで、目的、条件、出来上がりの形を書いて一つ任せる。",
+      "en": "Delegate one task to an AI as if to a staff member, stating the goal, limits, and final form.",
+      "zh_tw": "像交代部屬一樣，寫明目的、條件和成品形式，交給AI一件事。"
     }
   },
   {
@@ -17825,9 +17825,9 @@
     "reprint_reason": "",
     "published_date": "2024-09-24",
     "practice": {
-      "ja": "今日中に、自分の専門性を信じて行動する。現場にある課題を見逃さず、改善のアイデアを実行に移す勇気を持とう。",
-      "en": "Today, act with confidence in your expertise. Don’t overlook problems in your workplace—have the courage to turn your ideas for improvement into action.",
-      "zh_tw": "今天就相信自己的專業並付諸行動。不要忽視現場的問題，勇於將改善的想法化為行動。"
+      "ja": "今日の一食に、地元か旬の食材を一つ加える。",
+      "en": "Add one local or seasonal ingredient to a meal today.",
+      "zh_tw": "在今天的一餐中，加入一樣在地或當季食材。"
     }
   },
   {
@@ -17882,9 +17882,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-17",
     "practice": {
-      "ja": "今日中に、「一身二生」を自分の人生に取り入れる。",
-      "en": "Today, adopt the “two lives in one body” mindset. View retirement not as the end but as the beginning of a second life.",
-      "zh_tw": "今天就將「一身二生」融入自己的人生。將退休後的時光視為「第二人生」而非「餘生」，規劃挑戰全新領域的計畫。"
+      "ja": "「もう一つの人生」でやってみたい仕事を一つ書き、最初の一歩を調べる。",
+      "en": "Write down one job you would try in a second life, and look up the first step toward it.",
+      "zh_tw": "寫下「第二人生」想嘗試的一份工作，查查第一步該怎麼做。"
     }
   },
   {
@@ -17941,9 +17941,9 @@
     "reprint_reason": "",
     "published_date": "2024-10-16",
     "practice": {
-      "ja": "今日中に、教育を「公共善」として支える。教育を自己利益の手段ではなく、社会全体の知的基盤として捉え直す。",
-      "en": "Today, support education as a public good. Reframe education not as a means of personal gain but as the intellectual foundation of society.",
-      "zh_tw": "今天就將教育視為「公共善」並予以支持。不將教育視為個人利益的手段，而是整個社會的知識基礎。"
+      "ja": "地位ではなく、誠実さで尊敬できる人を一人選び、その行いを一つ書く。",
+      "en": "Choose one person you respect for honesty rather than status and write down one thing they did.",
+      "zh_tw": "選一位因誠實而非地位受你尊敬的人，寫下他做過的一件事。"
     }
   },
   {
@@ -18001,9 +18001,9 @@
     "reprint_reason": "",
     "published_date": "2025-02-28",
     "practice": {
-      "ja": "今日中に、情報を嗅ぎ分ける訓練をする。",
-      "en": "Today, train yourself to detect information bias. Always examine the source and intent of information.",
-      "zh_tw": "今天就訓練辨識資訊的能力。隨時檢視資訊來源與意圖，培養以理性而非情緒反應的判斷力，這是生存在虛假社會中的生存技巧。"
+      "ja": "自分が話を盛ったことを一つ思い出し、本当はどうだったかを書く。",
+      "en": "Recall one story you exaggerated and write down what really happened.",
+      "zh_tw": "想起一件自己曾誇大的事，寫下真實的情形。"
     }
   },
   {
@@ -18062,9 +18062,9 @@
     "reprint_reason": "",
     "published_date": "2024-11-16",
     "practice": {
-      "ja": "今日中に、忠誠の対象を見極める。誰に、何に忠誠を誓うのかを自覚的に選ぶことが、現代社会ではますます重要である。",
-      "en": "Today, discern the object of your loyalty. In a complex society, it is increasingly vital to consciously choose whom and what we pledge our loyalty to.",
-      "zh_tw": "今天就明辨忠誠的對象。在現代社會中，清楚意識到自己忠誠的對象是誰、是什麼，愈發重要。"
+      "ja": "長く付き合いのある友人に、感謝していることを一つ伝える。",
+      "en": "Tell an old friend one thing you are grateful to them for.",
+      "zh_tw": "告訴一位多年好友一件你感謝對方的事。"
     }
   },
   {
@@ -18121,9 +18121,9 @@
     "reprint_reason": "",
     "published_date": "2025-02-26",
     "practice": {
-      "ja": "今日中に、コモンズの再構築への参加。",
-      "en": "Today, participate in rebuilding the commons. Engaging with open-source projects and nonprofit digital commons is a practical way to resist feudal domination.",
-      "zh_tw": "今天就參與重建公共領域。投入開源或非營利的數位公共計畫，是對抗封建式支配的實踐行動。"
+      "ja": "よく使うアプリを一つ選び、位置情報や連絡先の許可を一つ見直す。",
+      "en": "Open one app you use a lot and review one permission, such as location or contacts.",
+      "zh_tw": "選一個常用的App，重新檢查一項權限，例如位置或聯絡人。"
     }
   },
   {
@@ -18180,9 +18180,9 @@
     "reprint_reason": "",
     "published_date": "2025-03-05",
     "practice": {
-      "ja": "今日中に、「パックご飯＋冷凍餃子」から始める。完璧な食卓を目指さず、まずは“できる範囲”で火を使う経験を積む。",
-      "en": "Start with “packaged rice + frozen dumplings”. Don’t aim for a perfect meal—just start with what’s doable.",
-      "zh_tw": "今天就從「微波飯＋冷凍餃子」開始。不追求完美的餐桌，先從「做得到的範圍」開始動手。"
+      "ja": "冷凍食品か缶詰に一品足すだけの食事を、自炊として一度作る。",
+      "en": "Make a meal from frozen or canned food plus one fresh item, and count it as home cooking.",
+      "zh_tw": "用冷凍食品或罐頭再加一樣食材做一餐，也算自己下廚。"
     }
   },
   {
@@ -18240,9 +18240,9 @@
     "reprint_reason": "",
     "published_date": "2021-01-22",
     "practice": {
-      "ja": "今日中に、今ある店を記録する。どんなに平凡な場所でも、いつかは「二度と行けない店」になる。",
-      "en": "Today, record the places that exist now. Even the most ordinary spot will one day become a “place you can never visit again.” Take photos, write notes, talk about it—the act of recording turns the everyday into future cultural heritage.",
-      "zh_tw": "今天就記錄當下仍存在的店。再平凡的地方，終有一天也會成為「再也去不了的店」。"
+      "ja": "いつもの店を一つ選び、外観と好きなところを写真とメモで残す。",
+      "en": "Choose one shop you often visit and record it with a photo and a note on what you like.",
+      "zh_tw": "選一家常去的店，用照片和筆記記下外觀和喜歡的地方。"
     }
   },
   {
@@ -18358,9 +18358,9 @@
     "reprint_reason": "",
     "published_date": "2025-09-18",
     "practice": {
-      "ja": "今日中に、戦争の記憶に触れ、平和を再定義する。無言館のような場所を訪れ、戦争に奪われた人々の声に耳を傾けること。",
-      "en": "Today, engage with the memory of war to redefine peace. Visit places like the silent museum and listen to the voices of those silenced by war.",
-      "zh_tw": "今天就接觸戰爭記憶，重新定義和平。造訪如無言館般的場所，傾聽被戰爭奪去生命的人們的聲音。"
+      "ja": "近くか行ける範囲にある戦争の資料館か慰霊碑を一つ調べ、場所を地図に保存する。",
+      "en": "Look up one war museum or memorial you could visit and save it on your map.",
+      "zh_tw": "查一座可以前往的戰爭資料館或紀念碑，把地點存到地圖裡。"
     }
   },
   {
@@ -18415,9 +18415,9 @@
     "reprint_reason": "",
     "published_date": "2025-07-18",
     "practice": {
-      "ja": "今日中に、情報を受け取る側の責任を自覚する。報道やSNSの情報を鵜呑みにせず、出所や意図を検証する習慣を持つ。",
-      "en": "Today, recognize the responsibility of information consumers. Don’t take reports or social media posts at face value—examine their sources and motives.",
-      "zh_tw": "今天就意識到作為資訊接收者的責任。不盲目相信媒體或SNS上的資訊，養成檢視來源與意圖的習慣。"
+      "ja": "見て見ぬふりをしてきたことを一つ書き、最初に確かめる事実を一つ決める。",
+      "en": "Write down one thing you have looked away from and one fact you will check first.",
+      "zh_tw": "寫下一件一直視而不見的事，決定第一個要查證的事實。"
     }
   },
   {
@@ -18474,9 +18474,9 @@
     "reprint_reason": "",
     "published_date": "2025-10-07",
     "practice": {
-      "ja": "今日中に、日常の中で「人手を節約する」行動を取る。",
-      "en": "Today, before the day is out, do one thing in your daily routine that saves someone time or effort.",
-      "zh_tw": "今天之內，在日常生活中做一件能「節省人力」的事。"
+      "ja": "次に受け取る荷物を一つ、確実に受け取れる日時か置き場所に指定する。",
+      "en": "For your next delivery, set a time or drop-off spot so it arrives on the first try.",
+      "zh_tw": "為下一件包裹指定確定能收到的時間或放置地點。"
     }
   },
   {
@@ -18533,9 +18533,9 @@
     "reprint_reason": "",
     "published_date": "2025-11-27",
     "practice": {
-      "ja": "今日中に、自分の時間感覚を観察する。日常を「直線的な時間」ではなく、重なり合う層として捉える練習をしてみよう。",
-      "en": "Today, observe your own sense of time. Try perceiving daily life not as a linear flow but as overlapping layers.",
-      "zh_tw": "今天就觀察自己的時間感。嘗試將日常視為「重疊的時間層」，而非單一的直線。"
+      "ja": "家の近くで同じ場所を写真に撮り、一年後に撮り直す日を予定に入れる。",
+      "en": "Take a photo of one spot near your home and schedule a day next year to take it again.",
+      "zh_tw": "在家附近拍一張照片，並把一年後重拍同一地點的日子排進行程。"
     }
   },
   {
@@ -18593,9 +18593,9 @@
     "reprint_reason": "",
     "published_date": "2025-09-18",
     "practice": {
-      "ja": "今日中に、顧客との関係を「質」で育てる。数を追うよりも、信頼関係の深い顧客を大切にすることで、安定した成果を生む。",
-      "en": "Today, cultivate customer relationships by quality, not quantity. Prioritize deep, trust-based relationships over sheer numbers.",
-      "zh_tw": "今天就以「質」培養顧客關係。與其追求數量，不如重視信任深厚的顧客。"
+      "ja": "気が進まない頼まれ事を一つ思い浮かべ、ていねいな断りの文を書いてみる。",
+      "en": "Think of one request you do not want to accept and draft a polite message saying no.",
+      "zh_tw": "想一件不太想答應的請託，試寫一段有禮貌的婉拒。"
     }
   },
   {
@@ -18651,9 +18651,9 @@
     "reprint_reason": "",
     "published_date": "2025-08-20",
     "practice": {
-      "ja": "今日中に、「有用な知識」への再投資を行う。教育・科学・公共研究への投資を強化し、社会的価値を生む知識の創出を支援する。",
-      "en": "Today, reinvest in “useful knowledge”. Strengthen investment in education, science, and public research to foster the creation of socially valuable knowledge.",
-      "zh_tw": "今天就重新投資於「有用的知識」。加強對教育、科學與公共研究的投資，支持能創造社會價值的知識生產。"
+      "ja": "100年前にはなかった身の回りの物を一つ選び、いつ生まれたかを調べる。",
+      "en": "Choose one thing around you that did not exist 100 years ago and look up when it was invented.",
+      "zh_tw": "選一樣身邊一百年前還不存在的東西，查查它是何時誕生的。"
     }
   },
   {
@@ -18711,9 +18711,9 @@
     "reprint_reason": "",
     "published_date": "2025-03-07",
     "practice": {
-      "ja": "今日中に、あえて無駄なことをしてみる。意味や目的を求めず、非合理な行為を意識的に行う。",
-      "en": "Today, deliberately do something useless. Engage in irrational acts without seeking meaning or purpose.",
-      "zh_tw": "今天就刻意去做無用的事。不追求意義或目的，刻意進行非理性的行動。"
+      "ja": "何の役にも立たないことを一つ思いつき、10分だけ本気でやる。",
+      "en": "Think of something completely useless and do it seriously for ten minutes.",
+      "zh_tw": "想一件毫無用處的事，認真做十分鐘。"
     }
   },
   {
@@ -18772,9 +18772,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-17",
     "practice": {
-      "ja": "今日中に、この本の提案のうち自分で実行できることを一つ選んで行う。",
-      "en": "Today, choose one suggestion from this book that you can do on your own and put it into practice.",
-      "zh_tw": "今天之內，從這本書的建議中挑一項自己做得到的，並付諸行動。"
+      "ja": "お金に関係なく誰もが使えるべきだと思うものを一つ選び、その理由を一行で書く。",
+      "en": "Choose one thing everyone should have regardless of money, and write one line on why.",
+      "zh_tw": "選一樣你認為不論貧富人人都該享有的東西，用一行字寫下理由。"
     }
   },
   {
@@ -18830,9 +18830,9 @@
     "reprint_reason": "",
     "published_date": "2026-01-23",
     "practice": {
-      "ja": "今日中に、チームに新メンバーを迎える前にリポジトリーを整理し、READMEや.gitignoreを整備すべきである。",
-      "en": "Today, before welcoming a new team member, tidy up your repository and refine your README and `.gitignore` files.",
-      "zh_tw": "今天就首先，在迎接新成員加入團隊之前，先整理儲存庫，完善 README 與 .gitignore。"
+      "ja": "最近書いた連絡か記録を一つ見直し、「なぜそうしたか」を一行足す。",
+      "en": "Reread one recent message or note you wrote and add one line explaining why.",
+      "zh_tw": "重看最近寫的一則訊息或紀錄，補上一行「為什麼這麼做」。"
     }
   },
   {
@@ -18889,9 +18889,9 @@
     "reprint_reason": "",
     "published_date": "2025-01-11",
     "practice": {
-      "ja": "今日中に、小さな改善を積み重ねる。毎日完璧を目指すのではなく、「昨日より1％良くする」意識を持つ。",
-      "en": "Today, focus on 1% daily improvement. Instead of chasing perfection, aim to be slightly better than yesterday.",
-      "zh_tw": "今天就意識到「每天進步1%」的重要性。與其追求完美，不如每天比昨天好一點點。"
+      "ja": "小さなアプリか計算表を一つ、AIに相談しながら30分で作ってみる。",
+      "en": "With an AI's help, build one tiny app or spreadsheet in 30 minutes.",
+      "zh_tw": "和AI討論，花30分鐘做出一個小程式或試算表。"
     }
   }
 ]
