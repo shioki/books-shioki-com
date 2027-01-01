@@ -787,30 +787,46 @@
 
             dateOrder.sort(function (a, b) { return b.localeCompare(a); });
 
-            var html = '';
+            content.replaceChildren();
+            var olderDetails = null;
             dateOrder.forEach(function (date, idx) {
                 var books = groups[date];
-                var label = formatDateLabel(date);
-                var isOlder = idx >= RECENT_DATES_EXPANDED;
-
-                if (isOlder && idx === RECENT_DATES_EXPANDED) {
-                    html += '<details class="update-older-toggle"><summary>以前の更新を表示 (' + (dateOrder.length - RECENT_DATES_EXPANDED) + ' 日分)</summary>';
+                var parent = content;
+                if (idx >= RECENT_DATES_EXPANDED) {
+                    if (!olderDetails) {
+                        olderDetails = document.createElement('details');
+                        olderDetails.className = 'update-older-toggle';
+                        var summary = document.createElement('summary');
+                        summary.textContent = '以前の更新を表示 (' + (dateOrder.length - RECENT_DATES_EXPANDED) + ' 日分)';
+                        olderDetails.appendChild(summary);
+                        content.appendChild(olderDetails);
+                    }
+                    parent = olderDetails;
                 }
 
-                html += '<div class="update-group">';
-                html += '<div class="update-date-heading">' + label + '（' + books.length + '冊）</div>';
-                html += '<ul class="update-list">';
+                var group = document.createElement('div');
+                group.className = 'update-group';
+                var heading = document.createElement('div');
+                heading.className = 'update-date-heading';
+                heading.textContent = formatDateLabel(date) + '（' + books.length + '冊）';
+                var list = document.createElement('ul');
+                list.className = 'update-list';
                 books.forEach(function (r) {
-                    html += '<li><a href="' + reviewHref(r) + '">' + escapeHtml(r.title) + '</a><span class="update-author"> - ' + escapeHtml(r.author) + '</span></li>';
+                    var li = document.createElement('li');
+                    var link = document.createElement('a');
+                    link.href = reviewHref(r);
+                    link.textContent = r.title || '';
+                    var author = document.createElement('span');
+                    author.className = 'update-author';
+                    author.textContent = ' - ' + (r.author || '');
+                    li.appendChild(link);
+                    li.appendChild(author);
+                    list.appendChild(li);
                 });
-                html += '</ul></div>';
+                group.appendChild(heading);
+                group.appendChild(list);
+                parent.appendChild(group);
             });
-
-            if (dateOrder.length > RECENT_DATES_EXPANDED) {
-                html += '</details>';
-            }
-
-            content.innerHTML = html;
         }
 
         function formatDateLabel(dateStr) {
@@ -1023,13 +1039,17 @@
                 displayCategories.slice(0, categoryLimit).forEach(function (cat) {
                     var catBadge = document.createElement('span');
                     catBadge.className = 'category-badge';
+                    catBadge.textContent = cat;
                     var catSub = CATEGORY_LABELS[cat];
-                    var catHtml = escapeHtml(cat);
                     if (catSub) {
-                        catHtml += ' <span class="cat-sub">' + escapeHtml(catSub.en) + '</span>';
-                        catHtml += ' <span class="cat-sub">' + escapeHtml(catSub['zh-tw']) + '</span>';
+                        ['en', 'zh-tw'].forEach(function (subLang) {
+                            catBadge.appendChild(document.createTextNode(' '));
+                            var sub = document.createElement('span');
+                            sub.className = 'cat-sub';
+                            sub.textContent = catSub[subLang] || '';
+                            catBadge.appendChild(sub);
+                        });
                     }
-                    catBadge.innerHTML = catHtml;
                     meta.appendChild(catBadge);
                 });
                 if (displayCategories.length > categoryLimit) {
@@ -1087,17 +1107,15 @@
             var filtered = state.filteredReviews.length;
             var isFiltered = state.searchQuery || state.category;
 
-            var html = '';
+            el.replaceChildren();
+            el.appendChild(document.createTextNode(
+                isFiltered ? (filtered + ' 件 / ' + total + ' 件') : ('全 ' + total + ' 件')
+            ));
             if (isFiltered) {
-                html = filtered + ' 件 / ' + total + ' 件';
-                html += '<button class="clear-btn" id="clear-filters">クリア</button>';
-            } else {
-                html = '全 ' + total + ' 件';
-            }
-            el.innerHTML = html;
-
-            var clearBtn = document.getElementById('clear-filters');
-            if (clearBtn) {
+                var clearBtn = document.createElement('button');
+                clearBtn.className = 'clear-btn';
+                clearBtn.id = 'clear-filters';
+                clearBtn.textContent = 'クリア';
                 clearBtn.addEventListener('click', function () {
                     state.searchQuery = '';
                     state.category = '';
@@ -1106,6 +1124,7 @@
                     syncCategorySelect();
                     applyFilters();
                 });
+                el.appendChild(clearBtn);
             }
         }
 
@@ -1177,12 +1196,6 @@
         }
 
         // ── Utilities ──
-
-        function escapeHtml(str) {
-            var div = document.createElement('div');
-            div.appendChild(document.createTextNode(str || ''));
-            return div.innerHTML;
-        }
 
         // ── Event Handlers ──
 

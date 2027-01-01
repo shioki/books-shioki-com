@@ -202,9 +202,12 @@
   }
 
   function escapeHtml(s) {
-    var d = document.createElement('div');
-    d.appendChild(document.createTextNode(s == null ? '' : String(s)));
-    return d.innerHTML;
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function setMessage(el, tagName, className, text) {

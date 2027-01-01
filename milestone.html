@@ -225,7 +225,14 @@
                 var div = document.createElement('div');
                 div.className = 'stat';
                 if (s.title) div.title = s.title;
-                div.innerHTML = '<div class="num">' + s.num + '</div><div class="lbl">' + C.escapeHtml(s.lbl) + '</div>';
+                var num = document.createElement('div');
+                num.className = 'num';
+                num.textContent = String(s.num);
+                var lbl = document.createElement('div');
+                lbl.className = 'lbl';
+                lbl.textContent = s.lbl;
+                div.appendChild(num);
+                div.appendChild(lbl);
                 band.appendChild(div);
             });
         }

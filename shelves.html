@@ -183,8 +183,15 @@
             var head = document.createElement('div');
             head.className = 'shelf-head';
             var left = document.createElement('div');
-            left.innerHTML = '<span class="shelf-title">' + C.escapeHtml(titleText) +
-                '</span> <span class="shelf-count">' + count + (t.count ? t.count : '') + '</span>';
+            var title = document.createElement('span');
+            title.className = 'shelf-title';
+            title.textContent = titleText;
+            var countEl = document.createElement('span');
+            countEl.className = 'shelf-count';
+            countEl.textContent = String(count) + (t.count ? t.count : '');
+            left.appendChild(title);
+            left.appendChild(document.createTextNode(' '));
+            left.appendChild(countEl);
             head.appendChild(left);
             if (moreCat) {
                 var more = document.createElement('a');

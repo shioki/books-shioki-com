@@ -511,12 +511,6 @@
             return normName;
         }
 
-        function escapeHtml(s) {
-            var d = document.createElement('div');
-            d.appendChild(document.createTextNode(s));
-            return d.innerHTML;
-        }
-
         function getCategories(review) {
             if (Array.isArray(review.categories) && review.categories.length) {
                 return review.categories.filter(function (c) { return !!c && c !== 'Kindle本'; });
@@ -648,17 +642,20 @@
                     entry.genres.forEach(function (cat) {
                         var badge = document.createElement('span');
                         badge.className = 'category-badge';
+                        badge.textContent = cat;
                         var catSub = CATEGORY_LABELS[cat];
-                        var html = escapeHtml(cat);
                         if (catSub) {
                             var subParts = [];
                             if (catSub.en) subParts.push(catSub.en);
                             if (catSub['zh-tw']) subParts.push(catSub['zh-tw']);
                             if (subParts.length) {
-                                html += ' <span class="cat-sub">' + escapeHtml(subParts.join(' / ')) + '</span>';
+                                badge.appendChild(document.createTextNode(' '));
+                                var sub = document.createElement('span');
+                                sub.className = 'cat-sub';
+                                sub.textContent = subParts.join(' / ');
+                                badge.appendChild(sub);
                             }
                         }
-                        badge.innerHTML = html;
                         genresDiv.appendChild(badge);
                     });
                     card.appendChild(genresDiv);
@@ -678,17 +675,18 @@
                     if (book.languages.length > 1) {
                         var langsSpan = document.createElement('span');
                         langsSpan.className = 'book-langs';
-                        var langLinks = [];
-                        book.languages.forEach(function (lang) {
-                            if (lang === 'ja') return;
-                            langLinks.push(
-                                '<a href="reviews/' + lang + '/' +
-                                encodeURIComponent(book.filename.replace('.md', '.html')) +
-                                '">' + escapeHtml(LANG_LABELS[lang] || lang) + '</a>'
-                            );
-                        });
-                        if (langLinks.length) {
-                            langsSpan.innerHTML = '(' + langLinks.join(' / ') + ')';
+                        var otherLangs = book.languages.filter(function (lang) { return lang !== 'ja'; });
+                        if (otherLangs.length) {
+                            langsSpan.appendChild(document.createTextNode('('));
+                            otherLangs.forEach(function (lang, i) {
+                                if (i > 0) langsSpan.appendChild(document.createTextNode(' / '));
+                                var langLink = document.createElement('a');
+                                langLink.href = 'reviews/' + encodeURIComponent(lang) + '/' +
+                                    encodeURIComponent(book.filename.replace('.md', '.html'));
+                                langLink.textContent = LANG_LABELS[lang] || lang;
+                                langsSpan.appendChild(langLink);
+                            });
+                            langsSpan.appendChild(document.createTextNode(')'));
                             li.appendChild(langsSpan);
                         }
                     }
