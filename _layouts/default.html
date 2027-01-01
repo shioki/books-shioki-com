@@ -90,13 +90,16 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="current-year"></span> <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a> &middot; <a href="{{ '/rss.xml' | relative_url }}">RSS</a> &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a></p>
+    <p>&copy; <span id="current-year"></span> <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a> &middot; <a href="{{ '/rss.xml' | relative_url }}">RSS</a> &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a> &middot; <a href="https://shioki.com/">shioki.com</a> &middot; <a href="https://shioki.com/#privacy">プライバシー</a></p>
+    <p data-associate-disclosure hidden>Amazon のアソシエイトとして、shiokiは適格販売により収入を得ています。</p>
   </footer>
 
   <script>
     var y = document.getElementById('current-year');
     if (y) y.textContent = new Date().getFullYear();
   </script>
+  <script src="{{ '/assets/js/associate-config.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/amazon-associate.js' | relative_url }}" defer></script>
   <script src="{{ '/review-related.js' | relative_url }}" defer></script>
   {% include cloudflare-web-analytics.html %}
 </body>

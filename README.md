@@ -14,9 +14,3 @@
 - 必要に応じて `CNAME` などもここに置き、デプロイ対象にできる
 
 書評本文側の `title` / `description` / `og_image` / `canonical_url` / `og_locale` などは **`scripts/publish_to_books_site.py` が Front Matter を生成**（既存公開分は `scripts/backfill_review_og_meta.py`）。手順は [docs/setup/03-publish-to-books-shioki-com.md](../docs/setup/03-publish-to-books-shioki-com.md) を参照。
-
-## 画面に文字列を出すとき
-
-書評タイトルや著者名など、データ由来の文字列は `innerHTML` と `document.write` に渡さない。要素は `createElement` と `textContent` で作り、リンクは `href` プロパティに入れる。凡例の色は、既知のパレットに含まれる値だけを `style.backgroundColor` に入れる。
-
-`BooksCommon.escapeHtml` (`assets/js/site-common.js`) は `& < > " '` を文字参照へ置換する。HTML の組み立てには使わない。このリポジトリには判断記録用の知識管理システムが入っていないので、この節が正本である。

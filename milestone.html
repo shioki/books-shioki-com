@@ -138,6 +138,10 @@
         <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a>
         &middot;
         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a>
+        &middot;
+        <a href="https://shioki.com/">shioki.com</a>
+        &middot;
+        <a href="https://shioki.com/#privacy">プライバシー</a>
     </footer>
 
     <script>
@@ -221,14 +225,7 @@
                 var div = document.createElement('div');
                 div.className = 'stat';
                 if (s.title) div.title = s.title;
-                var num = document.createElement('div');
-                num.className = 'num';
-                num.textContent = String(s.num);
-                var lbl = document.createElement('div');
-                lbl.className = 'lbl';
-                lbl.textContent = s.lbl;
-                div.appendChild(num);
-                div.appendChild(lbl);
+                div.innerHTML = '<div class="num">' + s.num + '</div><div class="lbl">' + C.escapeHtml(s.lbl) + '</div>';
                 band.appendChild(div);
             });
         }

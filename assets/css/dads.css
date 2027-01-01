@@ -37,6 +37,13 @@ body.markdown-page {
   background: var(--color-neutral-white);
 }
 
+.ad-label {
+  display: inline-block;
+  margin-right: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--color-neutral-solid-gray-600);
+}
+
 .site-nav {
   max-width: 800px;
   width: 100%;

@@ -102,6 +102,10 @@
         <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a>
         &middot;
         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a>
+        &middot;
+        <a href="https://shioki.com/">shioki.com</a>
+        &middot;
+        <a href="https://shioki.com/#privacy">プライバシー</a>
     </footer>
 
     <script>
@@ -179,15 +183,8 @@
             var head = document.createElement('div');
             head.className = 'shelf-head';
             var left = document.createElement('div');
-            var title = document.createElement('span');
-            title.className = 'shelf-title';
-            title.textContent = titleText;
-            var countEl = document.createElement('span');
-            countEl.className = 'shelf-count';
-            countEl.textContent = String(count) + (t.count ? t.count : '');
-            left.appendChild(title);
-            left.appendChild(document.createTextNode(' '));
-            left.appendChild(countEl);
+            left.innerHTML = '<span class="shelf-title">' + C.escapeHtml(titleText) +
+                '</span> <span class="shelf-count">' + count + (t.count ? t.count : '') + '</span>';
             head.appendChild(left);
             if (moreCat) {
                 var more = document.createElement('a');

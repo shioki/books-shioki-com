@@ -90,6 +90,10 @@
         <a href="https://github.com/shioki" target="_blank" rel="noopener noreferrer">shioki</a>
         &middot;
         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a>
+        &middot;
+        <a href="https://shioki.com/">shioki.com</a>
+        &middot;
+        <a href="https://shioki.com/#privacy">プライバシー</a>
     </footer>
 
     <script src="/assets/vendor/cytoscape.min.js"></script>
@@ -230,24 +234,18 @@
             });
 
             // 凡例
-            function legendItem(color, label) {
-                var item = document.createElement('span');
-                item.className = 'legend-item';
-                var dot = document.createElement('span');
-                dot.className = 'legend-dot';
-                if (PALETTE.indexOf(color) !== -1 || color === OTHER_COLOR) {
-                    dot.style.backgroundColor = color;
-                }
-                item.appendChild(dot);
-                item.appendChild(document.createTextNode(label));
-                return item;
-            }
-
             var legend = document.getElementById('legend');
             Object.keys(colorMap).forEach(function (cat) {
-                legend.appendChild(legendItem(colorMap[cat], C.catLabel(cat, lang)));
+                var item = document.createElement('span');
+                item.className = 'legend-item';
+                item.innerHTML = '<span class="legend-dot" style="background:' + colorMap[cat] + '"></span>' +
+                    C.escapeHtml(C.catLabel(cat, lang));
+                legend.appendChild(item);
             });
-            legend.appendChild(legendItem(OTHER_COLOR, t.other));
+            var other = document.createElement('span');
+            other.className = 'legend-item';
+            other.innerHTML = '<span class="legend-dot" style="background:' + OTHER_COLOR + '"></span>' + C.escapeHtml(t.other);
+            legend.appendChild(other);
         }
 
         C.fetchReviews().then(build).catch(function () {
